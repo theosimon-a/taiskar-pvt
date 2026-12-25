@@ -1,0 +1,3 @@
+/* Original bounded Sets worker. Sequential whole-file decode; no realtime playback. MIT. */
+importScripts('pvt_full_core.js','pvt_set_core.js','pvt_set_decode.js');
+self.onmessage=async e=>{try{let fraction=0,last=-1;const report=p=>{const n=Math.min(99,Math.round(p*100));if(n!==last){last=n;self.postMessage({progress:n/100});}};const sink=PVT_SET_CORE.create(PVT_FULL_CORE,()=>report(fraction)),source=await PVT_SET_DECODE.decode(e.data,sink,p=>{fraction=p;report(p);}),result=sink.finish();Object.assign(result.summary,source);self.postMessage({result},['beats','kicks','kickStrength','features','tempo','confidence'].map(k=>result[k].buffer));}catch(error){self.postMessage({error:error.message||'Falha na análise Sets.'});}};

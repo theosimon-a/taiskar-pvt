@@ -1,0 +1,220 @@
+/* Flagship: regions of existing tools. No hidden commands, renderer scale or new modes. */
+:root{--fs-space-1:6px;--fs-space-2:12px;--fs-space-3:18px;--fs-radius:6px;--fs-panel:rgb(var(--pvt-ui-panel-rgb));--fs-inset:rgb(var(--pvt-ui-inset-rgb));--fs-header:44px}
+.pvt-workbench :is(.pvt-mapping-panel,.pvt-stage-control,.pvt-vj-panel,.pvt-dj-panel,.pvt-video-panel,#pvt-reverb-desk,.pvt-maps-panel){font-family:'Segoe UI',system-ui,sans-serif;font-size:12px;line-height:1.45;background:var(--wb-bg);border-radius:var(--fs-radius);scroll-padding-block:64px 24px;scrollbar-gutter:stable;box-shadow:0 8px 24px #0004;backdrop-filter:none}
+.pvt-workbench :is(.pvt-mapping-panel,.pvt-stage-control,.pvt-vj-panel,.pvt-dj-panel,.pvt-video-panel,#pvt-reverb-desk,.pvt-maps-panel) :is(input,select,output){font-variant-numeric:tabular-nums;min-width:0}
+.pvt-workbench :is(.pvt-mapping-panel,.pvt-stage-control,.pvt-vj-panel,.pvt-dj-panel,.pvt-video-panel,#pvt-reverb-desk,.pvt-maps-panel) :is(button,input,select,summary):focus-visible{outline:2px solid var(--wb-accent);outline-offset:2px;scroll-margin-block:90px 24px}
+.pvt-workbench :is(.pvt-mapping-panel,.pvt-stage-control,.pvt-vj-panel,.pvt-dj-panel,.pvt-video-panel,#pvt-reverb-desk,.pvt-maps-panel) :is(small,p,legend){overflow-wrap:anywhere}
+.pvt-workbench .pvt-managed-window>.pvt-managed-handle{top:0;min-height:var(--fs-header);margin:0 0 12px;padding:8px 0;background:var(--wb-bg);border-bottom:1px solid var(--wb-line);border-radius:0}
+.pvt-workbench .topbar{display:grid;grid-template-columns:auto minmax(160px,1fr) auto auto auto auto;grid-template-areas:'route map operate save windows theme' 'tools tools tools video video video';padding:10px 16px 10px 140px;gap:8px 12px;align-items:center}
+.pvt-workbench .topbar>.link{grid-area:route}.pvt-workbench .topbar>.pvt-maps-open{grid-area:map;max-width:none;justify-self:start;overflow-wrap:anywhere;white-space:normal;text-align:left}
+.pvt-workbench .topbar>#tools-toggle{grid-area:operate}.pvt-workbench .topbar>.pvt-save-map{grid-area:save}.pvt-workbench .topbar>.pvt-window-switcher{grid-area:windows}.pvt-workbench .topbar>.pvt-theme-toggle{grid-area:theme}
+.pvt-workbench .topbar>button,.pvt-workbench .topbar>.pvt-window-switcher{min-width:0;max-width:100%;white-space:normal}
+.pvt-workbench .topbar>.pvt-primary-tools{grid-area:tools;border:0;padding:0;flex-wrap:wrap}.pvt-workbench .topbar>#video-maker-open{grid-area:video;justify-self:end}
+.pvt-workbench #tools{width:min(360px,calc(100vw - 24px));padding:var(--fs-space-3);scroll-padding:18px}.pvt-workbench #tools>section{padding:14px 0;border-bottom:1px solid var(--wb-line)}
+.pvt-workbench #tools :is(.pvt-perspective-controls,.pvt-flight-controls)>label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}.pvt-workbench #tools :is(.pvt-perspective-controls,.pvt-flight-controls)>label>input{grid-column:1/-1;width:100%}
+/* Mapping: retain the three tabs and their visibility contract. */
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel){width:min(790px,calc(100vw - 24px));padding:12px 16px}
+.pvt-workbench .pvt-mapping-tabs{position:sticky;top:var(--fs-header);padding:0 0 12px;margin-bottom:12px;background:var(--wb-bg)}
+.pvt-workbench .pvt-mapping-inspector:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr);gap:10px 18px;align-items:start}
+.pvt-workbench .pvt-mapping-inspector>*{grid-column:1;margin:0}
+.pvt-workbench .pvt-mapping-inspector>.pvt-mapping-shortcuts,.pvt-workbench .pvt-mapping-inspector>.pvt-mapping-selection,.pvt-workbench .pvt-mapping-inspector>.pvt-mapping-stats,.pvt-workbench .pvt-mapping-inspector>.pvt-mapping-reason{grid-column:1/-1}
+.pvt-workbench .pvt-mapping-selection{padding:12px;background:var(--fs-panel);border-left:3px solid var(--wb-accent);font-size:14px;line-height:1.5}
+.pvt-workbench .pvt-mapping-stats{color:var(--wb-muted);font-variant-numeric:tabular-nums}
+.pvt-workbench .pvt-mapping-inspector>.pvt-mapping-properties{grid-column:1;grid-row:auto;border:0;border-top:1px solid var(--wb-line);padding:12px 0 0}
+.pvt-workbench .pvt-mapping-commands{display:grid;gap:10px;min-width:0;align-content:start}.pvt-workbench .pvt-mapping-commands>*{min-width:0;margin:0}
+.pvt-workbench .pvt-mapping-properties>label{display:grid;grid-template-columns:minmax(120px,1fr) minmax(70px,.7fr);gap:8px;align-items:center;margin:0 0 8px}
+.pvt-workbench .pvt-mapping-properties>label>input{width:100%;padding:7px;font-size:12px}
+.pvt-workbench .pvt-mapping-properties>fieldset{margin:16px 0;padding:12px;border:1px solid var(--wb-line);border-radius:var(--fs-radius)}
+.pvt-workbench .pvt-mapping-properties>fieldset>label{display:grid;gap:6px;margin:10px 0}.pvt-workbench .pvt-mapping-properties>fieldset select{width:100%;min-height:32px;white-space:normal}
+.pvt-workbench .mapping-gizmo-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:12px;background:var(--fs-panel);border:1px solid var(--wb-line)}
+.pvt-workbench .mapping-gizmo-tools>button{white-space:normal;min-height:32px}.pvt-workbench .mapping-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.pvt-workbench .pvt-mapping-objects{padding:10px;border:1px solid var(--wb-line);border-radius:var(--fs-radius)}.pvt-workbench .pvt-mapping-objects select{width:100%;margin:8px 0}
+.pvt-workbench .pvt-mapping-library:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr);gap:10px 16px;align-items:start}
+.pvt-workbench .pvt-mapping-library>*{grid-column:1/-1;min-width:0}
+.pvt-workbench .pvt-mapping-library>.pvt-catalog-toolbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,.7fr);gap:8px}
+.pvt-workbench .pvt-mapping-library>.pvt-catalog-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));max-height:46dvh;align-content:start}.pvt-workbench .pvt-catalog-card img{height:116px}.pvt-workbench .pvt-catalog-card strong{min-height:0}
+.pvt-workbench .pvt-mapping-library>section,.pvt-workbench .pvt-mapping-library>details{grid-column:1/-1}
+.pvt-workbench .pvt-system-library:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;align-items:start}
+.pvt-workbench .pvt-system-library>*{grid-column:1/-1;min-width:0;margin:0}
+.pvt-workbench .pvt-system-library>.pvt-system-filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,.7fr);gap:8px}
+.pvt-workbench .pvt-system-library>.pvt-system-filters>:is(input,select){width:100%;min-width:0;min-height:32px}
+.pvt-workbench .pvt-system-library>.pvt-systems-grid{grid-column:1/-1;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));max-height:46dvh;overflow:auto;align-content:start}
+.pvt-workbench .pvt-system-library>.pvt-system-detail{grid-column:1/-1;grid-row:auto;position:static;margin:0}
+.pvt-workbench .pvt-system-library>.pvt-system-status{grid-column:1/-1;min-height:0;line-height:1.5}
+.pvt-workbench .pvt-system-library>.pvt-systems-grid .pvt-system-card img{height:116px;aspect-ratio:auto;object-fit:contain}
+.pvt-workbench .pvt-system-library>button,.pvt-workbench .pvt-system-library>a{grid-column:auto;grid-row:auto;min-height:32px;align-self:center}
+.pvt-workbench .pvt-system-library>button{justify-self:start;min-width:min(220px,100%)}.pvt-workbench .pvt-system-library>a{justify-self:end}
+/* A secondary region exists only while its real content is visible. */
+@media(min-width:851px){
+.pvt-workbench .pvt-system-library:not([hidden]):has(>.pvt-system-detail:not([hidden])){grid-template-columns:minmax(0,1fr) 240px}
+.pvt-workbench .pvt-system-library:has(>.pvt-system-detail:not([hidden]))>.pvt-systems-grid{grid-column:1;grid-row:4}
+.pvt-workbench .pvt-system-library:has(>.pvt-system-detail:not([hidden]))>.pvt-system-detail{grid-column:2;grid-row:4}
+}
+/* Engineering keeps map and cabinet controls in view together. */
+.pvt-workbench .pvt-stage-control:not([hidden]){display:grid;grid-template-columns:minmax(260px,.85fr) minmax(340px,1.15fr);gap:12px 18px;width:min(940px,calc(100vw - 24px));padding:12px 16px}
+.pvt-workbench .pvt-stage-control>header,.pvt-workbench .pvt-stage-control>.pvt-engineer-tabs,.pvt-workbench .pvt-stage-control>footer,.pvt-workbench .pvt-stage-control>.pvt-panel-status{grid-column:1/-1}
+.pvt-workbench .pvt-stage-control>.pvt-engineer-spatial{grid-column:1;grid-row:3;min-width:0}.pvt-workbench .pvt-stage-control>.pvt-engineer-content{grid-column:2;grid-row:3;min-width:0;border-left:1px solid var(--wb-line);padding-left:18px}
+.pvt-workbench .pvt-engineer-tabs{display:flex;gap:8px}.pvt-workbench .pvt-engineer-tabs button{min-height:34px;flex:1}.pvt-workbench .pvt-engineer-row{padding:12px 8px;border-top:1px solid var(--wb-line);background:var(--fs-panel);border-radius:var(--fs-radius);gap:8px}
+.pvt-workbench .pvt-engineer-name{white-space:normal;line-height:1.4}.pvt-workbench .pvt-engineer-content>p{margin:0 0 12px;color:var(--wb-muted)}
+/* Instrument geometry is unchanged. The window scrolls instead of scaling it down. */
+.pvt-workbench .pvt-dj-panel{width:min(840px,calc(100vw - 24px));overflow:auto;padding:12px 16px;scrollbar-gutter:stable;scroll-padding-top:140px}
+.pvt-workbench .pvt-dj-panel .pvt-dj-help{display:block;font-size:11px;line-height:1.5;color:var(--wb-muted)}
+.pvt-workbench .pvt-dj-visuals{position:sticky;top:var(--fs-header);z-index:7;background:var(--wb-bg);gap:12px;padding:6px 0 12px;border-bottom:1px solid var(--wb-line)}
+.pvt-workbench .pvt-dj-header{flex-wrap:wrap}.pvt-workbench .pvt-dj-decks{gap:16px}.pvt-workbench .pvt-dj-deck{padding:12px;border-radius:var(--fs-radius)}
+.pvt-workbench .pvt-dj-track{height:auto;min-height:26px;font-size:12px;padding:6px 0}.pvt-workbench .pvt-dj-transport{gap:6px}.pvt-workbench .pvt-dj-lock{padding:8px 0;margin-top:10px}.pvt-workbench .pvt-dj-channel{margin:12px 0;gap:12px}
+.pvt-workbench .pvt-dj-panel .pvt-dj-grid-note,.pvt-workbench .pvt-dj-panel .pvt-dj-status{font-size:11px;line-height:1.5;min-height:1.5em}
+.pvt-workbench .pvt-dj-panel .pvt-dj-knob>span,.pvt-workbench .pvt-dj-panel .pvt-dj-knob output{font-size:10px}.pvt-workbench .pvt-dj-knobs{gap:10px}
+/* Library nodes retain callbacks; regions distinguish browsing from processing. */
+.pvt-workbench .pvt-library-dialog{width:min(920px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:20px;overflow:auto}
+.pvt-workbench .pvt-library-dialog[open]{display:grid;grid-template-columns:minmax(280px,1fr) minmax(230px,.55fr);gap:16px 22px}
+.pvt-workbench .pvt-library-header,.pvt-workbench .pvt-library-footer{grid-column:1/-1}.pvt-workbench .pvt-library-header{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--wb-line);padding-bottom:12px}.pvt-workbench .pvt-library-header h2{margin:0;font-size:16px}
+.pvt-workbench .pvt-library-browser{min-width:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}.pvt-workbench .pvt-library-browser>h3,.pvt-workbench .pvt-library-browser>.pvt-library-selection,.pvt-workbench .pvt-library-browser>.pvt-library-list{grid-column:1/-1}
+.pvt-workbench .pvt-library-browser>h3{margin:0;font-size:11px;letter-spacing:.1em;color:var(--wb-muted)}.pvt-workbench .pvt-library-browser>input{min-width:0;width:100%}.pvt-workbench .pvt-library-list{max-height:44dvh;overflow:auto;border-block:1px solid var(--wb-line);padding-block:6px}
+.pvt-workbench .pvt-library-actions{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding-left:20px;border-left:1px solid var(--wb-line)}.pvt-workbench .pvt-library-actions>select{width:100%;padding:9px;white-space:normal}.pvt-workbench .pvt-library-actions>p{margin:0;line-height:1.5}.pvt-workbench .pvt-library-actions>button{min-height:36px;white-space:normal}
+.pvt-workbench .pvt-library-footer{padding-top:12px;border-top:1px solid var(--wb-line);color:var(--wb-muted);font-size:11px}
+.pvt-workbench .pvt-analysis-dialog{width:min(640px,calc(100vw - 32px));padding:22px;max-height:calc(100dvh - 32px);overflow:auto}.pvt-workbench .pvt-analysis-dialog>select{display:block;width:100%;padding:10px;margin:16px 0}.pvt-workbench .pvt-analysis-dialog>button{min-height:36px;margin:8px 8px 0 0}
+/* VJ: existing pages, sections, dimmers and optional AURA state remain intact. */
+.pvt-workbench .pvt-vj-panel{width:min(700px,calc(100vw - 24px));max-height:calc(100dvh - var(--wb-head) - 28px);padding:12px 16px}
+.pvt-workbench .pvt-vj-tabs{position:sticky;top:var(--fs-header);gap:8px;margin:10px 0;padding:0 0 12px;background:var(--wb-bg)}.pvt-workbench .pvt-vj-page:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;align-items:start}
+.pvt-workbench .pvt-vj-page>.pvt-vj-row{margin:0;padding:12px;background:var(--fs-panel);border:1px solid var(--wb-line);border-radius:var(--fs-radius)}.pvt-workbench .pvt-vj-row>span{font-size:12px;line-height:1.4}.pvt-workbench .pvt-vj-row output{font-variant-numeric:tabular-nums}
+.pvt-workbench .pvt-vj-page>:is(.pvt-vj-note,.pvt-vj-auras,.pvt-vj-extras,.pvt-vj-presets,.pvt-vj-palette,.pvt-vj-light-section,.pvt-rig-actions){grid-column:1/-1}
+.pvt-workbench .pvt-vj-light-content{padding:12px;border:1px solid var(--wb-line);border-radius:var(--fs-radius);background:var(--fs-panel)}.pvt-workbench .pvt-light-program{padding-top:12px;border-top:1px solid var(--wb-line);margin-top:12px}
+.pvt-workbench .pvt-vj-light-section[data-light-section=illumination]>.pvt-vj-light-content,.pvt-workbench .pvt-vj-light-section[data-light-section=laser]>.pvt-vj-light-content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+.pvt-workbench .pvt-vj-light-content>:is(.pvt-light-program,.pvt-vj-extras,.pvt-vj-note){grid-column:1/-1}.pvt-workbench .pvt-vj-auras{padding:12px;border:1px solid var(--wb-line);background:var(--fs-panel);border-radius:var(--fs-radius)}
+.pvt-workbench .pvt-light-field{gap:8px;margin:10px 0}.pvt-workbench .pvt-rig-actions{gap:8px;flex-wrap:wrap}.pvt-workbench .pvt-rig-map{margin:14px 0}
+/* Reverb, same seven parameters and live-preview pipeline. */
+.pvt-workbench #pvt-reverb-desk:not([hidden]){width:min(730px,calc(100vw - 24px));padding:12px 16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px}
+.pvt-workbench #pvt-reverb-desk>:is(header,nav,p,footer){grid-column:1/-1}.pvt-workbench #pvt-reverb-desk>.pvt-reverb-region-title{margin:0;padding:10px 0 0;border-top:1px solid var(--wb-line);color:var(--wb-muted);font-size:11px;letter-spacing:.07em}
+.pvt-workbench #pvt-reverb-desk>[data-reverb-region=return]{grid-column:1/-1;grid-row:4}.pvt-workbench #pvt-reverb-desk>[data-reverb-field=amount]{grid-column:1/-1;grid-row:5}.pvt-workbench #pvt-reverb-desk>[data-reverb-region=tail]{grid-column:1;grid-row:6}.pvt-workbench #pvt-reverb-desk>[data-reverb-region=filters]{grid-column:2;grid-row:6}
+.pvt-workbench #pvt-reverb-desk>[data-reverb-field=seconds]{grid-column:1;grid-row:7}.pvt-workbench #pvt-reverb-desk>[data-reverb-field=spread]{grid-column:1;grid-row:8}.pvt-workbench #pvt-reverb-desk>[data-reverb-field=tail]{grid-column:1;grid-row:9}.pvt-workbench #pvt-reverb-desk>[data-reverb-field=highpass]{grid-column:2;grid-row:7}.pvt-workbench #pvt-reverb-desk>[data-reverb-field=lowpass]{grid-column:2;grid-row:8}.pvt-workbench #pvt-reverb-desk>[data-reverb-field=distanceDamping]{grid-column:2;grid-row:9}.pvt-workbench #pvt-reverb-desk>footer{grid-row:10}.pvt-workbench #pvt-reverb-desk>p[role=status]{grid-row:11}
+.pvt-workbench #pvt-reverb-desk>.pvt-reverb-row{margin:0;padding:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;border:1px solid var(--wb-line);border-radius:var(--fs-radius);background:var(--fs-panel)}.pvt-workbench .pvt-reverb-row input,.pvt-workbench .pvt-reverb-row small{grid-column:1/-1;width:100%}
+/* Acoustic template IDs and per-stage input order are preserved. */
+.pvt-workbench .pvt-inline-sound-panel.pvt-mapping-panel:not(.pvt-stage-panel){width:min(940px,calc(100vw - 24px))}
+.pvt-workbench #pe-inline-tools .pe-card-grid{display:grid;grid-template-columns:minmax(250px,.8fr) minmax(300px,1.2fr);gap:16px}.pvt-workbench #pe-inline-tools .pe-card{padding:16px;border:1px solid var(--wb-line);background:var(--fs-panel);border-radius:var(--fs-radius)}
+.pvt-workbench #pe-inline-tools>.pe-signal-card,.pvt-workbench #pe-inline-tools>.pe-profile-card{margin-top:16px}.pvt-workbench #pe-inline-tools .pe-stage-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.pvt-workbench :is(#pe-inline-tools,#pe-tools) .pe-card-heading{border-bottom:1px solid var(--wb-line);padding-bottom:10px;margin-bottom:12px}
+/* Video: operation and cue beside the existing selected editor page. */
+.pvt-workbench .pvt-video-panel:not([hidden]){width:min(980px,calc(100vw - 24px));display:grid;grid-template-columns:minmax(240px,.65fr) minmax(340px,1.35fr);gap:10px 20px;padding:12px 16px;align-items:start}
+.pvt-workbench .pvt-video-panel>header{grid-column:1/-1}.pvt-workbench .pvt-video-panel>.pv-controls:not(.pv-production){grid-column:1;grid-row:2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;gap:8px}
+.pvt-workbench .pvt-video-panel>.pv-live{grid-column:1;grid-row:3;display:grid;grid-template-columns:1fr;margin:0;padding-top:12px;border-top:1px solid var(--wb-line)}
+.pvt-workbench .pvt-video-panel>.pv-capture-info{grid-column:1;grid-row:4}.pvt-workbench .pvt-video-panel>.pv-state{grid-column:1;grid-row:5;padding:12px;border:1px solid var(--wb-line);background:var(--fs-panel);font-variant-numeric:tabular-nums}
+.pvt-workbench .pvt-video-panel>.pv-production{grid-column:1;grid-row:6;display:flex;flex-wrap:wrap;padding-top:12px;border-top:1px solid var(--wb-line)}.pvt-workbench .pvt-video-panel>.pv-tabs{grid-column:2;grid-row:2;flex-wrap:wrap}
+.pvt-workbench .pvt-video-panel>.pv-body{grid-column:2;grid-row:3/span 4;min-width:0;padding:12px 0 0 20px;border-left:1px solid var(--wb-line)}.pvt-workbench .pvt-video-panel>.pv-note{grid-column:1/-1;grid-row:7;padding-top:10px;border-top:1px solid var(--wb-line)}
+.pvt-workbench .pv-controls button,.pvt-workbench .pv-live button{white-space:normal;min-height:34px}.pvt-workbench .pv-fields{gap:10px 14px;margin:14px 0;padding:12px;background:var(--fs-panel);border:1px solid var(--wb-line);border-radius:var(--fs-radius)}
+.pvt-workbench .pv-body>label{padding:6px 0}.pvt-workbench .pv-body .pv-controls{padding-block:10px;border-block:1px solid var(--wb-line)}.pvt-workbench .pv-preview{width:100%;height:auto;max-width:100%;margin-top:16px}
+.pvt-workbench .pvt-maps-panel{width:min(660px,calc(100vw - 24px));padding:16px}.pvt-workbench .pvt-maps-panel>h3{margin:20px 0 10px;padding-top:14px;border-top:1px solid var(--wb-line)}.pvt-workbench .pvt-maps-panel>select,.pvt-workbench .pvt-maps-panel>input{width:100%;min-height:34px;margin-bottom:10px}
+/* Adopted panels use their child's width. No new window/session is created here. */
+.pvt-detached .pvt-dj-panel{overflow:auto;scroll-padding-top:140px}.pvt-detached .pvt-stage-control,.pvt-detached .pvt-video-panel{width:100%;max-height:100dvh}
+@media(max-width:1100px){.pvt-workbench .topbar{padding-left:112px;grid-template-columns:auto minmax(130px,1fr) auto auto;grid-template-areas:'route map save theme' 'operate tools windows video'}.pvt-workbench .pvt-primary-tools{min-width:0;flex-wrap:wrap}.pvt-workbench .topbar>#video-maker-open{justify-self:stretch}}
+@media(max-width:850px){.pvt-workbench .topbar{padding-left:96px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:'route map theme' 'operate save windows' 'tools tools video'}.pvt-workbench .pvt-mapping-inspector:not([hidden]),.pvt-workbench .pvt-mapping-library:not([hidden]),.pvt-workbench .pvt-system-library:not([hidden]),.pvt-workbench .pvt-stage-control:not([hidden]),.pvt-workbench .pvt-video-panel:not([hidden]),.pvt-workbench .pvt-library-dialog[open]{grid-template-columns:minmax(0,1fr)}
+.pvt-workbench .pvt-mapping-inspector>.pvt-mapping-properties,.pvt-workbench .pvt-mapping-library>.pvt-catalog-preview:not([hidden]),.pvt-workbench .pvt-system-library>.pvt-system-detail,.pvt-workbench .pvt-stage-control>.pvt-engineer-spatial,.pvt-workbench .pvt-stage-control>.pvt-engineer-content,.pvt-workbench .pvt-video-panel>:is(.pv-controls,.pv-live,.pv-capture-info,.pv-state,.pv-tabs,.pv-body,.pv-production,.pv-note){grid-column:1;grid-row:auto}
+.pvt-workbench .pvt-mapping-inspector>.pvt-mapping-properties,.pvt-workbench .pvt-stage-control>.pvt-engineer-content,.pvt-workbench .pvt-video-panel>.pv-body,.pvt-workbench .pvt-library-actions{border-left:0;padding-left:0;border-top:1px solid var(--wb-line);padding-top:12px}.pvt-workbench .pvt-library-actions{grid-column:1}.pvt-workbench #pe-inline-tools .pe-card-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.pvt-workbench .topbar{padding:10px 10px 10px 90px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:'route map' 'operate save' 'tools tools' 'windows theme' 'video video'}.pvt-workbench .brand{top:12px;left:8px}.pvt-workbench .pvt-vj-page:not([hidden]),.pvt-workbench #pvt-reverb-desk:not([hidden]){grid-template-columns:minmax(0,1fr)}.pvt-workbench #pvt-reverb-desk>[data-reverb-region],.pvt-workbench #pvt-reverb-desk>[data-reverb-field],.pvt-workbench #pvt-reverb-desk>footer,.pvt-workbench #pvt-reverb-desk>p[role=status]{grid-column:1;grid-row:auto}.pvt-workbench .pvt-library-header{align-items:stretch;flex-direction:column}.pvt-workbench .pvt-mapping-library>.pvt-catalog-toolbar,.pvt-workbench .pvt-system-library>.pvt-system-filters{grid-template-columns:minmax(0,1fr)}.pvt-workbench .pvt-dj-panel{--fs-header:80px;scroll-padding-top:180px}}
+
+/* Main Mapping editor. The window scrolls; the catalog has no nested scroll area. */
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel){width:min(370px,calc(100vw - 24px));overflow-y:auto;overflow-x:hidden}
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel) .pvt-mapping-inspector:not([hidden]){grid-template-columns:minmax(0,1fr);gap:10px}
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel) .pvt-mapping-library:not([hidden]){grid-template-columns:minmax(0,1fr)}
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel) .pvt-mapping-inspector>.pvt-mapping-properties{grid-column:1;grid-row:auto;border:0;border-top:1px solid var(--wb-line);padding:8px 0}
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel) .pvt-mapping-commands{gap:8px}
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel) .mapping-gizmo-tools{display:flex;flex-wrap:wrap;gap:5px;padding:6px}
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel) .pvt-mapping-icon{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:34px;padding:5px}
+.pvt-workbench .pvt-mapping-icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pvt-workbench .pvt-mapping-icon[aria-pressed=true]{box-shadow:inset 0 -3px var(--wb-accent);border:2px solid var(--wb-accent)}
+.pvt-workbench .pvt-mapping-more>summary{cursor:pointer;padding:8px 0}
+
+/* Catalog view only. Controls stay outside the single scrolling results area. */
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel):has(>.pvt-mapping-library:not([hidden])){
+ width:min(690px,calc(100vw - 24px));height:min(520px,calc(100dvh - 110px));box-sizing:border-box;
+ display:flex;flex-direction:column;overflow:hidden;gap:0
+}
+.pvt-workbench .pvt-mapping-panel:has(>.pvt-mapping-library:not([hidden]))>.pvt-managed-handle,
+.pvt-workbench .pvt-mapping-panel:has(>.pvt-mapping-library:not([hidden]))>.pvt-mapping-tabs{position:static;flex:0 0 auto;background:var(--wb-bg)}
+.pvt-workbench .pvt-mapping-panel:has(>.pvt-mapping-library:not([hidden]))>p{flex:0 0 auto}
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel)>.pvt-mapping-library:not([hidden]){
+ display:flex;flex:1 1 0;flex-direction:column;gap:6px;min-height:0;overflow:hidden
+}
+.pvt-workbench .pvt-mapping-library>.pvt-catalog-body{
+ display:flex;flex:1 1 0;flex-direction:column;min-height:0;gap:6px;container-type:inline-size;container-name:mapping-catalog
+}
+.pvt-workbench .pvt-catalog-body>.pvt-catalog-toolbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,.65fr);gap:8px;flex:0 0 auto}
+.pvt-workbench .pvt-catalog-body>.pvt-catalog-toolbar>*{min-width:0;width:100%;box-sizing:border-box}
+.pvt-workbench .pvt-catalog-body>.pvt-catalog-preview:not([hidden]){
+ position:static;display:flex;flex:0 0 auto;flex-wrap:wrap;align-items:center;gap:6px;margin:0;padding:6px;
+ background:var(--wb-bg);border:1px solid var(--wb-line);border-radius:var(--fs-radius)
+}
+.pvt-workbench .pvt-catalog-body>.pvt-catalog-preview p{flex:1 1 180px;margin:0;font-size:12px}
+.pvt-workbench .pvt-catalog-body>p[role=status]{flex:0 0 auto;margin:0}
+.pvt-workbench .pvt-mapping-library .pvt-catalog-body>.pvt-catalog-grid{
+ flex:1 1 0;min-height:0;max-height:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;
+ grid-template-columns:repeat(4,minmax(0,1fr));align-content:start;gap:8px;padding:4px
+}
+.pvt-workbench .pvt-catalog-body .pvt-catalog-card{min-width:0;padding:6px;gap:4px}
+.pvt-workbench .pvt-catalog-body .pvt-catalog-card img{width:100%;height:88px;object-fit:contain}
+.pvt-workbench .pvt-catalog-body .pvt-catalog-card strong{min-height:0;overflow-wrap:anywhere}
+@container mapping-catalog (max-width:560px){
+ .pvt-workbench .pvt-mapping-library .pvt-catalog-body>.pvt-catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pvt-workbench .pvt-catalog-body>.pvt-catalog-toolbar{grid-template-columns:minmax(0,1fr) minmax(0,.8fr)}
+}
+.pvt-workbench .pvt-mapping-library>.pvt-import-box{order:2;flex:0 0 auto;min-height:0}
+.pvt-workbench .pvt-mapping-library:has(>.pvt-import-box[open])>.pvt-catalog-body{display:none}
+.pvt-workbench .pvt-mapping-library>.pvt-import-box[open]{flex:1 1 0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
+
+/* Let the open details contents participate in the catalog flex layout. */
+.pvt-workbench .pvt-mapping-panel:has(>.pvt-mapping-library:not([hidden]))>.pvt-mapping-library::details-content{display:contents}
+.pvt-workbench .pvt-mapping-library>.pvt-catalog-body{align-self:stretch;width:100%}
+
+/* Compact catalog controls while preserving the inspector's editing guidance. */
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel):has(>.pvt-mapping-library:not([hidden]))>.pvt-mapping-initial-hint{display:none}
+.pvt-workbench .pvt-mapping-panel:has(>.pvt-mapping-library:not([hidden]))>.pvt-managed-handle{min-height:32px;padding:3px 0;margin:0 0 4px}
+.pvt-workbench .pvt-mapping-panel:has(>.pvt-mapping-library:not([hidden]))>.pvt-mapping-tabs{padding:0 0 4px;margin:0 0 4px;gap:6px}
+.pvt-workbench .pvt-mapping-panel:has(>.pvt-mapping-library:not([hidden]))>.pvt-mapping-tabs button{min-height:32px;padding:5px 8px}
+.pvt-workbench .pvt-mapping-panel:has(>.pvt-mapping-library:not([hidden]))>.pvt-mapping-library{gap:3px}
+.pvt-workbench .pvt-mapping-library>.pvt-catalog-body{gap:3px}
+.pvt-workbench .pvt-catalog-body>.pvt-catalog-toolbar :is(input,select){min-height:32px;padding:5px 8px}
+.pvt-workbench .pvt-catalog-body>.pvt-catalog-preview:not([hidden]){padding:4px 6px;gap:5px}
+.pvt-workbench .pvt-catalog-body>.pvt-catalog-preview button{min-height:32px;padding:5px 8px}
+.pvt-workbench .pvt-mapping-library>.pvt-import-box:not([open]){padding:0;margin:0}
+.pvt-workbench .pvt-mapping-library>.pvt-import-box>summary{min-height:28px;display:list-item;cursor:pointer;padding:4px 0;box-sizing:border-box}
+.pvt-workbench .pvt-catalog-body .pvt-catalog-card img{height:72px}
+
+/* Selected object inspector: one clipped scrolling body below the tabs. */
+.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel):not(.pvt-inline-sound-panel):has(>.pvt-mapping-inspector:not([hidden])){
+ width:min(370px,calc(100vw - 24px));height:calc(100dvh - 110px);
+ display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box
+}
+.pvt-workbench .pvt-mapping-panel:has(>.pvt-mapping-inspector:not([hidden]))>:is(.pvt-managed-handle,.pvt-mapping-tabs){
+ position:static;flex:0 0 auto;background:var(--wb-bg)
+}
+.pvt-workbench .pvt-mapping-panel:has(>.pvt-mapping-inspector:not([hidden]))>.pvt-mapping-inspector:not([hidden]){
+ flex:1 1 0;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;align-content:start
+}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-transform{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-transform fieldset{min-width:0;margin:0;padding:8px;border:1px solid var(--wb-line);border-radius:var(--fs-radius)}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-axes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-transform label{display:flex;flex-direction:column;align-items:stretch;gap:4px;min-width:0;margin:0}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-transform>label{display:grid;grid-template-columns:minmax(0,1fr) minmax(90px,110px);align-items:center}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-transform input{
+ box-sizing:border-box;width:100%;min-width:0;padding:6px 5px;font-variant-numeric:tabular-nums;
+ appearance:textfield;-moz-appearance:textfield
+}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-transform input::-webkit-inner-spin-button,
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-transform input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.pvt-workbench .pvt-mapping-axes input[data-axis=x]{border-bottom-color:#df6970}
+.pvt-workbench .pvt-mapping-axes input[data-axis=y]{border-bottom-color:#57b878}
+.pvt-workbench .pvt-mapping-axes input[data-axis=z]{border-bottom-color:#619bea}
+
+
+/* Numeric controls in the selected-object inspector. */
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-number{display:grid;grid-template-columns:minmax(0,1fr) 19px;gap:2px;min-width:0;align-items:end}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-number label{min-width:0}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-number input{padding-inline:3px;min-width:0}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-stepper{display:flex;flex-direction:column;height:31px}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-stepper button{
+ width:19px;min-width:0;min-height:0;height:50%;padding:0;margin:0;line-height:1;
+ font-size:12px;border-radius:3px;cursor:pointer
+}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-stepper button:hover{border-color:var(--wb-accent);background:var(--wb-raised)}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-stepper button:focus-visible{outline:2px solid var(--wb-accent);outline-offset:1px;z-index:1}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-stepper button:active{background:var(--wb-accent);color:var(--wb-bg)}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-transform>.pvt-mapping-number{grid-template-columns:minmax(0,1fr) 19px}
+.pvt-workbench .pvt-mapping-inspector .pvt-mapping-transform>.pvt-mapping-number label{display:grid;grid-template-columns:minmax(0,1fr) minmax(80px,110px);align-items:center}

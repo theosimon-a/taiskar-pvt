@@ -1,0 +1,2 @@
+importScripts('pvt_full_core.js');
+self.onmessage=e=>{try{const {channels,sampleRate}=e.data,result=PVT_FULL_CORE.analyze(channels,sampleRate,value=>self.postMessage({progress:value}));const transfer=['beats','kicks','kickStrength','features','tempo','confidence'].map(k=>result[k].buffer);self.postMessage({result},transfer);}catch(error){self.postMessage({error:error.message||'Falha na análise Full.'});}};

@@ -1,0 +1,68 @@
+/* Final workspace layout; instruments retain their own geometry and behavior. */
+:root{--pvt-tray-height:0px}
+.pvt-workbench .topbar{padding:10px 14px 10px 140px;gap:6px;min-height:60px}
+.pvt-workbench .brand{top:13px;left:16px}.pvt-workbench .brand strong{font-size:19px;letter-spacing:.18em}
+.pvt-primary-tools{padding-left:8px;border-left:1px solid var(--wb-line);gap:5px}
+.pvt-workbench .pvt-maps-open{max-width:190px}.pvt-workbench :is(.topbar,#pe-top)>button,.pvt-primary-tools>button,.pvt-primary-tools>a{min-height:34px;font-size:12px}
+.pvt-workbench #tools{width:min(340px,calc(100vw - 24px));border-radius:10px;box-shadow:0 14px 42px #0005;padding:17px;z-index:290}
+.pvt-workbench #stage-menu .two{border-radius:8px;gap:7px;padding:11px}.pvt-workbench #stage-menu button{min-height:32px}
+.pvt-managed-window{position:fixed!important;margin:0!important;transform:none!important;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-gutter:stable;border-radius:10px!important;isolation:isolate}
+.pvt-workbench .pvt-managed-window{box-shadow:0 14px 48px #0005,inset 0 1px 0 #ffffff0c;transition:border-color .12s,box-shadow .12s}
+.pvt-workbench .pvt-window-front{z-index:var(--pvt-window-z,260)!important;border-color:var(--wb-accent);box-shadow:0 16px 48px #0006,inset 0 1px 0 #ffffff12}
+.pvt-workbench .pvt-window-minimized{display:none!important}
+.pvt-workbench .pvt-managed-window>.pvt-managed-handle{display:flex;position:sticky;top:-14px;z-index:8;align-items:center;gap:7px;min-height:44px;padding:12px 0 10px;margin:0 0 10px;background:var(--wb-bg);border-bottom:1px solid var(--wb-line);cursor:grab;touch-action:none;user-select:none}
+.pvt-managed-handle :is(h2,strong){flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;letter-spacing:.06em!important;font-size:12px!important;line-height:1.4}
+.pvt-managed-handle>button{flex:0 0 auto;width:auto;min-width:28px;min-height:28px;margin:0!important;line-height:1.1}
+.pvt-managed-handle>.pvt-window-minimize{width:28px;padding:4px;font-size:16px;line-height:18px}
+.pvt-window-dragging,.pvt-window-dragging .pvt-managed-handle{cursor:grabbing!important}.pvt-window-dragging{user-select:none}
+.pvt-workbench .pvt-window-tray{position:fixed;left:10px;right:10px;bottom:8px;z-index:295;height:42px;display:flex;gap:7px;align-items:center;padding:5px 7px;border:1px solid var(--wb-line);border-radius:10px;background:var(--wb-bg);box-shadow:0 8px 30px #0005;pointer-events:auto}
+.pvt-workbench .pvt-window-tray[hidden]{display:none!important}.pvt-window-tasks{flex:1;min-width:0;display:flex;gap:6px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.pvt-window-tray button{font:11px 'Segoe UI',sans-serif;flex:0 0 auto;padding:6px 10px;min-height:28px;border:1px solid var(--wb-line);border-radius:6px;background:var(--wb-raised);color:var(--wb-text);cursor:pointer}
+.pvt-window-tasks .pvt-window-task{max-width:230px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pvt-window-task[aria-pressed=true]{border-color:var(--wb-accent);box-shadow:inset 0 -2px var(--wb-accent)}
+.pvt-workbench #pvt-music-bars{left:auto!important;right:14px!important;top:auto!important;bottom:calc(var(--pvt-tray-height) + 14px)!important;transform:none!important;width:min(410px,calc(100vw - 28px))!important;max-width:410px;max-height:min(42dvh,calc(100dvh - var(--wb-head) - 90px));overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-gutter:stable;padding:3px;gap:7px;pointer-events:auto;z-index:225}
+.pvt-workbench:has(#pe-tools) #pvt-music-bars{right:calc(370px + 14px)!important;width:min(410px,calc(100vw - 398px))!important}
+.pvt-workbench .pvt-player-slot{display:none!important}
+.pvt-workbench.pvt-players-shelved .pvt-music-bar,.pvt-workbench.pvt-players-shelved #pvt-music-bars{visibility:hidden;pointer-events:none}
+.pvt-workbench .actions{bottom:calc(var(--pvt-tray-height) + 15px)}.pvt-workbench .key-help{bottom:calc(var(--pvt-tray-height) + 65px);font-size:9px}
+.pvt-workbench .pvt-save-feedback{bottom:calc(var(--pvt-tray-height) + 16px);right:auto;left:50%;transform:translateX(-50%);max-width:min(440px,calc(100vw - 32px));box-shadow:0 8px 25px #0005;border:1px solid var(--wb-line);border-radius:8px;z-index:299}
+.pvt-workbench .pvt-mapping-tabs{gap:8px;border-bottom:1px solid var(--wb-line);padding-bottom:10px}.pvt-workbench .pvt-mapping-panel:not(.pvt-stage-panel){width:min(430px,calc(100vw - 24px))}
+.pvt-workbench .pvt-catalog-grid{max-height:32dvh;gap:9px;padding:3px}.pvt-workbench .pvt-catalog-card{border-radius:8px;box-shadow:none}.pvt-workbench .pvt-catalog-card img{height:112px;border-radius:5px}.pvt-workbench .pvt-catalog-card strong{font-size:12px;min-height:32px}
+.pvt-workbench .pvt-catalog-preview{position:sticky;bottom:-12px;background:var(--wb-bg);padding:12px 0 8px;margin-top:10px;z-index:4}.pvt-workbench .pvt-catalog-preview button{min-height:32px}
+.pvt-workbench .pvt-mapping-inspector .mapping-gizmo-tools{gap:6px;padding:9px;border-radius:7px}.pvt-workbench .pvt-mapping-inspector input[type=number]{min-height:30px}
+.pvt-workbench .pvt-vj-panel{width:min(380px,calc(100vw - 24px));max-height:min(620px,calc(100dvh - var(--wb-head) - 76px))}.pvt-workbench .pvt-vj-tabs{top:43px;gap:5px;border-bottom:1px solid var(--wb-line)}
+.pvt-workbench .pvt-stage-control{width:min(610px,calc(100vw - 24px))}.pvt-workbench .pvt-engineer-actions{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.pvt-workbench .pvt-engineer-row{min-width:0}.pvt-workbench .pvt-engineer-row span{overflow-wrap:anywhere;min-width:0}
+.pvt-workbench .pvt-dj-header{padding-inline:0}.pvt-workbench .pvt-dj-visuals{top:45px}.pvt-workbench .pvt-dj-decks{gap:12px}
+.pvt-workbench :is(.pvt-library-dialog,.pvt-boost-dialog){max-height:calc(100dvh - 40px);overscroll-behavior:contain;scrollbar-width:thin;box-shadow:0 24px 70px #0007}
+@media(max-width:1100px){.pvt-workbench .topbar{padding-left:112px}.pvt-workbench .pvt-primary-tools{order:2}.pvt-workbench .pvt-maps-open{max-width:155px}}
+@media(max-width:950px){.pvt-workbench:has(#pe-tools) #pvt-music-bars{right:334px!important;width:min(390px,calc(100vw - 348px))!important}}
+@media(max-width:700px){.pvt-workbench .topbar{padding:8px 9px 8px 90px}.pvt-workbench .brand{left:9px;top:13px}.pvt-workbench .brand strong{font-size:16px}.pvt-workbench .pvt-primary-tools{width:auto;border:0;padding:0;flex-wrap:wrap}.pvt-workbench :is(.topbar,#pe-top)>button,.pvt-primary-tools>button,.pvt-primary-tools>a{padding:7px 8px;font-size:11px}.pvt-window-tray>button{font-size:10px;padding:6px}.pvt-window-tasks .pvt-window-task{max-width:165px}.pvt-workbench #tools{left:10px}.pvt-workbench .key-help{display:none}}
+@media(max-width:680px){.pvt-workbench:has(#pe-tools) #pvt-music-bars{right:294px!important;width:calc(100vw - 308px)!important;min-width:0}.pvt-workbench .pvt-engineer-row{display:grid;grid-template-columns:22px minmax(80px,1fr) 42px;gap:6px}.pvt-workbench .pvt-engineer-row input[type=range]{width:100%;grid-column:2/-1}.pvt-workbench .pvt-engineer-row select{grid-column:2/-1}}
+@media(prefers-reduced-motion:reduce){.pvt-workbench .pvt-managed-window{transition:none}}
+
+/* Acoustic editor keeps a usable canvas on narrow screens. */
+.pvt-workbench:has(#pe-top){--pe-side:370px}.pvt-workbench.pvt-acoustic-collapsed{--pe-side:0px!important}.pvt-workbench #pe-tools[hidden]{display:none!important}.pvt-workbench #pe-tools{bottom:var(--pvt-tray-height)}
+.pvt-workbench:has(#pe-top) #scene{width:calc(100% - var(--pe-side));height:calc(100% - var(--wb-head) - 86px - var(--pvt-tray-height))}.pvt-workbench:has(#pe-top) :is(#pe-views,#status){right:var(--pe-side)}.pvt-workbench:has(#pe-top) #status{bottom:var(--pvt-tray-height)}
+.pvt-workbench:has(#pe-top) #pvt-music-bars{right:calc(var(--pe-side) + 14px)!important;width:min(410px,calc(100vw - var(--pe-side) - 28px))!important;bottom:calc(var(--pvt-tray-height) + 54px)!important}
+.pvt-workbench .pvt-acoustic-toggle[aria-pressed=true]{border-color:var(--wb-accent)}
+@media(max-width:950px){.pvt-workbench:has(#pe-top){--pe-side:320px}}
+@media(max-width:680px){.pvt-workbench:has(#pe-top){--pe-side:280px}}
+
+.pvt-workbench .pvt-mapping-tabs{top:44px}
+
+@media(max-width:680px){.pvt-workbench .pvt-engineer-row small,.pvt-workbench .pvt-engineer-row select{grid-column:1/-1}.pvt-workbench .pvt-engineer-row input[type=range]{grid-column:1/3}.pvt-workbench .pvt-engineer-row output{grid-column:3}}
+
+/* Alpha 1.0: no bottom taskbar. Recovery remains in Janelas. */
+:root{--pvt-tray-height:0px!important}
+.pvt-window-tray{display:none!important}
+.pvt-workbench .pvt-dj-panel{width:min(790px,calc(100vw - 24px));overflow:hidden;scrollbar-gutter:auto;padding:9px}
+.pvt-workbench .pvt-dj-visuals{grid-template-columns:minmax(0,1fr) minmax(0,1fr);position:relative;top:auto;margin-bottom:6px}
+.pvt-workbench .pvt-dj-visuals .pvt-dj-grid-canvas{height:56px}
+.pvt-workbench .pvt-dj-deck{padding:7px 9px}
+.pvt-workbench .pvt-dj-channel{margin:6px 0;gap:8px}
+.pvt-workbench .pvt-dj-knobs{gap:4px;padding-top:0}
+.pvt-workbench .pvt-dj-knob{grid-template-rows:18px 18px}
+.pvt-workbench .pvt-dj-panel>.pvt-managed-handle{min-height:32px;padding:4px 0;margin-bottom:6px}
+.pvt-workbench .pvt-dj-lock{margin-top:4px;padding:4px 0}
+.pvt-workbench .pvt-dj-track{height:20px;padding:3px 0}
+.pvt-workbench .pvt-dj-panel .pvt-dj-level,.pvt-workbench .pvt-dj-panel .pvt-dj-vu{max-height:170px}
+.pvt-workbench .pvt-dj-panel .pvt-dj-help{display:none}

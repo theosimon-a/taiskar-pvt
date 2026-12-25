@@ -1,0 +1,13 @@
+{
+  "format": "PVT_MAP/1",
+  "id": "map-rave-primeira-noite",
+  "name": "Primeira Noite",
+  "template": "bosque-aurora",
+  "updatedAt": "2026-12-18T01:23:00.000Z",
+  "storage": {
+    "pvt-stages-v1": "{\"format\":\"PVT_STAGES/1\",\"stages\":[{\"id\":\"stage1\",\"name\":\"Pista da Clareira\",\"x\":-59,\"z\":-3,\"soundX\":-59,\"soundZ\":-3,\"heading\":0,\"face\":\"south\",\"color\":\"#ffb16b\",\"builtin\":false}],\"deleted\":[]}",
+    "pvt-mapping-v1": "{\"format\":\"PVT_MAPPING/1\",\"patches\":{\"mapping:1\":{\"heading\":0,\"stage\":\"stage1\",\"band\":\"both\",\"stereo\":\"right\",\"enabled\":true,\"level\":100},\"mapping:2\":{\"heading\":0,\"stage\":\"stage1\",\"band\":\"both\",\"stereo\":\"left\",\"enabled\":true,\"level\":100},\"mapping:3\":{\"heading\":0,\"stage\":\"stage1\",\"customName\":\"Tablado da clareira\"},\"mapping:4\":{\"heading\":0,\"stage\":\"stage1\",\"customName\":\"Cabine da pista\"},\"mapping:5\":{\"heading\":0,\"scale\":0.82,\"stage\":\"none\",\"customName\":\"Balcão de bar\"}},\"added\":[{\"id\":\"mapping:1\",\"key\":\"pvt_spk_top_duas_vias\",\"x\":-62.6,\"y\":2.3,\"z\":-5},{\"id\":\"mapping:2\",\"key\":\"pvt_spk_top_duas_vias\",\"x\":-55.4,\"y\":2.3,\"z\":-5},{\"id\":\"mapping:3\",\"key\":\"pvt_spk_original_deck_1\",\"x\":-59,\"y\":2.3,\"z\":-3},{\"id\":\"mapping:4\",\"key\":\"pvt_spk_original_booth_0\",\"x\":-59,\"y\":3.1,\"z\":-3.6},{\"id\":\"mapping:5\",\"key\":\"pvt_spk_original_booth_0\",\"x\":-48,\"y\":2.3,\"z\":2.65}],\"serial\":5}",
+    "taiskar-pvt-standalone-acoustics-v1": "{\"format\":\"TAISKAR_ADM_PVT_ACOUSTICS/1\",\"enabled\":true,\"stages\":{\"stage1\":{\"gainDb\":0,\"room\":50,\"muffle\":50}},\"zones\":[]}",
+    "pvt-openair-reverb-settings-v1": "{\"stage1\":{\"amount\":100,\"seconds\":0.56,\"spread\":100,\"tail\":100,\"highpass\":210,\"lowpass\":5800,\"distanceDamping\":100}}"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "taiskar-pvt",
+  "version": "0.9.0",
+  "private": true,
+  "description": "Taiskar PVT Festival Simulator Tycoon - public development snapshot",
+  "scripts": {
+    "start": "node game/tools/rave-server.cjs"
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}

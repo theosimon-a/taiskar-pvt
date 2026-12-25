@@ -1,0 +1,2 @@
+/* The two west diagonal poles obstruct the main PA: omit geometry and the matching colliders together. */
+(function(root){'use strict';const key='pvt_rave_main_canopy',poleIndices=Object.freeze([3,5]);root.PVT_CANOPY_CLEARANCE=Object.freeze({key,poleIndices,hiddenPole:(model,index)=>model===key&&poleIndices.includes(index),hiddenPrimitive:(model,primitive,index)=>model===key&&primitive.count===36&&poleIndices.includes(index-1)});})(globalThis);

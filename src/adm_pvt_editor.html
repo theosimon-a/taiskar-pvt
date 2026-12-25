@@ -1,0 +1,106 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PVT ADM · Editor de som</title><link id="pvt-player-style" rel="stylesheet" href="taiscar_pvt_audio.css"><link rel="stylesheet" href="taiscar_pvt_vj.css"><link rel="stylesheet" href="adm_pvt_editor.css">
+<link rel="stylesheet" href="pvt_inline_sound.css"><script>globalThis.TAISKAR_ADM_PVT_EDITOR_PAGE=true;</script><link rel="stylesheet" href="pvt_dj_mixer.css"><link rel="stylesheet" href="pvt_maps.css"><link rel="stylesheet" href="pvt_theme.css"><link rel="stylesheet" href="pvt_workbench.css"><link rel="stylesheet" href="pvt_ui_polish.css"><link rel="stylesheet" href="pvt_rig.css"><link rel="stylesheet" href="pvt_spatial_view.css"><link rel="stylesheet" href="pvt_flagship.css"><link rel="stylesheet" href="pvt_show_ui.css"><script defer src="pvt_graphics.js"></script><script defer src="pvt_clean_ui.js"></script><script defer src="pvt_window_layout.js"></script><script defer src="pvt_detached.js"></script><script defer src="pvt_windows.js"></script><script defer src="pvt_workbench.js"></script><script defer src="pvt_catalog_browser.js"></script></head><body>
+<div id="pe-top"><h1>PVT · EDITOR</h1><small>Runtime ADM · laboratório de som</small><span class="pe-space"></span><select id="pe-stage-select" aria-label="Pista no editor"></select><button id="pe-music-current">Música da pista</button><button id="pe-vj-current">VJ da pista</button><button id="pe-back" class="pe-primary">Salvar e voltar à PVT ADM</button></div>
+<nav id="pe-views" aria-label="Câmeras do visor"><button data-view="main">Principal</button><button data-view="roof">Mainfloor</button><button data-view="sound">Funktion-One</button><button data-view="second">Secundário</button><button data-view="camp">Camping</button><button data-view="entry">Chegada</button><button data-view="top">Visão geral</button><button id="pvt-boost-settings">BOOST</button><button id="pause">Pausar efeitos</button></nav>
+<canvas id="scene" aria-label="Visor PVT · WASD caminha, arraste para olhar e roda aproxima"></canvas><aside id="pe-tools" aria-label="Ferramentas do editor PVT">
+  <div class="pe-tabs">
+    <strong>Calibração acústica</strong>
+    <span>Pinte e confira a cobertura diretamente no cenário.</span>
+  </div>
+  <div class="pe-card-grid">
+    <section class="pe-card pe-acoustic-card" aria-labelledby="pe-acoustic-title">
+      <div class="pe-card-heading">
+        <h2 id="pe-acoustic-title">Camada acústica</h2>
+        <span class="pe-card-kicker">Ganho direto previsto</span>
+      </div>
+      <div class="pe-ground-controls">
+        <label class="pe-check"><input id="pe-heat-visible" type="checkbox" checked> Heatmap no terreno</label>
+        <label class="pe-control-label" for="pe-heat-opacity">Opacidade <span><input id="pe-heat-opacity" type="range" min="0" max="80" value="40" aria-label="Opacidade do heatmap"><output id="pe-heat-opacity-value" for="pe-heat-opacity">40%</output></span></label>
+        <label class="pe-select" for="pe-heat-band">Banda
+          <select id="pe-heat-band" aria-label="Banda do heatmap">
+            <option value="all">Conjunto</option>
+            <option value="sub">Grave · 35–160 Hz</option>
+            <option value="both">Médio + agudo</option>
+            <option value="mid">Médio · 160–2500 Hz</option>
+            <option value="high">Agudo · 2500 Hz+</option>
+          </select>
+        </label>
+        <button id="pe-flight" aria-pressed="false" type="button">Voo de escuta · desativado</button>
+      </div>
+      <p id="pe-heat-progress" class="pe-heat-progress" role="status">Aguardando leitura do terreno…</p>
+      <div class="pe-intensity" role="img" aria-label="Legenda de ganho direto previsto; áreas sem cobertura ficam transparentes">
+        <div class="pe-intensity-bar"></div>
+        <div class="pe-intensity-labels"><span>Sem cobertura</span><span>Ganho previsto baixo</span><span>Ganho previsto alto</span></div>
+      </div>
+    </section>
+    <section class="pe-card pe-paint-card" aria-labelledby="pe-paint-title">
+      <div class="pe-card-heading">
+        <h2 id="pe-paint-title">Pintura da área</h2>
+        <span class="pe-card-kicker">Esquerdo pinta · direito gira</span>
+      </div>
+      <p id="pe-position" class="pe-position">Escuta · preparando…</p>
+      <div class="pe-toolbar" role="group" aria-label="Ferramenta de pintura">
+        <button data-pe-tool="listen" aria-pressed="true" type="button">Ouvir ponto</button>
+        <button data-pe-tool="select" type="button">Selecionar</button>
+        <button data-pe-tool="circle" type="button">Círculo</button>
+        <button data-pe-tool="paint" type="button">Pincel</button>
+        <button data-pe-tool="erase" type="button">Borracha</button>
+      </div>
+      <label class="pe-select">Tipo de área <select id="pe-zone" aria-label="Tipo de área sonora"></select></label>
+      <label class="pe-select">Área em edição <select id="pe-area-select" aria-label="Área em edição"></select></label>
+      <div class="pe-row pe-area-actions"><button id="pe-new-area" type="button">Nova área</button></div>
+      <div id="pe-brush-controls"></div>
+      <details class="pe-help">
+        <summary>Como as áreas se misturam</summary>
+        <p>Dimmer em 100% preserva a contribuição da pista; 0% a remove na área. A distância das caixas continua valendo. Transição suaviza as outras pistas; exclusividade reduz as demais.</p>
+      </details>
+      <div id="pe-map-box" class="pe-map-box">
+        <canvas id="pe-map" width="512" height="512" aria-label="Mapa pintável das áreas sonoras PVT"></canvas>
+        <div id="pe-legend" class="pe-legend" aria-label="Cores das pistas"></div>
+      </div>
+      <p class="pe-muted pe-area-count" id="pe-area-count"></p>
+      <div class="pe-row pe-map-actions">
+        <button id="pe-undo" type="button">Desfazer</button>
+        <button id="pe-redo" type="button">Refazer</button>
+        <button id="pe-expand" type="button">Ampliar mapa</button>
+      </div>
+    </section>
+  </div>
+  <section class="pe-card pe-signal-card" aria-labelledby="pe-signal-title">
+    <div class="pe-card-heading">
+      <h2 id="pe-signal-title">Sinal</h2>
+      <span class="pe-card-kicker">Ajustes por pista</span>
+    </div>
+    <button id="pe-compare" aria-pressed="true" type="button">Ouvindo edição · comparar com original</button>
+    <div id="pe-stage-controls" class="pe-stage-grid"></div>
+    <details class="pe-help">
+      <summary>O que os medidores mostram</summary>
+      <p>RMS em dBFS é o nível médio da fonte digital antes dos efeitos, não pressão sonora. Ganho local é a atenuação no ponto. Reverb e abafamento em 50% preservam o padrão atual.</p>
+    </details>
+  </section>
+  <section class="pe-card pe-profile-card" aria-labelledby="pe-profile-title">
+    <div class="pe-card-heading">
+      <h2 id="pe-profile-title">Perfil de calibração</h2>
+      <span class="pe-card-kicker">Separado dos saves de jogo</span>
+    </div>
+    <details class="pe-help">
+      <summary>Sobre o perfil</summary>
+      <p>A PVT e o ADM compartilham este perfil de som. Música escolhida permanece somente na sessão.</p>
+    </details>
+    <div class="pe-row pe-profile-tools">
+      <button id="pe-export" type="button">Exportar JSON</button>
+      <button id="pe-import" type="button">Importar JSON</button>
+      <button id="pe-reset" type="button">Restaurar original</button>
+    </div>
+    <input id="pe-import-file" type="file" accept=".json,application/json" hidden>
+    <p id="pe-toast" role="status"></p>
+    <div class="pe-action-footer">
+      <button id="pe-save" class="pe-primary" type="button">Aplicar e salvar</button>
+      <button id="pe-close-inline" type="button" hidden>Fechar</button>
+    </div>
+  </section>
+</aside><div id="status" role="status">Preparando PVT…</div>
+<script src="pvt_development_config.js"></script><script src="pvt_starter_terrain.js"></script><script src="pvt_map_templates.js"></script><script src="pvt_video_core.js"></script><script src="pvt_maps.js"></script><script src="pvt_world_core.js"></script><script src="pvt_world_terrain.js"></script><script src="pvt_development_boot.js"></script><script src="pvt_world_apply.js"></script><script src="pvt_ground_atmosphere.js"></script><script src="taiscar_pvt_rave.js"></script><script src="pvt_stages.js"></script><script src="pvt_map_views.js"></script><script src="pvt_canopy_clearance.js"></script><script src="pvt_transform.js"></script><script src="pvt_speaker_catalog.js"></script><script src="pvt_sound_systems.js"></script><script src="pvt_speaker_motion.js"></script><script src="pvt_import_codec.js"></script><script src="pvt_glb_import.js"></script><script src="art/pvt-tendas-v3/catalogo.js"></script><script src="art/pvt-palcos-3d/catalogo.js"></script><script src="art/pvt-artes-palco/catalogo.js"></script><script src="pvt_asset_library.js"></script><script src="pvt_npc_catalog_data.js"></script><script src="pvt_mapping_npcs.js"></script><script src="pvt_mapping.js"></script><script src="pvt_walkable.js"></script><script src="pvt_terrain_acoustics.js"></script><script src="pvt_emitter_spatial.js"></script><script src="pvt_engineer_meters.js"></script><script src="pvt_additive_routing.js"></script><script src="pvt_mapping_audio.js"></script><script src="taiscar_pvt_stage_parts.js"></script><script src="taiscar_pvt_features.js"></script><script src="pvt_spatial_view.js"></script><script src="pvt_show_rig.js"></script><script src="pvt_rig_editor.js"></script><script src="taiscar_pvt_vj.js"></script><script src="taiscar_pvt_lights.js"></script><script src="pvt_light_show.js"></script><script src="pvt_vj_presets.js"></script><script src="taiscar_pvt_clock.js"></script><script src="pvt_speaker_fit.js"></script><script src="taiscar_pvt_sonic.js"></script><script src="pvt_openair_reverb.js"></script><script src="pvt_saturation_link.js"></script><script src="taiscar_pvt_boost.js"></script><script src="adm_pvt_acoustics.js"></script><script src="adm_pvt_acoustic_route.js"></script><script src="pvt_full_core.js"></script><script src="pvt_library_codec.js"></script><script src="pvt_music_library.js"></script><script src="pvt_full_analysis.js"></script><script src="pvt_set_analysis.js"></script><script src="pvt_mix_core.js"></script><script src="pvt_mix_analysis.js"></script><script src="pvt_player_drag.js"></script><script src="pvt_dj_tempo.js"></script><script src="pvt_dj_sync.js"></script><script src="pvt_dj_controls.js"></script><script src="pvt_dj_mixer.js"></script><script src="taiscar_pvt_audio.js"></script><script src="pvt_engineer_heat.js"></script><script src="pvt_engineer_map.js"></script><script src="pvt_stage_control.js"></script><script src="pvt_stage_editor.js"></script><script src="pvt_state_sync.js"></script><script src="pvt_flight.js"></script><script src="taiscar_pvt.js"></script><script src="pvt_surface_materials.js"></script><script src="pvt_clip_codec.js"></script><script src="pvt_vehicle.js"></script><script src="pvt_player_25d_data.js"></script><script src="pvt_player_views_data.js"></script><script src="pvt_player_view.js"></script><script src="pvt_player_fp_data.js"></script>
+<script src="pvt_player_fp.js"></script>
+<script src="pvt_player_25d.js"></script><script src="taiscar_characters.js"></script><script src="pvt_map_capture.js"></script><script src="adm_pvt_editor.js"></script><script src="pvt_sound_ground.js"></script><script src="pvt_crowd.js"></script><script src="pvt_show_project.js"></script><script src="pvt_show_sequence.js"></script>
+<script src="pvt_show_automation.js"></script><script src="pvt_show_store.js"></script><script src="pvt_show_adapters.js"></script><script src="pvt_show_director.js"></script><script src="pvt_show_ui.js"></script><script src="adm_pvt_editor_view.js"></script><script src="pvt_maps_ui.js"></script></body></html>

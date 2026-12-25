@@ -1,0 +1,45 @@
+TAISKAR PVT SIMULATOR — V0.9
+THIRD-PARTY NOTICES / AVISOS DE TERCEIROS
+
+Node.js v26.15.0 (Windows x64)
+Copyright Node.js contributors. See the unabridged license and third-party
+component notices included as NODE-LICENSE.txt in the runtime archive (and
+in this distribution's accompanying license directory, if present).
+Official release: https://nodejs.org/dist/v26.15.0/
+The Node.js project and its contributors do not endorse this game.
+
+Microsoft Edge WebView2 SDK 1.0.4402.50
+The native Windows host includes the statically linked WebView2 loader.
+Copyright (C) Microsoft Corporation. All rights reserved.
+See WEBVIEW2-SDK-1.0.4402.50-LICENSE.txt and
+WEBVIEW2-SDK-1.0.4402.50-NOTICE.txt for the complete supplied notices.
+Official SDK: https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.4402.50/
+The Microsoft Edge WebView2 Evergreen Runtime is a separate Microsoft
+prerequisite, not a part of this game's distribution. Download if needed:
+https://developer.microsoft.com/microsoft-edge/webview2/#download-section
+
+Microsoft Visual C++ / Windows
+The native launcher and Windows host use Microsoft C++ runtime components
+linked as part of the executable and Windows APIs. The compiler, SDK and
+development tools themselves are not distributed. Microsoft trademarks
+belong to their respective owners; no endorsement is claimed.
+Microsoft redistribution references:
+https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution
+https://visualstudio.microsoft.com/license-terms/
+
+Local data and Microsoft WebView2
+The game stores progress and settings locally and may use a loopback server.
+Music that a player selects from their own files is not included in this
+distribution. Users must ensure that their use of any selected material
+is authorized. The Microsoft Edge WebView2 Runtime may collect diagnostic
+information according to Microsoft and Windows settings. Microsoft Defender
+SmartScreen may collect and send user/device information to Microsoft as
+described in Microsoft's privacy statement and WebView2 privacy information:
+https://privacy.microsoft.com/privacystatement
+https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/data-privacy
+
+The V0.9 package does not include a bundled soundtrack or third-party sound
+effects. Software, art, logos and all other assets retain their applicable
+rights. Free access to the game is not a grant to redistribute every asset
+or to reuse third-party trademarks. Expressly licensed components are
+identified in their individual notices and license files.

@@ -1,0 +1,9 @@
+{
+  "versao": "0.9",
+  "tipo": "RELEASE",
+  "sourceBaseline": "R30.7.2 #011",
+  "sourceManifestSha256": "7f34d0d975177e6c0a5cb744ba4abc1de8480f8d36a13411b37596288c07f13b",
+  "platform": "Windows x64",
+  "includedSoundEffects": false,
+  "playerAudioImport": true
+}

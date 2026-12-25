@@ -1,0 +1,1 @@
+importScripts('pvt_mix_core.js');self.onmessage=e=>{try{const result=PVT_MIX_CORE.analyze(e.data,p=>self.postMessage({progress:p}));self.postMessage({result});}catch(error){self.postMessage({error:error.message||'Falha na grade Mix.'});}};

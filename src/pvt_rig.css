@@ -1,0 +1,28 @@
+.pvt-rig-map,.pvt-engineer-map{position:relative;height:220px;margin:10px 0;border:1px solid var(--wb-line,#566);border-radius:8px;background:repeating-linear-gradient(0deg,transparent 0 21px,#8b8bb615 22px),repeating-linear-gradient(90deg,#111420 0 21px,#373b4f 22px);overflow:hidden}.pvt-rig-map>button,.pvt-engineer-map>button{position:absolute;transform:translate(-50%,-50%);padding:4px 5px!important;font-size:9px!important;min-width:18px;max-width:90px}.pvt-rig-map>button[aria-pressed=true],.pvt-engineer-map>button[aria-pressed=true]{outline:2px solid #89f5d2}.pvt-engineer-map>button:after{content:'↑';display:inline-block;transform:rotate(var(--heading));margin-left:3px}.pvt-engineer-map>button[data-enabled=false]{opacity:.35}.pvt-rig-cabinet{position:absolute;width:6px;height:6px;background:#a9b8cd;transform:translate(-50%,-50%)}.pvt-vj-panel .pvt-rig-form label{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:7px 0}.pvt-rig-form input,.pvt-rig-form select{max-width:150px;min-width:0}.pvt-engineer-vu{height:7px;background:#10151d;overflow:hidden;min-width:70px;position:relative;border:1px solid #526459}.pvt-engineer-vu>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#45d4ae,#d6d671,#ef686f);transition:width .12s}.pvt-engineer-vu-label{font:9px Consolas,monospace}.pvt-engineer-row .pvt-engineer-vu{grid-column:2/-1}.pvt-engineer-row[hidden]{display:none!important}.pvt-ui-clean #scene{visibility:visible!important}.pvt-ui-clean>body>*:not(#scene):not(script):not(style):not(link):not(audio):not(input){visibility:hidden!important;pointer-events:none!important}
+
+.pvt-ui-clean body>*:not(#scene) *{visibility:hidden!important}.pvt-ui-clean dialog::backdrop{background:transparent!important}.pvt-workbench .pvt-engineer-row{display:grid;grid-template-columns:22px minmax(100px,1fr) 40px 65px 85px;gap:6px;align-items:center}.pvt-workbench .pvt-engineer-row>input[type=range]{grid-column:2/5;width:100%}.pvt-engineer-row>output{grid-column:5}.pvt-engineer-vu{grid-column:2/5}.pvt-engineer-vu-label{grid-column:5}@media(max-width:600px){.pvt-workbench .pvt-engineer-row{grid-template-columns:22px minmax(80px,1fr) 40px}.pvt-engineer-row>select,.pvt-engineer-row>small:not(.pvt-engineer-vu-label){grid-column:2/4}.pvt-workbench .pvt-engineer-row>input[type=range],.pvt-engineer-row .pvt-engineer-vu{grid-column:2/3}.pvt-engineer-row>output,.pvt-engineer-vu-label{grid-column:3}}
+.pvt-engineer-heat{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;image-rendering:auto;opacity:.82}.pvt-engineer-map>button{z-index:1}.pvt-engineer-heat-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.pvt-engineer-heat-status{display:block;color:#b9c5d2}.pvt-engineer-heat-status:after{content:' · azul −60 dBFS → vermelho 0 dBFS';}
+.pvt-engineer-map>button[aria-pressed=true]{outline:3px solid #b8fff0;box-shadow:0 0 0 3px #073e42,0 0 12px #8ffff0}.pvt-engineer-map>button[aria-pressed=true]:before{content:"✓ ";font-weight:bold;color:#fff}
+
+/* Lighting inspector: stable three-column dimmers, wrapping action groups. */
+.pvt-vj-panel .pvt-rig-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:8px 0}
+.pvt-vj-panel .pvt-rig-actions>select{grid-column:1/-1;width:100%}
+.pvt-vj-panel .pvt-rig-actions>button{min-width:0;white-space:normal;overflow-wrap:anywhere}
+.pvt-vj-panel .pvt-light-field,.pvt-vj-panel .pvt-rig-form label.pvt-light-field{display:grid;grid-template-columns:minmax(78px,.85fr) minmax(64px,1fr) 46px;align-items:center;gap:7px;margin:10px 0;min-width:0}
+.pvt-vj-panel .pvt-light-field>span{min-width:0;overflow-wrap:anywhere;line-height:1.3}
+.pvt-vj-panel .pvt-light-field>input[type=range]{width:100%;min-width:0;max-width:none;margin:0}
+.pvt-vj-panel .pvt-light-field>output{text-align:right;font-variant-numeric:tabular-nums;font-size:11px;min-width:0}
+.pvt-vj-panel .pvt-light-field>select,.pvt-vj-panel .pvt-light-field>input:not([type=range]){grid-column:2/-1;width:100%;max-width:none;min-width:0;box-sizing:border-box;padding:5px;font:inherit}
+.pvt-vj-panel .pvt-light-field[hidden]{display:none!important}
+.pvt-light-program{padding:7px 0;border-top:1px solid var(--wb-line,#566)}
+.pvt-vj-panel .pvt-rig-bank>select{display:block;width:100%;min-width:0;margin:8px 0}
+.pvt-vj-panel .pvt-rig-form>details{margin:10px 0;padding:7px;border:1px solid var(--wb-line,#566);border-radius:5px}
+.pvt-vj-panel .pvt-rig-form>details>summary{cursor:pointer;padding:4px 0}
+.pvt-rig-map>button[data-enabled="false"]{opacity:.35;text-decoration:line-through}
+.pvt-rig-map>button[data-lit="true"]{box-shadow:0 0 9px #8ddde777;background:#235259;color:#fff}
+.pvt-rig-live{font-size:11px;color:var(--wb-muted,#b8cbd4);font-variant-numeric:tabular-nums}
+@media(max-width:380px){.pvt-vj-panel .pvt-light-field,.pvt-vj-panel .pvt-rig-form label.pvt-light-field{grid-template-columns:minmax(0,1fr) 46px}.pvt-vj-panel .pvt-light-field>span{grid-column:1/-1}.pvt-vj-panel .pvt-light-field>select,.pvt-vj-panel .pvt-light-field>input:not([type=range]){grid-column:1/-1}}
+/* REC takes precedence even if the clean-screen shortcut is used. */
+.pvt-ui-clean body[data-video-rec="true"] #scene{visibility:hidden!important}
+
+.pvt-engineer-vu>i{transition:width .045s linear}.pvt-engineer-name{display:flex;align-items:center;gap:5px;min-width:0;flex-wrap:wrap}.pvt-engineer-name>span{min-width:0;overflow-wrap:anywhere}.pvt-engineer-name>button{padding:2px 5px!important;flex:0 0 auto}.pvt-engineer-name>input{min-width:60px;width:110px;max-width:100%;box-sizing:border-box}.pvt-engineer-heat-controls>label{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.pvt-engineer-heat-controls>small{font-variant-numeric:tabular-nums}

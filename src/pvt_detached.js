@@ -1,0 +1,19 @@
+/* Move the live instrument DOM, never duplicate its DSP or playback session. */
+(function(root){'use strict';const entries=new Map();let closing=false;
+ function focus(panel){const e=entries.get(panel);if(!e)return false;e.win.focus();return true;}
+ function open(panel){if(focus(panel))return;const doc=root.document,title=panel.getAttribute('aria-label')||'Taiskar PVT · instrumento';
+  const win=root.open('about:blank','pvt-tool-'+Date.now(),'popup,width=850,height=900');if(!win){root.alert?.('Permita janelas para destacar este instrumento.');return;}
+  const child=win.document;child.title=title;child.documentElement.dataset.pvtTheme=doc.documentElement.dataset.pvtTheme;child.body.className='pvt-workbench pvt-detached';const cleanUp=root.PVT_CLEAN_UI?.attach(child);
+  for(const sheet of doc.querySelectorAll('link[rel="stylesheet"],style')){const copy=sheet.cloneNode(true);if(sheet.href)copy.href=sheet.href;child.head.append(copy);}
+  const style=child.createElement('style');style.textContent='html,body{margin:0!important;width:100%;height:100%;overflow:hidden;background:var(--wb-bg,#0b141b)}body.pvt-detached>.pvt-managed-window{position:relative!important;left:0!important;top:0!important;right:auto!important;bottom:auto!important;margin:0!important;width:100%!important;max-width:none!important;max-height:none!important;transform:none!important;border-radius:0!important;box-sizing:border-box}.pvt-detached>.pvt-stage-control,.pvt-detached>.pvt-vj-panel,.pvt-detached>.pvt-video-panel,.pvt-detached>.pvt-show-director{height:100%;overflow:auto!important}.pvt-detached>.pvt-dj-panel{height:100%;overflow:auto!important;scroll-padding-top:100px}';child.head.append(style);
+  const home=panel.parentNode,next=panel.nextSibling,saved=panel.style.cssText;panel.classList.remove('pvt-window-minimized');const entry={win,home,next,saved};entries.set(panel,entry);child.body.append(child.adoptNode(panel));
+  const back=child.createElement('button');back.textContent='Reintegrar';back.type='button';back.onclick=()=>win.close();panel.querySelector('header').append(back);panel.querySelector('.pvt-detach-button')?.setAttribute('hidden','');
+  const fit=()=>{if(!panel.isConnected)return;if(panel.classList.contains('pvt-dj-panel')){panel.style.zoom='1';}};
+  win.addEventListener('resize',fit);const ro=win.ResizeObserver?new win.ResizeObserver(fit):null;ro?.observe(panel);for(const s of child.querySelectorAll('link'))s.addEventListener('load',fit);fit();
+  const stopKeys=e=>e.stopPropagation();child.addEventListener('keydown',stopKeys);win.addEventListener('blur',()=>panel._pvtBeforeMinimize?.());
+  const restore=()=>{cleanUp?.();ro?.disconnect();root.clearInterval(entry.timer);entries.delete(panel);if(!closing&&panel.parentNode===child.body){back.remove();panel.querySelector('.pvt-detach-button')?.removeAttribute('hidden');home.insertBefore(doc.adoptNode(panel),next?.parentNode===home?next:null);panel.style.cssText=saved;if(entry.minimized)root.PVT_WINDOWS?.minimize(panel);else root.PVT_WINDOWS?.reveal(panel);}root.PVT_WINDOWS?.requestLayout();};win.addEventListener('beforeunload',restore,{once:true});
+  entry.timer=root.setInterval(()=>{if(win.closed){root.clearInterval(entry.timer);return;}if(!panel.isConnected||panel.hidden||panel.classList.contains('pvt-window-minimized')){entry.minimized=true;win.close();return;}child.documentElement.dataset.pvtTheme=doc.documentElement.dataset.pvtTheme;},500);root.PVT_WINDOWS?.requestLayout();win.focus();
+ }
+ root.addEventListener('beforeunload',()=>{closing=true;for(const e of entries.values()){root.clearInterval(e.timer);e.win.close();}});
+ root.PVT_DETACHED=Object.freeze({open,focus,minimize(panel){const entry=entries.get(panel);if(entry){panel._pvtBeforeMinimize?.();entry.minimized=true;entry.win.close();}},has:p=>entries.has(p),count:()=>entries.size});
+})(globalThis);

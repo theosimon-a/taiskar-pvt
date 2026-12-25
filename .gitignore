@@ -1,0 +1,34 @@
+# User-local saves, profiles and generated data
+node_modules/
+runtime/
+library/
+mapping-assets/
+maps/
+!game/maps/
+!game/maps/**
+*.log
+*.tmp
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+*.mp3
+*.wav
+*.ogg
+*.flac
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+WebView2/
+User Data/
+qa/
+reports/
+output/
+.cache/
+.DS_Store
+Thumbs.db

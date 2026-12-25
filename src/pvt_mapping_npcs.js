@@ -1,0 +1,21 @@
+/* One extra crowd batch only when NPC objects are actually placed. No independent animation loop. MIT. */
+
+(function(root){'use strict';function spec(key){return root.PVT_NPC_CATALOG?.get(key)||root.PVT_ASSET_LIBRARY?.get(key);}
+
+ function create(gl){const atlases=[],indices=new Map(),requested=new Set();let renderer=null,revision=-1,sourceRows=[],people=[],disposed=false,capacity=0;const rows=()=>root.PVT_MAPPING?.list().filter(o=>spec(o.key)?.npc&&!o.hidden)||[];
+
+  let tail=Promise.resolve(),nextRetry=Infinity;const retryAt=new Map(),retryCount=new Map(),retryDelay=1000;function now(){const value=root.performance?.now?.();return Number.isFinite(value)?value:Date.now();}function refreshNextRetry(){nextRetry=Infinity;for(const value of retryAt.values())nextRetry=Math.min(nextRetry,value);}function deferRetry(key){const count=Math.min(6,(retryCount.get(key)||0)+1);retryCount.set(key,count);const at=now()+Math.min(30000,retryDelay*2**(count-1));retryAt.set(key,at);nextRetry=Math.min(nextRetry,at);}
+  function prepare(key){const task=tail.then(async()=>{if(disposed)return false;if(indices.has(key))return true;const s=spec(key);if(!s?.npc)throw Error('NPC fora do catálogo.');if(atlases.length>=32)throw Error('Máximo de 32 identidades de NPC mapeadas por sessão.');let atlas=s.atlas?{...s.atlas}:null;if(!atlas){const v=await root.PVT_ASSET_LIBRARY.data(key);try{const im=root.PVT_IMPORT_CODEC.image(v.image);atlas={name:key,texture:v.image,aspect:im.width/im.height,...(v.atlasRects?{isolateFrames:true,sourceRects:v.atlasRects}:{rects:Array.from({length:8},()=>[0,0,1,1])})};}finally{root.PVT_ASSET_LIBRARY.release(key);}}if(disposed)return false;const index=atlases.length;if(!renderer){const next=root.PVT_CROWD.create(gl,{atlases:[atlas],people:[],peopleProvider:()=>people});try{const ready=await next.prepare();if(disposed||!ready){next.dispose();return false;}renderer=next;}catch(e){next.dispose();throw e;}}else{const added=await renderer.addAtlas(atlas);if(disposed||added===false)return false;}if(disposed)return false;atlases.push(atlas);indices.set(key,index);revision=-1;capacity=atlases.length;return true;});tail=task.catch(()=>{});return task;}
+
+
+
+  function sync(){const v=root.PVT_MAPPING?.effectiveVersion?.()??root.PVT_MAPPING?.version()??0,time=now(),changed=v!==revision;if(!changed&&(!retryAt.size||time<nextRetry))return;if(changed){sourceRows=rows();revision=v;}const source=sourceRows,liveKeys=new Set(source.map(o=>o.key));for(const key of retryAt.keys())if(!liveKeys.has(key)||indices.has(key)){retryAt.delete(key);retryCount.delete(key);}for(const o of source)if(!indices.has(o.key)&&!requested.has(o.key)&&(!retryAt.has(o.key)||time>=retryAt.get(o.key))){const key=o.key;requested.add(key);retryAt.delete(key);prepare(key).then(ok=>{requested.delete(key);if(disposed)return;if(ok)retryCount.delete(key);else if(atlases.length>=32)retryCount.delete(key);else deferRetry(key);refreshNextRetry();}).catch(e=>{requested.delete(key);if(disposed)return;if(atlases.length>=32){retryAt.delete(key);retryCount.delete(key);}else deferRetry(key);refreshNextRetry();const status=root.document?.getElementById?.('pvt-status');if(status)status.textContent=e.message;});}refreshNextRetry();const old=new Map(people.map(n=>[n.id,n]));people=source.filter(o=>o.enabled!==false&&indices.has(o.key)).map(o=>{const s=spec(o.key),prior=old.get(o.id)||{},phase=Number(o.id.slice(8))*.713;return{...prior,id:o.id,x:o.x,y:o.y,z:o.z,heading:o.heading,pitch:o.pitch,roll:o.roll,height:(s.height||s.bounds[1][1])*o.scale,atlas:indices.get(o.key),phase,rate:o.animation==='off'?0:1.5*o.speed/50,energy:o.animation==='off'?0:.8,role:s.role||'social',uv:s.uv??.5,order:Number(o.id.slice(8)),light:prior.light||[.3,.3,.35],target:prior.target||[.3,.3,.35]};});}
+
+  return{prepare,draw(opt){if(disposed)return;sync();renderer?.draw(opt);},dispose(){disposed=true;renderer?.dispose();renderer=null;people=[];sourceRows=[];atlases.length=0;indices.clear();requested.clear();retryAt.clear();retryCount.clear();nextRetry=Infinity;capacity=0;},stats:()=>({placed:people.length,atlases:capacity,ready:!!renderer})};
+
+ }
+
+ root.PVT_MAPPING_NPCS=Object.freeze({create,isNpc:key=>!!spec(key)?.npc});
+
+})(globalThis);
+

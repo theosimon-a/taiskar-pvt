@@ -1,0 +1,3898 @@
+{
+  "version": "0.9.0",
+  "date": "2026-12-25",
+  "platform": "WebGL/JavaScript",
+  "publishedRuntimeSha256": "d438e724bec3b2a239dab20117c0e649b06420b921c22d91effd6bd3ba5a8901",
+  "publishedWindowsExecutableSha256": "36cf9f36a4a3706858c2a9e217be50c6b30acf39d9de482d0a198986a9b048f1",
+  "publishedDownloadSha256": "614c32c0795d84dcdfbfc446dffb96bd8e410862c223718dd9f386e4339a38d2",
+  "runtimeEntryCount": 777,
+  "sourceEntries": 774,
+  "byteIdentical": 772,
+  "excludedRuntimeEntries": 3,
+  "layoutAdaptation": [
+    {
+      "path": "game/native/catalogo-ui.js",
+      "reason": "Replace legacy internal label in comment",
+      "publishedSha256": "257f9a2e2f369b6f7e5527107997f49ec3057fe75328f781b2003976ca6b80f5",
+      "sourceSha256": "56687df6bae05fcb391b36124d095d6789e6ea4be6f5f1d6f3730b43de2b646f"
+    },
+    {
+      "path": "game/tools/rave-server.cjs",
+      "reason": "Adapt source root to the flattened public layout",
+      "publishedSha256": "8707ff2febc3f345397ac81d8afe5e620dd7fdea833bc63198b1e97bb0efff52",
+      "sourceSha256": "b22c0496a4b277625394f6bfa88bc79de64bdcbba132a1fbe8b59b5b335ae223"
+    }
+  ],
+  "publicSourceFileMapping": [
+    {
+      "path": "src/adm_pvt_acoustic_route.js",
+      "publishedSha256": "74572087b11c37ec453b8ee9264ea7fe5e42d2cf45848271bfffaa813e90ccfd",
+      "sourceSha256": "74572087b11c37ec453b8ee9264ea7fe5e42d2cf45848271bfffaa813e90ccfd"
+    },
+    {
+      "path": "src/adm_pvt_acoustics.js",
+      "publishedSha256": "2d5b9c98803adb489d89eb330db1b460f61f744c850640d02a89cd0171f6163e",
+      "sourceSha256": "2d5b9c98803adb489d89eb330db1b460f61f744c850640d02a89cd0171f6163e"
+    },
+    {
+      "path": "src/adm_pvt_editor_view.js",
+      "publishedSha256": "cbdec1f247b1b8bb3c222e41e7fc30c7d5b1211ca2aca0448c36e9fd447146a8",
+      "sourceSha256": "cbdec1f247b1b8bb3c222e41e7fc30c7d5b1211ca2aca0448c36e9fd447146a8"
+    },
+    {
+      "path": "src/adm_pvt_editor.css",
+      "publishedSha256": "08ed2cf0ac94504a304213b2530f2019e2b72498a706118fa48d855dc0809af8",
+      "sourceSha256": "08ed2cf0ac94504a304213b2530f2019e2b72498a706118fa48d855dc0809af8"
+    },
+    {
+      "path": "src/adm_pvt_editor.html",
+      "publishedSha256": "1bdc54775e190c2e80c6bd7df25067d9a743c4b02d4ac970be4a8c3e99307c85",
+      "sourceSha256": "1bdc54775e190c2e80c6bd7df25067d9a743c4b02d4ac970be4a8c3e99307c85"
+    },
+    {
+      "path": "src/adm_pvt_editor.js",
+      "publishedSha256": "40cce74ef6e4730c4acdd8c216186d42303c406c3302b92fdeaae1fafb691d7f",
+      "sourceSha256": "40cce74ef6e4730c4acdd8c216186d42303c406c3302b92fdeaae1fafb691d7f"
+    },
+    {
+      "path": "src/adm.html",
+      "publishedSha256": "ae6a1525cd62f153e903caa9fac47472806b2ebe6b03446bd3ab29e47e1f3b8c",
+      "sourceSha256": "ae6a1525cd62f153e903caa9fac47472806b2ebe6b03446bd3ab29e47e1f3b8c"
+    },
+    {
+      "path": "src/index.html",
+      "publishedSha256": "566f156ff320a81954393347b0a84bdca22387d2f67a61a240623bed32adb4ec",
+      "sourceSha256": "566f156ff320a81954393347b0a84bdca22387d2f67a61a240623bed32adb4ec"
+    },
+    {
+      "path": "src/pvt_actor.js",
+      "publishedSha256": "02a341f42131bd8baf3cd3559fd7f7c704f9f19f00656d760f627717056da80c",
+      "sourceSha256": "02a341f42131bd8baf3cd3559fd7f7c704f9f19f00656d760f627717056da80c"
+    },
+    {
+      "path": "src/pvt_additive_routing.js",
+      "publishedSha256": "f9fde7d5f7991794a04c44c3f5bce9a568f39c02d163de4e42ff9a2ff0878ab2",
+      "sourceSha256": "f9fde7d5f7991794a04c44c3f5bce9a568f39c02d163de4e42ff9a2ff0878ab2"
+    },
+    {
+      "path": "src/pvt_app.css",
+      "publishedSha256": "86b2a50d22b6e300062623ea3193ada8fb73978b67b203dcb0838f41a9efd82b",
+      "sourceSha256": "86b2a50d22b6e300062623ea3193ada8fb73978b67b203dcb0838f41a9efd82b"
+    },
+    {
+      "path": "src/pvt_app.js",
+      "publishedSha256": "d6ebfc46c859c44f20d4a977a22fb4e1bbb8504667d7ae29feea68201131371e",
+      "sourceSha256": "d6ebfc46c859c44f20d4a977a22fb4e1bbb8504667d7ae29feea68201131371e"
+    },
+    {
+      "path": "src/pvt_asset_library.js",
+      "publishedSha256": "9ee39d2626f6707a7f172df7f56ee6d107448462b9f53b886437b06b848c82c6",
+      "sourceSha256": "9ee39d2626f6707a7f172df7f56ee6d107448462b9f53b886437b06b848c82c6"
+    },
+    {
+      "path": "src/pvt_canopy_clearance.js",
+      "publishedSha256": "ff786535543423e6a276e60d47cb8325c5b660f7eaa62741a997f674a9dbbb81",
+      "sourceSha256": "ff786535543423e6a276e60d47cb8325c5b660f7eaa62741a997f674a9dbbb81"
+    },
+    {
+      "path": "src/pvt_catalog_browser.js",
+      "publishedSha256": "40a2d0e2c2023eb052ac231a48bdea94c0737d2bf82880dace9c39963f864e4a",
+      "sourceSha256": "40a2d0e2c2023eb052ac231a48bdea94c0737d2bf82880dace9c39963f864e4a"
+    },
+    {
+      "path": "src/pvt_chrome.css",
+      "publishedSha256": "824a808b8bd414107ac9f9552955885834860964d069940f6766b904883ddc3f",
+      "sourceSha256": "824a808b8bd414107ac9f9552955885834860964d069940f6766b904883ddc3f"
+    },
+    {
+      "path": "src/pvt_cicatriz_ambient.js",
+      "publishedSha256": "3ebd63a5fba39d5ff61c5d27fcc5d9b8f2084e8789aaa10feed3dec9965d77ac",
+      "sourceSha256": "3ebd63a5fba39d5ff61c5d27fcc5d9b8f2084e8789aaa10feed3dec9965d77ac"
+    },
+    {
+      "path": "src/pvt_clean_ui.js",
+      "publishedSha256": "f118ec90c58ebd1888cb6445c49959daacdcf94fc102c88415a1df9006ca7831",
+      "sourceSha256": "f118ec90c58ebd1888cb6445c49959daacdcf94fc102c88415a1df9006ca7831"
+    },
+    {
+      "path": "src/pvt_clip_codec.js",
+      "publishedSha256": "fa9a32cd5929598bb4103a6871c4ec64576ef7133fbbd34cc8094a84c43d340d",
+      "sourceSha256": "fa9a32cd5929598bb4103a6871c4ec64576ef7133fbbd34cc8094a84c43d340d"
+    },
+    {
+      "path": "src/pvt_crowd.js",
+      "publishedSha256": "0f6ae3390600e4d50cee5bbc1d80c03d801b30659ca91c9c8f8db961e1d9d69a",
+      "sourceSha256": "0f6ae3390600e4d50cee5bbc1d80c03d801b30659ca91c9c8f8db961e1d9d69a"
+    },
+    {
+      "path": "src/pvt_detached.js",
+      "publishedSha256": "2d8e0604cda6c191a9a617bdea992a6a07b39eaac50fb3d70b8c65e6d87f515a",
+      "sourceSha256": "2d8e0604cda6c191a9a617bdea992a6a07b39eaac50fb3d70b8c65e6d87f515a"
+    },
+    {
+      "path": "src/pvt_development_boot.js",
+      "publishedSha256": "1d92a3365688aadebc8e168231031c061f83cbe47c6d05220abbac78f45959ff",
+      "sourceSha256": "1d92a3365688aadebc8e168231031c061f83cbe47c6d05220abbac78f45959ff"
+    },
+    {
+      "path": "src/pvt_development_config.js",
+      "publishedSha256": "89a0e4a0e7aa7b0c292e31a42f22f385cc0cc9db3da597c5e9bd4f43d200eff3",
+      "sourceSha256": "89a0e4a0e7aa7b0c292e31a42f22f385cc0cc9db3da597c5e9bd4f43d200eff3"
+    },
+    {
+      "path": "src/pvt_dj_controls.js",
+      "publishedSha256": "98127ca582baacc3f8686a94243ba1d1f0e1b074607398a1ed70b2cbba2a9e9f",
+      "sourceSha256": "98127ca582baacc3f8686a94243ba1d1f0e1b074607398a1ed70b2cbba2a9e9f"
+    },
+    {
+      "path": "src/pvt_dj_mixer.css",
+      "publishedSha256": "b79da0cd6085c94669419bb00ce13b4491baf4b5b9d42b7ed3b7f74ee2ee1dc6",
+      "sourceSha256": "b79da0cd6085c94669419bb00ce13b4491baf4b5b9d42b7ed3b7f74ee2ee1dc6"
+    },
+    {
+      "path": "src/pvt_dj_mixer.js",
+      "publishedSha256": "5e1d85a435db4a3714f11fb83464414ad1cbcc195d249f6d4a830ad0f8e3e392",
+      "sourceSha256": "5e1d85a435db4a3714f11fb83464414ad1cbcc195d249f6d4a830ad0f8e3e392"
+    },
+    {
+      "path": "src/pvt_dj_sync.js",
+      "publishedSha256": "1f9b04261cbc4633072634673a3ca346cc9a4e3c412e5264bcab10fb2cf6aa04",
+      "sourceSha256": "1f9b04261cbc4633072634673a3ca346cc9a4e3c412e5264bcab10fb2cf6aa04"
+    },
+    {
+      "path": "src/pvt_dj_tempo.js",
+      "publishedSha256": "55637383a21ed3bebab5a58e244ec686dee00bd61e1c788ab75b3f7e9af873ac",
+      "sourceSha256": "55637383a21ed3bebab5a58e244ec686dee00bd61e1c788ab75b3f7e9af873ac"
+    },
+    {
+      "path": "src/pvt_emitter_spatial.js",
+      "publishedSha256": "f9b720ebfd987b9580166f59f6021e17e009426edeeee30919fbf2e257a8790f",
+      "sourceSha256": "f9b720ebfd987b9580166f59f6021e17e009426edeeee30919fbf2e257a8790f"
+    },
+    {
+      "path": "src/pvt_engineer_heat.js",
+      "publishedSha256": "0f8ff58792d5106610601599eff6f19bddae85c7ce0db438eb307eea23ae47b2",
+      "sourceSha256": "0f8ff58792d5106610601599eff6f19bddae85c7ce0db438eb307eea23ae47b2"
+    },
+    {
+      "path": "src/pvt_engineer_map.js",
+      "publishedSha256": "5eeada2d3322cd4ebdff13176277ea060d2b0a568ed6227922d524910ef714aa",
+      "sourceSha256": "5eeada2d3322cd4ebdff13176277ea060d2b0a568ed6227922d524910ef714aa"
+    },
+    {
+      "path": "src/pvt_engineer_meters.js",
+      "publishedSha256": "a67c8a1e2e12f941cca80f85e790de8fd4f309f46f2d5283076cb18d39d1ae61",
+      "sourceSha256": "a67c8a1e2e12f941cca80f85e790de8fd4f309f46f2d5283076cb18d39d1ae61"
+    },
+    {
+      "path": "src/pvt_first_person.js",
+      "publishedSha256": "0139ac710112d6b8b04f1320e69cde3d457864470211c0a3936462dca75c5403",
+      "sourceSha256": "0139ac710112d6b8b04f1320e69cde3d457864470211c0a3936462dca75c5403"
+    },
+    {
+      "path": "src/pvt_flagship.css",
+      "publishedSha256": "f13330b6104dba5a0f854cb7f017c3b6c966442daaa0d0a813c69cef7af65f03",
+      "sourceSha256": "f13330b6104dba5a0f854cb7f017c3b6c966442daaa0d0a813c69cef7af65f03"
+    },
+    {
+      "path": "src/pvt_flight.js",
+      "publishedSha256": "9488637d1fd0683d74a180d6ad7973dcc6b3ca456849e6b8af1243e43d71c901",
+      "sourceSha256": "9488637d1fd0683d74a180d6ad7973dcc6b3ca456849e6b8af1243e43d71c901"
+    },
+    {
+      "path": "src/pvt_full_analysis.js",
+      "publishedSha256": "e821e8dba93a8f501b88ecc37dc61224711c20ebecccd1281405298489dadfab",
+      "sourceSha256": "e821e8dba93a8f501b88ecc37dc61224711c20ebecccd1281405298489dadfab"
+    },
+    {
+      "path": "src/pvt_full_core.js",
+      "publishedSha256": "eaaaae1de2dc41564654b3d7e08f9a662f94198b78ef8cdf9529cd453ecfebed",
+      "sourceSha256": "eaaaae1de2dc41564654b3d7e08f9a662f94198b78ef8cdf9529cd453ecfebed"
+    },
+    {
+      "path": "src/pvt_full_worker.js",
+      "publishedSha256": "3d84b898aee53b865cd3651a94b97cd052ee419ad0bd01070a16146d26aba2ee",
+      "sourceSha256": "3d84b898aee53b865cd3651a94b97cd052ee419ad0bd01070a16146d26aba2ee"
+    },
+    {
+      "path": "src/pvt_glb_import.js",
+      "publishedSha256": "c0d3f6404223ec0e6149c16cb8b5d1fb9cd43f42265582dbd689444a6cd0cca8",
+      "sourceSha256": "c0d3f6404223ec0e6149c16cb8b5d1fb9cd43f42265582dbd689444a6cd0cca8"
+    },
+    {
+      "path": "src/pvt_graphics.js",
+      "publishedSha256": "09c5bd60a6f124eb5c596a41f895f0222fc53009af6ebc8e392ca4746c824649",
+      "sourceSha256": "09c5bd60a6f124eb5c596a41f895f0222fc53009af6ebc8e392ca4746c824649"
+    },
+    {
+      "path": "src/pvt_ground_atmosphere.js",
+      "publishedSha256": "9ef2ed6b7bd5abda797ccfe998ac79f38ede16ece6b7ed02ba61b5b9dc6348b0",
+      "sourceSha256": "9ef2ed6b7bd5abda797ccfe998ac79f38ede16ece6b7ed02ba61b5b9dc6348b0"
+    },
+    {
+      "path": "src/pvt_import_codec.js",
+      "publishedSha256": "b0a8ab3ea77c10e79882725491e63f1ca49b2b1d4859d99d05a4c5b026d6aee1",
+      "sourceSha256": "b0a8ab3ea77c10e79882725491e63f1ca49b2b1d4859d99d05a4c5b026d6aee1"
+    },
+    {
+      "path": "src/pvt_inline_sound.css",
+      "publishedSha256": "345857cc1e447c3102ed67f31d1dddaaebb81be2e05fb50334c4d121288db367",
+      "sourceSha256": "345857cc1e447c3102ed67f31d1dddaaebb81be2e05fb50334c4d121288db367"
+    },
+    {
+      "path": "src/pvt_inline_sound.js",
+      "publishedSha256": "f243daafcc2556bf019e98320a5745378cfe4fa7adaef1f67412d0fe0b015394",
+      "sourceSha256": "f243daafcc2556bf019e98320a5745378cfe4fa7adaef1f67412d0fe0b015394"
+    },
+    {
+      "path": "src/pvt_library_codec.js",
+      "publishedSha256": "7538c1fca1ddcc9363322d04acfd32acc6d67bffae1f049bb5eabb11941a66e0",
+      "sourceSha256": "7538c1fca1ddcc9363322d04acfd32acc6d67bffae1f049bb5eabb11941a66e0"
+    },
+    {
+      "path": "src/pvt_light_show.js",
+      "publishedSha256": "dc4ecd69d3d71d9603affa550a115b847a82cb876cf8f1aa027c8594ec5f41d1",
+      "sourceSha256": "dc4ecd69d3d71d9603affa550a115b847a82cb876cf8f1aa027c8594ec5f41d1"
+    },
+    {
+      "path": "src/pvt_map_capture.js",
+      "publishedSha256": "11d94d951346b7036f10a528b4f63fdacecaaa07b22947b96553a2a9a0e800ba",
+      "sourceSha256": "11d94d951346b7036f10a528b4f63fdacecaaa07b22947b96553a2a9a0e800ba"
+    },
+    {
+      "path": "src/pvt_map_templates.js",
+      "publishedSha256": "1b28598772454cd3c1c704272a1ec4717d02efe5ab0733351c407a2055f3d30b",
+      "sourceSha256": "1b28598772454cd3c1c704272a1ec4717d02efe5ab0733351c407a2055f3d30b"
+    },
+    {
+      "path": "src/pvt_map_views.js",
+      "publishedSha256": "1b0e5ddaab2310a415891bf92d707ccb3fe4bb3841b944a3548ea23ab3a31f33",
+      "sourceSha256": "1b0e5ddaab2310a415891bf92d707ccb3fe4bb3841b944a3548ea23ab3a31f33"
+    },
+    {
+      "path": "src/pvt_mapping_audio.js",
+      "publishedSha256": "dc876e940042d3fea8316aaad2553f1e14fa42942f8055be8cf09944891d75f6",
+      "sourceSha256": "dc876e940042d3fea8316aaad2553f1e14fa42942f8055be8cf09944891d75f6"
+    },
+    {
+      "path": "src/pvt_mapping_editor.css",
+      "publishedSha256": "ff2b36ccb9e9e47b2a63c715daa4059967d595d509c261cf359464a1e95db1e8",
+      "sourceSha256": "ff2b36ccb9e9e47b2a63c715daa4059967d595d509c261cf359464a1e95db1e8"
+    },
+    {
+      "path": "src/pvt_mapping_editor.js",
+      "publishedSha256": "8fa26eb4ea75a9dec485849bd2e2231cecdefb7816893681a6e9bfa797b927e1",
+      "sourceSha256": "8fa26eb4ea75a9dec485849bd2e2231cecdefb7816893681a6e9bfa797b927e1"
+    },
+    {
+      "path": "src/pvt_mapping_import_ui.js",
+      "publishedSha256": "c615fc3dbc3c61b3a1e191f6ae3815bf1a71e27569ec658bf0ce9096903d40cf",
+      "sourceSha256": "c615fc3dbc3c61b3a1e191f6ae3815bf1a71e27569ec658bf0ce9096903d40cf"
+    },
+    {
+      "path": "src/pvt_mapping_npcs.js",
+      "publishedSha256": "2d9b31d3d9a7a87062cb56d787d626d2ae0c33b43306c2e062e93dc08cffa767",
+      "sourceSha256": "2d9b31d3d9a7a87062cb56d787d626d2ae0c33b43306c2e062e93dc08cffa767"
+    },
+    {
+      "path": "src/pvt_mapping.js",
+      "publishedSha256": "154c8aa740b4eb1457f519a1cc142b848a962527884de7ff69107b99cf1a3a64",
+      "sourceSha256": "154c8aa740b4eb1457f519a1cc142b848a962527884de7ff69107b99cf1a3a64"
+    },
+    {
+      "path": "src/pvt_maps_ui.js",
+      "publishedSha256": "55e2ef6eaafac9c3629a2df74ce3519d91841536011d24299eec27edef27306e",
+      "sourceSha256": "55e2ef6eaafac9c3629a2df74ce3519d91841536011d24299eec27edef27306e"
+    },
+    {
+      "path": "src/pvt_maps.css",
+      "publishedSha256": "fa2f80f9fa547a0436b30f8fb3fb3ad47a2861b95ae894cd5898460590c91316",
+      "sourceSha256": "fa2f80f9fa547a0436b30f8fb3fb3ad47a2861b95ae894cd5898460590c91316"
+    },
+    {
+      "path": "src/pvt_maps.js",
+      "publishedSha256": "fb48b59ab52483ee473eece92f430c26e582dc812e241c87cd4175a540bfe180",
+      "sourceSha256": "fb48b59ab52483ee473eece92f430c26e582dc812e241c87cd4175a540bfe180"
+    },
+    {
+      "path": "src/pvt_mcp_mapping.js",
+      "publishedSha256": "bb116db5beaed96483a1d8f154901ee1807ceff098fdeb5cd850de9ab775116a",
+      "sourceSha256": "bb116db5beaed96483a1d8f154901ee1807ceff098fdeb5cd850de9ab775116a"
+    },
+    {
+      "path": "src/pvt_mcp_runtime.js",
+      "publishedSha256": "8f696a2e23d41470d76b81516ab2f326cf744e09ff5c9ba83c04771ee57db644",
+      "sourceSha256": "8f696a2e23d41470d76b81516ab2f326cf744e09ff5c9ba83c04771ee57db644"
+    },
+    {
+      "path": "src/pvt_mix_analysis.js",
+      "publishedSha256": "b5998da14ddb32a283550c394613e1c404a46d43c0776c155519e0b395b8ccdf",
+      "sourceSha256": "b5998da14ddb32a283550c394613e1c404a46d43c0776c155519e0b395b8ccdf"
+    },
+    {
+      "path": "src/pvt_mix_core.js",
+      "publishedSha256": "b749b8a1a0eb312cb5eb07781d0e73bf07d0a49f3f93b8f596d8a9d560be5d15",
+      "sourceSha256": "b749b8a1a0eb312cb5eb07781d0e73bf07d0a49f3f93b8f596d8a9d560be5d15"
+    },
+    {
+      "path": "src/pvt_mix_worker.js",
+      "publishedSha256": "ca7a7b8d7ac55abba4bd404943ba2ae0df6dcdd9f2f91de457e84805a22ea9ff",
+      "sourceSha256": "ca7a7b8d7ac55abba4bd404943ba2ae0df6dcdd9f2f91de457e84805a22ea9ff"
+    },
+    {
+      "path": "src/pvt_music_library.js",
+      "publishedSha256": "1f89e9eafe2707e7ee5622b1b099445410579523ac0b455986cefb86532601e4",
+      "sourceSha256": "1f89e9eafe2707e7ee5622b1b099445410579523ac0b455986cefb86532601e4"
+    },
+    {
+      "path": "src/pvt_npc_catalog_data.js",
+      "publishedSha256": "5f66818632dbc2005f58c370fe2edb737018cf797ec38d3738ecf8dd4d1a8918",
+      "sourceSha256": "5f66818632dbc2005f58c370fe2edb737018cf797ec38d3738ecf8dd4d1a8918"
+    },
+    {
+      "path": "src/pvt_openair_reverb.js",
+      "publishedSha256": "279bc875f1683cc652d1b27cf3a4ae0d1c7a5273f26f41b0f3140afa841f3b29",
+      "sourceSha256": "279bc875f1683cc652d1b27cf3a4ae0d1c7a5273f26f41b0f3140afa841f3b29"
+    },
+    {
+      "path": "src/pvt_player_25d_data.js",
+      "publishedSha256": "4aeb89e6d067b7a6fbd116197a7dc88409932d102bdf21c7fdc2b7e1fefad80a",
+      "sourceSha256": "4aeb89e6d067b7a6fbd116197a7dc88409932d102bdf21c7fdc2b7e1fefad80a"
+    },
+    {
+      "path": "src/pvt_player_25d.js",
+      "publishedSha256": "4ed776047b9379786dbf97ffaefe6feee038e9b424c5f594483d4c2a73b870bc",
+      "sourceSha256": "4ed776047b9379786dbf97ffaefe6feee038e9b424c5f594483d4c2a73b870bc"
+    },
+    {
+      "path": "src/pvt_player_drag.js",
+      "publishedSha256": "6bb83006dae41e5074b4968a27d77d1a585a800376330e9c72a15ae34a81f2d6",
+      "sourceSha256": "6bb83006dae41e5074b4968a27d77d1a585a800376330e9c72a15ae34a81f2d6"
+    },
+    {
+      "path": "src/pvt_player_fp_data.js",
+      "publishedSha256": "1c493eb29bfe4164ccf039377c03b7325b2da48e1b1c22051339e43d28baf4f4",
+      "sourceSha256": "1c493eb29bfe4164ccf039377c03b7325b2da48e1b1c22051339e43d28baf4f4"
+    },
+    {
+      "path": "src/pvt_player_fp.js",
+      "publishedSha256": "8ec3a77a6335b08f3ebd1a69f22011d01646dd822ca3e989681130fe8db70675",
+      "sourceSha256": "8ec3a77a6335b08f3ebd1a69f22011d01646dd822ca3e989681130fe8db70675"
+    },
+    {
+      "path": "src/pvt_player_view.js",
+      "publishedSha256": "6cad9e69b512f77e943ab858913937b7ceff309bd1fd259b8b6c865eddaf2259",
+      "sourceSha256": "6cad9e69b512f77e943ab858913937b7ceff309bd1fd259b8b6c865eddaf2259"
+    },
+    {
+      "path": "src/pvt_player_views_data.js",
+      "publishedSha256": "1d46738e92fe2e491b04dc380339c85bad42051191b4fb5bc375fad1ff444c20",
+      "sourceSha256": "1d46738e92fe2e491b04dc380339c85bad42051191b4fb5bc375fad1ff444c20"
+    },
+    {
+      "path": "src/pvt_reverb_controls.css",
+      "publishedSha256": "9f78a032718f3d9f18ec9566bc1ae1e119d7240f5ffe6e2ec7dfb3a8b2a8a46e",
+      "sourceSha256": "9f78a032718f3d9f18ec9566bc1ae1e119d7240f5ffe6e2ec7dfb3a8b2a8a46e"
+    },
+    {
+      "path": "src/pvt_reverb_controls.js",
+      "publishedSha256": "1416cd60878dc93b8f7d1f335e97003dc97d4df27493607e580b3a6bbfc0997b",
+      "sourceSha256": "1416cd60878dc93b8f7d1f335e97003dc97d4df27493607e580b3a6bbfc0997b"
+    },
+    {
+      "path": "src/pvt_rig_editor.js",
+      "publishedSha256": "92272a6b682f2e188039b1081471dc8f7f6cd1cb27a2727d7581852ded629898",
+      "sourceSha256": "92272a6b682f2e188039b1081471dc8f7f6cd1cb27a2727d7581852ded629898"
+    },
+    {
+      "path": "src/pvt_rig.css",
+      "publishedSha256": "fa879747ad85c55113d0fce5510102faddaf82ae35452093044d9004dfecdd55",
+      "sourceSha256": "fa879747ad85c55113d0fce5510102faddaf82ae35452093044d9004dfecdd55"
+    },
+    {
+      "path": "src/pvt_saturation_link.js",
+      "publishedSha256": "acd336e4b7a056220c4b015fb174fd7f9152d8fde59dc51581c4c8643b5186de",
+      "sourceSha256": "acd336e4b7a056220c4b015fb174fd7f9152d8fde59dc51581c4c8643b5186de"
+    },
+    {
+      "path": "src/pvt_set_analysis.js",
+      "publishedSha256": "fd0709d56640f9f0a5202d0b18be398c605c42aa66bf814de86a15027f276fc9",
+      "sourceSha256": "fd0709d56640f9f0a5202d0b18be398c605c42aa66bf814de86a15027f276fc9"
+    },
+    {
+      "path": "src/pvt_set_core.js",
+      "publishedSha256": "d3d5cb03fa90d4c6104336aaf25d88d8308d0b21c72c29d50d00ff7b2b64d87a",
+      "sourceSha256": "d3d5cb03fa90d4c6104336aaf25d88d8308d0b21c72c29d50d00ff7b2b64d87a"
+    },
+    {
+      "path": "src/pvt_set_decode.js",
+      "publishedSha256": "39f4a8d22bcb364c35d173dd112e1f89e16baf7b43de31aaee66883df0fc7f16",
+      "sourceSha256": "39f4a8d22bcb364c35d173dd112e1f89e16baf7b43de31aaee66883df0fc7f16"
+    },
+    {
+      "path": "src/pvt_set_worker.js",
+      "publishedSha256": "aff73cc0bf0d929b121eb0b794ee93e6bc292cf4e692fe43ca62a7b3b99bf7c1",
+      "sourceSha256": "aff73cc0bf0d929b121eb0b794ee93e6bc292cf4e692fe43ca62a7b3b99bf7c1"
+    },
+    {
+      "path": "src/pvt_show_adapters.js",
+      "publishedSha256": "cc6e7bed18f8508e0af885a6f69f38593c7eb9ca89e2fc0a52fe33a731d7b003",
+      "sourceSha256": "cc6e7bed18f8508e0af885a6f69f38593c7eb9ca89e2fc0a52fe33a731d7b003"
+    },
+    {
+      "path": "src/pvt_show_automation.js",
+      "publishedSha256": "a44322361b1974f79200fd63ca97ec3c3b9edffdd6180a637117dddc93d93391",
+      "sourceSha256": "a44322361b1974f79200fd63ca97ec3c3b9edffdd6180a637117dddc93d93391"
+    },
+    {
+      "path": "src/pvt_show_director.js",
+      "publishedSha256": "7261f1e81e4c39d90730ebff3db7ce48e61b266c2908a8da73757c18b2cf4efe",
+      "sourceSha256": "7261f1e81e4c39d90730ebff3db7ce48e61b266c2908a8da73757c18b2cf4efe"
+    },
+    {
+      "path": "src/pvt_show_player.js",
+      "publishedSha256": "55363c27891287714a3d360caf3257020f0833561abc9e6abfd85930b5b953c4",
+      "sourceSha256": "55363c27891287714a3d360caf3257020f0833561abc9e6abfd85930b5b953c4"
+    },
+    {
+      "path": "src/pvt_show_project.js",
+      "publishedSha256": "2ff4eedb60612de96b3562c7c13473d45ec69c7aa4d14562a4e265d3e960b103",
+      "sourceSha256": "2ff4eedb60612de96b3562c7c13473d45ec69c7aa4d14562a4e265d3e960b103"
+    },
+    {
+      "path": "src/pvt_show_rig.js",
+      "publishedSha256": "5949978087afe25535075abbe3a1d3c1fcb39daead2d3e4c05ed046919e54fc1",
+      "sourceSha256": "5949978087afe25535075abbe3a1d3c1fcb39daead2d3e4c05ed046919e54fc1"
+    },
+    {
+      "path": "src/pvt_show_sequence.js",
+      "publishedSha256": "0600a6a797ad6fe30db396089135a2ec3da094fdb6ccdec911086d8c62dabffa",
+      "sourceSha256": "0600a6a797ad6fe30db396089135a2ec3da094fdb6ccdec911086d8c62dabffa"
+    },
+    {
+      "path": "src/pvt_show_store.js",
+      "publishedSha256": "45f0d6b2d0675f9a4441a1eab854ead54adecfa1b6473d34e2f3d97ecf2bbbf9",
+      "sourceSha256": "45f0d6b2d0675f9a4441a1eab854ead54adecfa1b6473d34e2f3d97ecf2bbbf9"
+    },
+    {
+      "path": "src/pvt_show_ui.css",
+      "publishedSha256": "3c56082333f6c2072c1390a155c7bd10d9ab5bc4a2e08422ac75c8148aec5b56",
+      "sourceSha256": "3c56082333f6c2072c1390a155c7bd10d9ab5bc4a2e08422ac75c8148aec5b56"
+    },
+    {
+      "path": "src/pvt_show_ui.js",
+      "publishedSha256": "b823981576274fddcbebe5897d26717a379422d00185cf3321148ac4991384c7",
+      "sourceSha256": "b823981576274fddcbebe5897d26717a379422d00185cf3321148ac4991384c7"
+    },
+    {
+      "path": "src/pvt_sound_ground.js",
+      "publishedSha256": "b19d1bc0d2edb629b6b0d45b4b86a792ed3f7d0b273c3f3a923cdaf45917d182",
+      "sourceSha256": "b19d1bc0d2edb629b6b0d45b4b86a792ed3f7d0b273c3f3a923cdaf45917d182"
+    },
+    {
+      "path": "src/pvt_sound_systems_gallery.html",
+      "publishedSha256": "0b6631c96de06ef2d146a27c0a63ac7c7fe974854ddffe970b198d6450e2d66f",
+      "sourceSha256": "0b6631c96de06ef2d146a27c0a63ac7c7fe974854ddffe970b198d6450e2d66f"
+    },
+    {
+      "path": "src/pvt_sound_systems_ui.js",
+      "publishedSha256": "6561e81e5a503464ca7d6466cb3ad525dcc6f6a161d634c8447d16739e675c25",
+      "sourceSha256": "6561e81e5a503464ca7d6466cb3ad525dcc6f6a161d634c8447d16739e675c25"
+    },
+    {
+      "path": "src/pvt_sound_systems.css",
+      "publishedSha256": "6c5d26be19fe5bc780cd1bcc01c58936cc3f4655844fda23750b4724534a5e8f",
+      "sourceSha256": "6c5d26be19fe5bc780cd1bcc01c58936cc3f4655844fda23750b4724534a5e8f"
+    },
+    {
+      "path": "src/pvt_sound_systems.js",
+      "publishedSha256": "781c8b72b3a1535c48c959f47d7910f06061788612b96535f3752eed089241b3",
+      "sourceSha256": "781c8b72b3a1535c48c959f47d7910f06061788612b96535f3752eed089241b3"
+    },
+    {
+      "path": "src/pvt_spatial_view.css",
+      "publishedSha256": "726bc752e23bfd1965871a78b6039fe6a8b52f7bc66d2db67b82711b3168db3a",
+      "sourceSha256": "726bc752e23bfd1965871a78b6039fe6a8b52f7bc66d2db67b82711b3168db3a"
+    },
+    {
+      "path": "src/pvt_spatial_view.js",
+      "publishedSha256": "db36a0d0ddb1d9cea568dc0118e8fc746e9e395e854d3cc74b97afab421ee37a",
+      "sourceSha256": "db36a0d0ddb1d9cea568dc0118e8fc746e9e395e854d3cc74b97afab421ee37a"
+    },
+    {
+      "path": "src/pvt_speaker_catalog.js",
+      "publishedSha256": "6f04463aa0b7129b473e6d9dc91ac6edeac87cb69702f9c682925414a00e5627",
+      "sourceSha256": "6f04463aa0b7129b473e6d9dc91ac6edeac87cb69702f9c682925414a00e5627"
+    },
+    {
+      "path": "src/pvt_speaker_fit.js",
+      "publishedSha256": "953fe45b18a77a62f192e9188c92c356303afed32b2004ac2fa32cece5499323",
+      "sourceSha256": "953fe45b18a77a62f192e9188c92c356303afed32b2004ac2fa32cece5499323"
+    },
+    {
+      "path": "src/pvt_speaker_gallery.html",
+      "publishedSha256": "e81dac80d5475debce74451b84f3e9b63ae1ecc285114d61a7d845aef6406e5b",
+      "sourceSha256": "e81dac80d5475debce74451b84f3e9b63ae1ecc285114d61a7d845aef6406e5b"
+    },
+    {
+      "path": "src/pvt_speaker_motion.js",
+      "publishedSha256": "a58c10e075f96cbd3eef52ebf410b7d2677ef3a8e6887f86c310f439d93e0aa1",
+      "sourceSha256": "a58c10e075f96cbd3eef52ebf410b7d2677ef3a8e6887f86c310f439d93e0aa1"
+    },
+    {
+      "path": "src/pvt_stage_control.js",
+      "publishedSha256": "0f8cb80f293f437d6eb156b19277ebe8b17dbef2b100b4ea96ca50211d8d7418",
+      "sourceSha256": "0f8cb80f293f437d6eb156b19277ebe8b17dbef2b100b4ea96ca50211d8d7418"
+    },
+    {
+      "path": "src/pvt_stage_editor.js",
+      "publishedSha256": "848c75dd5dcb72d796a01d3f531257d127681fb8186c6b0706f91fc419581e8e",
+      "sourceSha256": "848c75dd5dcb72d796a01d3f531257d127681fb8186c6b0706f91fc419581e8e"
+    },
+    {
+      "path": "src/pvt_stages.js",
+      "publishedSha256": "a9c900ae510aa258396cf1a517535ee5ab1562811600e08154e268df60ea7407",
+      "sourceSha256": "a9c900ae510aa258396cf1a517535ee5ab1562811600e08154e268df60ea7407"
+    },
+    {
+      "path": "src/pvt_starter_terrain.js",
+      "publishedSha256": "0566c393cd5eea5085902ca73a5885e241ca98934775ad7918c5efab66dd7768",
+      "sourceSha256": "0566c393cd5eea5085902ca73a5885e241ca98934775ad7918c5efab66dd7768"
+    },
+    {
+      "path": "src/pvt_state_sync.js",
+      "publishedSha256": "6a0762c9164472947d4af703d0c0dd666b811558cc0b75507d2e0d9372f3d97b",
+      "sourceSha256": "6a0762c9164472947d4af703d0c0dd666b811558cc0b75507d2e0d9372f3d97b"
+    },
+    {
+      "path": "src/pvt_surface_materials.js",
+      "publishedSha256": "6263a45bb27fb2ba9a35449b40eae09a46db554edaa3997b37ed7c3d93aad010",
+      "sourceSha256": "6263a45bb27fb2ba9a35449b40eae09a46db554edaa3997b37ed7c3d93aad010"
+    },
+    {
+      "path": "src/pvt_terrain_acoustics.js",
+      "publishedSha256": "6b19f24acae33a9fdf00eb051fdb307508f121880a166f7a166b1efb24d573b6",
+      "sourceSha256": "6b19f24acae33a9fdf00eb051fdb307508f121880a166f7a166b1efb24d573b6"
+    },
+    {
+      "path": "src/pvt_theme.css",
+      "publishedSha256": "1a5666432e6686bb0e7de9bee35c444a31d7d40aa175729f7ed3f8b8592b34e9",
+      "sourceSha256": "1a5666432e6686bb0e7de9bee35c444a31d7d40aa175729f7ed3f8b8592b34e9"
+    },
+    {
+      "path": "src/pvt_transform.js",
+      "publishedSha256": "73f9df44d4ef3fdaca970083f5e3f8b92ad72e50ad6adf962859096c7691a71b",
+      "sourceSha256": "73f9df44d4ef3fdaca970083f5e3f8b92ad72e50ad6adf962859096c7691a71b"
+    },
+    {
+      "path": "src/pvt_ui_polish.css",
+      "publishedSha256": "211b1727a3977c75c6f8b6092aa29f38c5ab0fa78ca8d2316eb699a95f510535",
+      "sourceSha256": "211b1727a3977c75c6f8b6092aa29f38c5ab0fa78ca8d2316eb699a95f510535"
+    },
+    {
+      "path": "src/pvt_vehicle.js",
+      "publishedSha256": "113b94d72603179e6bb500774a469699268f98024f3f978612285f4703fe78fe",
+      "sourceSha256": "113b94d72603179e6bb500774a469699268f98024f3f978612285f4703fe78fe"
+    },
+    {
+      "path": "src/pvt_video_core.js",
+      "publishedSha256": "201b2228a5b6dda9a39851f432d6a7e37710d4887fd6d5c4536564bf7705359b",
+      "sourceSha256": "201b2228a5b6dda9a39851f432d6a7e37710d4887fd6d5c4536564bf7705359b"
+    },
+    {
+      "path": "src/pvt_video_maker.css",
+      "publishedSha256": "54c17351a8554db1b6bc3a8753cf88252e9e689f6ab719c3c64c415635004916",
+      "sourceSha256": "54c17351a8554db1b6bc3a8753cf88252e9e689f6ab719c3c64c415635004916"
+    },
+    {
+      "path": "src/pvt_video_maker.js",
+      "publishedSha256": "b96d49ad9019d1ce1db42ffbd733e0785e57187809b1cd489f253daa69214d1e",
+      "sourceSha256": "b96d49ad9019d1ce1db42ffbd733e0785e57187809b1cd489f253daa69214d1e"
+    },
+    {
+      "path": "src/pvt_video_sequence.js",
+      "publishedSha256": "a4031664713b43a813e4a90b856c212e5af8473a61e1a12a9298f4b85046ad51",
+      "sourceSha256": "a4031664713b43a813e4a90b856c212e5af8473a61e1a12a9298f4b85046ad51"
+    },
+    {
+      "path": "src/pvt_vj_presets.js",
+      "publishedSha256": "337f01aae27215148169780da6559d98788f96839afb6ef6a44e3d3f7463a7ee",
+      "sourceSha256": "337f01aae27215148169780da6559d98788f96839afb6ef6a44e3d3f7463a7ee"
+    },
+    {
+      "path": "src/pvt_walkable.js",
+      "publishedSha256": "6094987bdf6e0617888179adc64d07349f54ae8818e2443bcb308527ddab5a47",
+      "sourceSha256": "6094987bdf6e0617888179adc64d07349f54ae8818e2443bcb308527ddab5a47"
+    },
+    {
+      "path": "src/pvt_window_layout.js",
+      "publishedSha256": "b30ba02049cdfeb800f5dc3b9733562396db1c3b3779237bd98d4df41a63f00a",
+      "sourceSha256": "b30ba02049cdfeb800f5dc3b9733562396db1c3b3779237bd98d4df41a63f00a"
+    },
+    {
+      "path": "src/pvt_windows.js",
+      "publishedSha256": "8dad5af1b28a7ebc97bd795ca42b73af3270729824b9ab24fc66d80ec83ce03d",
+      "sourceSha256": "8dad5af1b28a7ebc97bd795ca42b73af3270729824b9ab24fc66d80ec83ce03d"
+    },
+    {
+      "path": "src/pvt_workbench.css",
+      "publishedSha256": "bd71250df130b76b28e7c4f124b9f8702f59cee8a3b1c40af7e3b7a5bb2234e5",
+      "sourceSha256": "bd71250df130b76b28e7c4f124b9f8702f59cee8a3b1c40af7e3b7a5bb2234e5"
+    },
+    {
+      "path": "src/pvt_workbench.js",
+      "publishedSha256": "ce6a0ea2479f29a76ccd52e4e541de88fe02f412f35125c5b8bc5de1450c5acb",
+      "sourceSha256": "ce6a0ea2479f29a76ccd52e4e541de88fe02f412f35125c5b8bc5de1450c5acb"
+    },
+    {
+      "path": "src/pvt_world_apply.js",
+      "publishedSha256": "242202226c825caa9436bffde0af3150b8fe563637e1bc6913483275b0ac0012",
+      "sourceSha256": "242202226c825caa9436bffde0af3150b8fe563637e1bc6913483275b0ac0012"
+    },
+    {
+      "path": "src/pvt_world_core.js",
+      "publishedSha256": "ba23b6dcac30a085643f9106fbd40b09fab12414608dc36f290f73b0255dbc3e",
+      "sourceSha256": "ba23b6dcac30a085643f9106fbd40b09fab12414608dc36f290f73b0255dbc3e"
+    },
+    {
+      "path": "src/pvt_world_terrain.js",
+      "publishedSha256": "20ea3649047393726a5290e9efb524c228e44b5f7b9ae7385ab5ab2dbb7ecf9e",
+      "sourceSha256": "20ea3649047393726a5290e9efb524c228e44b5f7b9ae7385ab5ab2dbb7ecf9e"
+    },
+    {
+      "path": "src/scar-recinto-polish.js",
+      "publishedSha256": "76dc1846b0e3493f748671957514437bd0901d3896eb4c84ea00af57342a4c7b",
+      "sourceSha256": "76dc1846b0e3493f748671957514437bd0901d3896eb4c84ea00af57342a4c7b"
+    },
+    {
+      "path": "src/taiscar_characters.js",
+      "publishedSha256": "b10960af3b3f4e9807c4520b52c601c07fa425307a70b971f13e6643f5a76dd8",
+      "sourceSha256": "b10960af3b3f4e9807c4520b52c601c07fa425307a70b971f13e6643f5a76dd8"
+    },
+    {
+      "path": "src/taiscar_emotes.js",
+      "publishedSha256": "5d11176e440521d2e8f61247343ce066a3765c434488818133b31e02a349869e",
+      "sourceSha256": "5d11176e440521d2e8f61247343ce066a3765c434488818133b31e02a349869e"
+    },
+    {
+      "path": "src/taiscar_pvt_audio.css",
+      "publishedSha256": "9bc1ccc69255342dccb5b6f301fd8aafe6d7b32aa59383cf815935542cb71ade",
+      "sourceSha256": "9bc1ccc69255342dccb5b6f301fd8aafe6d7b32aa59383cf815935542cb71ade"
+    },
+    {
+      "path": "src/taiscar_pvt_audio.js",
+      "publishedSha256": "4146555fd4e157e3a5c621401daffa7517cbd2c3e03fe98cf08c2a36b0892e08",
+      "sourceSha256": "4146555fd4e157e3a5c621401daffa7517cbd2c3e03fe98cf08c2a36b0892e08"
+    },
+    {
+      "path": "src/taiscar_pvt_boost.js",
+      "publishedSha256": "922e6773c3e3f09de8e445dbfdeb79bda00cb03efd784952a1d8da6c451da58a",
+      "sourceSha256": "922e6773c3e3f09de8e445dbfdeb79bda00cb03efd784952a1d8da6c451da58a"
+    },
+    {
+      "path": "src/taiscar_pvt_clock.js",
+      "publishedSha256": "46f9b292f82f9b27152486d32c1bfa8502ca730e961c862814588660afa8af69",
+      "sourceSha256": "46f9b292f82f9b27152486d32c1bfa8502ca730e961c862814588660afa8af69"
+    },
+    {
+      "path": "src/taiscar_pvt_features.js",
+      "publishedSha256": "3574ef75226ef9176029092b5c66777780a2b3b5e3dcbaae0d17b3a04f754853",
+      "sourceSha256": "3574ef75226ef9176029092b5c66777780a2b3b5e3dcbaae0d17b3a04f754853"
+    },
+    {
+      "path": "src/taiscar_pvt_lights.js",
+      "publishedSha256": "172de9adf3a330dbf2c3915056c051926c9ac127764ff2512bfcf90127a175f3",
+      "sourceSha256": "172de9adf3a330dbf2c3915056c051926c9ac127764ff2512bfcf90127a175f3"
+    },
+    {
+      "path": "src/taiscar_pvt_rave.js",
+      "publishedSha256": "e60942e089a5fe4f26e4ebe376cdaa8354c1667eeee52562fab451f76a4a3986",
+      "sourceSha256": "e60942e089a5fe4f26e4ebe376cdaa8354c1667eeee52562fab451f76a4a3986"
+    },
+    {
+      "path": "src/taiscar_pvt_sonic.js",
+      "publishedSha256": "a3bb387cfa9761df9aa9453329ca13282856d1b501217a2bfff945737fc90971",
+      "sourceSha256": "a3bb387cfa9761df9aa9453329ca13282856d1b501217a2bfff945737fc90971"
+    },
+    {
+      "path": "src/taiscar_pvt_stage_parts.js",
+      "publishedSha256": "992cdc9f09fae74da85999e3b4db0da7be8bbb95c93b1a8f969b5bf4bb13fd94",
+      "sourceSha256": "992cdc9f09fae74da85999e3b4db0da7be8bbb95c93b1a8f969b5bf4bb13fd94"
+    },
+    {
+      "path": "src/taiscar_pvt_vj.css",
+      "publishedSha256": "84656f046c66366747c2fba0de187490da19fd987d7ab3973ebacf7829f18f5a",
+      "sourceSha256": "84656f046c66366747c2fba0de187490da19fd987d7ab3973ebacf7829f18f5a"
+    },
+    {
+      "path": "src/taiscar_pvt_vj.js",
+      "publishedSha256": "7c6a9758ca27bbb64c01fe690fe912b059c392cc9ad8ef155f6831f981ec9b9a",
+      "sourceSha256": "7c6a9758ca27bbb64c01fe690fe912b059c392cc9ad8ef155f6831f981ec9b9a"
+    },
+    {
+      "path": "src/taiscar_pvt.js",
+      "publishedSha256": "76573a364569adfc8028dad6deac290ae6615af9d85e32b0a1fb13e8fb487440",
+      "sourceSha256": "76573a364569adfc8028dad6deac290ae6615af9d85e32b0a1fb13e8fb487440"
+    },
+    {
+      "path": "src/art/pvt-artes-palco/aster.jpg",
+      "publishedSha256": "8db89e8c5ae2db6728f1e37e23ce782cae3f3de4d72bf291b890d10ef3a9c4c7",
+      "sourceSha256": "8db89e8c5ae2db6728f1e37e23ce782cae3f3de4d72bf291b890d10ef3a9c4c7"
+    },
+    {
+      "path": "src/art/pvt-artes-palco/aster.pvt.json",
+      "publishedSha256": "2d4435f662d311e7d3b994468fc0a0a22ac28eed4b3801b4753f4e1a216bed7f",
+      "sourceSha256": "2d4435f662d311e7d3b994468fc0a0a22ac28eed4b3801b4753f4e1a216bed7f"
+    },
+    {
+      "path": "src/art/pvt-artes-palco/catalogo.js",
+      "publishedSha256": "04f0cd9ce5b169082a8219b75cd5db16eb5f4fcdd3fe4ee732b6d4e85b88691e",
+      "sourceSha256": "04f0cd9ce5b169082a8219b75cd5db16eb5f4fcdd3fe4ee732b6d4e85b88691e"
+    },
+    {
+      "path": "src/art/pvt-artes-palco/diadema.jpg",
+      "publishedSha256": "aa98ca1ae73173b208c761601b6c61a3ba485fce6a3900907aff186af946324d",
+      "sourceSha256": "aa98ca1ae73173b208c761601b6c61a3ba485fce6a3900907aff186af946324d"
+    },
+    {
+      "path": "src/art/pvt-artes-palco/diadema.pvt.json",
+      "publishedSha256": "f24568b47670c67a860a05d0dd4a3d5159954458823c402f7da073bc003ddf1d",
+      "sourceSha256": "f24568b47670c67a860a05d0dd4a3d5159954458823c402f7da073bc003ddf1d"
+    },
+    {
+      "path": "src/art/pvt-artes-palco/obsidiana.jpg",
+      "publishedSha256": "8df6632353ec6683367851d92567a69a5e1db17a60a44e46b82c8eb404f51d64",
+      "sourceSha256": "8df6632353ec6683367851d92567a69a5e1db17a60a44e46b82c8eb404f51d64"
+    },
+    {
+      "path": "src/art/pvt-artes-palco/obsidiana.pvt.json",
+      "publishedSha256": "dda66600be7dde5f7bb47fc9dcc12770375093546b11bb9dfdca17a9ecd12f27",
+      "sourceSha256": "dda66600be7dde5f7bb47fc9dcc12770375093546b11bb9dfdca17a9ecd12f27"
+    },
+    {
+      "path": "src/art/pvt-artes-palco/trama.jpg",
+      "publishedSha256": "428a1a20af6aca397caaecb74d00290d8380d3c0b72458e60e24db1d24696fbf",
+      "sourceSha256": "428a1a20af6aca397caaecb74d00290d8380d3c0b72458e60e24db1d24696fbf"
+    },
+    {
+      "path": "src/art/pvt-artes-palco/trama.pvt.json",
+      "publishedSha256": "cf8b5e79f16af3a6a8ab599f24b891d9c8f5de5d9fdcde13105786e5589dc434",
+      "sourceSha256": "cf8b5e79f16af3a6a8ab599f24b891d9c8f5de5d9fdcde13105786e5589dc434"
+    },
+    {
+      "path": "src/art/pvt-artes-palco/vitral.jpg",
+      "publishedSha256": "28387df1c05223f872608abc4a42ddc055c58e71f04a99067ab8e96267b25d6d",
+      "sourceSha256": "28387df1c05223f872608abc4a42ddc055c58e71f04a99067ab8e96267b25d6d"
+    },
+    {
+      "path": "src/art/pvt-artes-palco/vitral.pvt.json",
+      "publishedSha256": "8bd4dbc6eab63a84fc92481477c765d5d0de598eb811adc476e7954f1b30123f",
+      "sourceSha256": "8bd4dbc6eab63a84fc92481477c765d5d0de598eb811adc476e7954f1b30123f"
+    },
+    {
+      "path": "src/art/pvt-authored-stages/abismo.json",
+      "publishedSha256": "e3c3e027e2bab85ecac5c0450a88d0b0fb9b90047499297b0430788c42c567e6",
+      "sourceSha256": "e3c3e027e2bab85ecac5c0450a88d0b0fb9b90047499297b0430788c42c567e6"
+    },
+    {
+      "path": "src/art/pvt-authored-stages/abismo.png",
+      "publishedSha256": "032a95680fa748f0ee7956060ac537523aa2947c2c86310778af275d7de8e56c",
+      "sourceSha256": "032a95680fa748f0ee7956060ac537523aa2947c2c86310778af275d7de8e56c"
+    },
+    {
+      "path": "src/art/pvt-authored-stages/dunas.json",
+      "publishedSha256": "7ef14882c4b83b384413f744a12e8a853dabdc23c568030e476d835a0d235339",
+      "sourceSha256": "7ef14882c4b83b384413f744a12e8a853dabdc23c568030e476d835a0d235339"
+    },
+    {
+      "path": "src/art/pvt-authored-stages/dunas.png",
+      "publishedSha256": "1ca6a3ff59bd0fc3d3fad4c7f43ed2af302a7659632ab7ea649ca4ba05aef2ba",
+      "sourceSha256": "1ca6a3ff59bd0fc3d3fad4c7f43ed2af302a7659632ab7ea649ca4ba05aef2ba"
+    },
+    {
+      "path": "src/art/pvt-authored-stages/orbita.json",
+      "publishedSha256": "829ce12ee1b006dd82d64d76b7ca8849d875c4fdd49538d29bec6be4c11bca9b",
+      "sourceSha256": "829ce12ee1b006dd82d64d76b7ca8849d875c4fdd49538d29bec6be4c11bca9b"
+    },
+    {
+      "path": "src/art/pvt-authored-stages/orbita.png",
+      "publishedSha256": "bf751addce9e839c2619a72a61d5cad80cc2d42cf9752479a37431799ec45c68",
+      "sourceSha256": "bf751addce9e839c2619a72a61d5cad80cc2d42cf9752479a37431799ec45c68"
+    },
+    {
+      "path": "src/art/pvt-authored-stages/prisma.json",
+      "publishedSha256": "4a71c97f21dc467ddbae1c6ce388891a1ca05425ed90c43d9cd3d6646ee3db33",
+      "sourceSha256": "4a71c97f21dc467ddbae1c6ce388891a1ca05425ed90c43d9cd3d6646ee3db33"
+    },
+    {
+      "path": "src/art/pvt-authored-stages/prisma.png",
+      "publishedSha256": "bc98e5bd19c06af0a458ce57cea38a1e5ae7dcfb74d3896e10fc269c8af87d41",
+      "sourceSha256": "bc98e5bd19c06af0a458ce57cea38a1e5ae7dcfb74d3896e10fc269c8af87d41"
+    },
+    {
+      "path": "src/art/pvt-catalog/pvt_env_brand_plaque.webp",
+      "publishedSha256": "c5a8c5136fb85b2dd6c38cb9621c2eb841e1bd7d2107e380358f235f362f8a33",
+      "sourceSha256": "c5a8c5136fb85b2dd6c38cb9621c2eb841e1bd7d2107e380358f235f362f8a33"
+    },
+    {
+      "path": "src/art/pvt-catalog/pvt_env_brand_sign.webp",
+      "publishedSha256": "c5a8c5136fb85b2dd6c38cb9621c2eb841e1bd7d2107e380358f235f362f8a33",
+      "sourceSha256": "c5a8c5136fb85b2dd6c38cb9621c2eb841e1bd7d2107e380358f235f362f8a33"
+    },
+    {
+      "path": "src/art/pvt-jetski-v1/alloy.png",
+      "publishedSha256": "d2e936b546063eb309677d166153133eb36708dc6557ad394fc95df60115fa3b",
+      "sourceSha256": "d2e936b546063eb309677d166153133eb36708dc6557ad394fc95df60115fa3b"
+    },
+    {
+      "path": "src/art/pvt-jetski-v1/AUTHORSHIP.json",
+      "publishedSha256": "306de2ea0b8e6eeb66c8a1b77cbcf6183941550de2b1b615154b1a5c3fb6afa6",
+      "sourceSha256": "306de2ea0b8e6eeb66c8a1b77cbcf6183941550de2b1b615154b1a5c3fb6afa6"
+    },
+    {
+      "path": "src/art/pvt-jetski-v1/cyan.png",
+      "publishedSha256": "f738198fcb4dcb3ef7a2637b21790c780959f3c9f9506d2e2fccc7005e7e7d41",
+      "sourceSha256": "f738198fcb4dcb3ef7a2637b21790c780959f3c9f9506d2e2fccc7005e7e7d41"
+    },
+    {
+      "path": "src/art/pvt-jetski-v1/glass.png",
+      "publishedSha256": "89fe721d007c4689e4b63c04a72704057df5e864d2a7c53fc9c3273ff167858a",
+      "sourceSha256": "89fe721d007c4689e4b63c04a72704057df5e864d2a7c53fc9c3273ff167858a"
+    },
+    {
+      "path": "src/art/pvt-jetski-v1/LICENSE.txt",
+      "publishedSha256": "e1e8978c4ecee9270ac6e43d38b9503e7791ed5d0fbe10332356a4ec356debc5",
+      "sourceSha256": "e1e8978c4ecee9270ac6e43d38b9503e7791ed5d0fbe10332356a4ec356debc5"
+    },
+    {
+      "path": "src/art/pvt-jetski-v1/rubber.png",
+      "publishedSha256": "58d89bdbe63f1db59bc60fdd91cdc9730d0d72ad33abe537a75ef6c3e2668c0e",
+      "sourceSha256": "58d89bdbe63f1db59bc60fdd91cdc9730d0d72ad33abe537a75ef6c3e2668c0e"
+    },
+    {
+      "path": "src/art/pvt-jetski-v1/shell.png",
+      "publishedSha256": "88fe3018850a1f17957a66bfb7a756d8dcc94ffd221d0016db242d267941e9fc",
+      "sourceSha256": "88fe3018850a1f17957a66bfb7a756d8dcc94ffd221d0016db242d267941e9fc"
+    },
+    {
+      "path": "src/art/pvt-jetski-v1/violet.png",
+      "publishedSha256": "4e325230b61400bd410d4d03c34bfa064841a629fd6390b7aea0036f32e83d9d",
+      "sourceSha256": "4e325230b61400bd410d4d03c34bfa064841a629fd6390b7aea0036f32e83d9d"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/alveolo-selene.jpg",
+      "publishedSha256": "d7d5925af48c8a979f840677fc54eec054f6a63e798c424853332cdc1660d8a5",
+      "sourceSha256": "d7d5925af48c8a979f840677fc54eec054f6a63e798c424853332cdc1660d8a5"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/alveolo-selene.pvt.json",
+      "publishedSha256": "b66d3a3184c741e773ca2791bef61054a46c108115e04af7ebe4983398b49395",
+      "sourceSha256": "b66d3a3184c741e773ca2791bef61054a46c108115e04af7ebe4983398b49395"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/catalogo.js",
+      "publishedSha256": "120606f0969403984223d40c881d4f0eb64d140a7f14a9aade314d4fe726b4f3",
+      "sourceSha256": "120606f0969403984223d40c881d4f0eb64d140a7f14a9aade314d4fe726b4f3"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/crisol-ambar.jpg",
+      "publishedSha256": "393d8d997d3a99881d30c6076a656b3a8cb0c1801993687d3b732c144088dae9",
+      "sourceSha256": "393d8d997d3a99881d30c6076a656b3a8cb0c1801993687d3b732c144088dae9"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/crisol-ambar.pvt.json",
+      "publishedSha256": "1561a7aec84b2ba788ca724676400fcc11923436c759987425e1ced4b39e2362",
+      "sourceSha256": "1561a7aec84b2ba788ca724676400fcc11923436c759987425e1ced4b39e2362"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/hangar-polifase.jpg",
+      "publishedSha256": "b12c730484aa0a4bafc86aa4ad7e9a81a4c0898f7b9e78081c30fe0ac68dc472",
+      "sourceSha256": "b12c730484aa0a4bafc86aa4ad7e9a81a4c0898f7b9e78081c30fe0ac68dc472"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/hangar-polifase.pvt.json",
+      "publishedSha256": "51f17ffb636e656e1e0dc106389aa63b4e392e7993962dc764374c719079522a",
+      "sourceSha256": "51f17ffb636e656e1e0dc106389aa63b4e392e7993962dc764374c719079522a"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/recife-lumen.jpg",
+      "publishedSha256": "4e8f668aacf6cc5fc14e86ce3cbe80aa0b49c81bc5e45f65aaff68965c804894",
+      "sourceSha256": "4e8f668aacf6cc5fc14e86ce3cbe80aa0b49c81bc5e45f65aaff68965c804894"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/recife-lumen.pvt.json",
+      "publishedSha256": "939f6932a1730a0bc182cb42241b927e4db344ce025819dfee139927be559e97",
+      "sourceSha256": "939f6932a1730a0bc182cb42241b927e4db344ce025819dfee139927be559e97"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/scar-cicatriz.jpg",
+      "publishedSha256": "dac9d80369d4ab14c6a57af7508efb4fea399c46317c18e9470c0fed5976de70",
+      "sourceSha256": "dac9d80369d4ab14c6a57af7508efb4fea399c46317c18e9470c0fed5976de70"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/scar-cicatriz.pvt.json",
+      "publishedSha256": "0c3dac459c77b09abbc73410bec3ce7ba9905c5b6cdfba4398cb9f3ee74eeaa4",
+      "sourceSha256": "0c3dac459c77b09abbc73410bec3ce7ba9905c5b6cdfba4398cb9f3ee74eeaa4"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/vertice-oracular.jpg",
+      "publishedSha256": "e1902719d0dd0855bd8001ad900216ca4621e2f9a01288b8d9dc1a0236200957",
+      "sourceSha256": "e1902719d0dd0855bd8001ad900216ca4621e2f9a01288b8d9dc1a0236200957"
+    },
+    {
+      "path": "src/art/pvt-palcos-3d/vertice-oracular.pvt.json",
+      "publishedSha256": "331e62c7619aac30b29a87f422f8558c6dd2e5ea748e24c86e71ca34fe5ff222",
+      "sourceSha256": "331e62c7619aac30b29a87f422f8558c6dd2e5ea748e24c86e71ca34fe5ff222"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/air.png",
+      "publishedSha256": "406a286c3802c5fa1ccab8ed3898b750a9cb5b5070adf2471b12aa12840b8365",
+      "sourceSha256": "406a286c3802c5fa1ccab8ed3898b750a9cb5b5070adf2471b12aa12840b8365"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/celebrate.png",
+      "publishedSha256": "70c72b379547ff30ac19c18c9ea493184ebc6e1e3ec0cd149e918c4f50f41386",
+      "sourceSha256": "70c72b379547ff30ac19c18c9ea493184ebc6e1e3ec0cd149e918c4f50f41386"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/cockpit.png",
+      "publishedSha256": "dc34635ac794a9f6c39c917ebc18e935bf108731085418b8c22acf4aa72d9ab5",
+      "sourceSha256": "dc34635ac794a9f6c39c917ebc18e935bf108731085418b8c22acf4aa72d9ab5"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/complement.png",
+      "publishedSha256": "0fb1786ae55cb64f87e838238ee54126fc69d4998d7c70b5cf915083a1ccf43d",
+      "sourceSha256": "0fb1786ae55cb64f87e838238ee54126fc69d4998d7c70b5cf915083a1ccf43d"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/dance.png",
+      "publishedSha256": "5c143283c2341b2c83e7a075b27b96e65ebe82d257af129a25ccd92feda46e55",
+      "sourceSha256": "5c143283c2341b2c83e7a075b27b96e65ebe82d257af129a25ccd92feda46e55"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/first-person-body.png",
+      "publishedSha256": "66880f2b096d01a217aed87a79d8b517cdd70733f9b3ffa0953aa827263bb9f4",
+      "sourceSha256": "66880f2b096d01a217aed87a79d8b517cdd70733f9b3ffa0953aa827263bb9f4"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/first-person.png",
+      "publishedSha256": "c31deaf924148634bbbbc7bb1f8f93766a42e99aacdd434a7790666c2435402a",
+      "sourceSha256": "c31deaf924148634bbbbc7bb1f8f93766a42e99aacdd434a7790666c2435402a"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/gesture.png",
+      "publishedSha256": "c157ae81d3f4cffb648e44d8ef5ff428749e0b74d506c71423b28da6b5db5a66",
+      "sourceSha256": "c157ae81d3f4cffb648e44d8ef5ff428749e0b74d506c71423b28da6b5db5a66"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/idle.png",
+      "publishedSha256": "e009ed78ac686e4e06733396dc4e76a4b261becdd0ae3b097d178cbdae277ce7",
+      "sourceSha256": "e009ed78ac686e4e06733396dc4e76a4b261becdd0ae3b097d178cbdae277ce7"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/manifest.json",
+      "publishedSha256": "1c3a51696fd70ed9cc71577b31fbf7e771846622ae725e0d30e72d801c336a32",
+      "sourceSha256": "1c3a51696fd70ed9cc71577b31fbf7e771846622ae725e0d30e72d801c336a32"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/mount-board.png",
+      "publishedSha256": "5097dfd267ba049c3462030a8dd20231309e88c630d970b294642028ee1b0e92",
+      "sourceSha256": "5097dfd267ba049c3462030a8dd20231309e88c630d970b294642028ee1b0e92"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/mount.png",
+      "publishedSha256": "96acbab023e25d1cc52a3cf484f3f6d4d1c7175b60661c0e4d69f64dd85e2548",
+      "sourceSha256": "96acbab023e25d1cc52a3cf484f3f6d4d1c7175b60661c0e4d69f64dd85e2548"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/run.png",
+      "publishedSha256": "085a565d30aa2d40820be0b3ef9ce919b3ebb2df0c8eb0f97ab9a410540a2743",
+      "sourceSha256": "085a565d30aa2d40820be0b3ef9ce919b3ebb2df0c8eb0f97ab9a410540a2743"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/social.png",
+      "publishedSha256": "43181b4af5c6cca7ebe3c1b6766a4bf9a5dada83269dcd4dff482228d0f66fcd",
+      "sourceSha256": "43181b4af5c6cca7ebe3c1b6766a4bf9a5dada83269dcd4dff482228d0f66fcd"
+    },
+    {
+      "path": "src/art/pvt-player-25d-v1/walk.png",
+      "publishedSha256": "2b52fdef759463d9eac3770def1ca9b0987422563c53666285cd9c6b25fc92e6",
+      "sourceSha256": "2b52fdef759463d9eac3770def1ca9b0987422563c53666285cd9c6b25fc92e6"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/air.png",
+      "publishedSha256": "c7d25d07f630ed99fd39899f79170f8ca13e5b45cc6b3a5f18fe864e6748849e",
+      "sourceSha256": "c7d25d07f630ed99fd39899f79170f8ca13e5b45cc6b3a5f18fe864e6748849e"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/base.png",
+      "publishedSha256": "cb3ec2ffb40f435deb97a96258c219cfc86bdc9042990f1277151517daaa5b39",
+      "sourceSha256": "cb3ec2ffb40f435deb97a96258c219cfc86bdc9042990f1277151517daaa5b39"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-board.png",
+      "publishedSha256": "59bc14f984662a8a0f99e079f8a3a455ea167a0eaa8de1294f2f8197b9cf0e71",
+      "sourceSha256": "59bc14f984662a8a0f99e079f8a3a455ea167a0eaa8de1294f2f8197b9cf0e71"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-actions-0.png",
+      "publishedSha256": "c26c2f935cdf8bc384d1bb06f9bbcc25135fa9f9cbc7eb6fccc765e6ee620903",
+      "sourceSha256": "c26c2f935cdf8bc384d1bb06f9bbcc25135fa9f9cbc7eb6fccc765e6ee620903"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-actions-1.png",
+      "publishedSha256": "19b76714dcf6460243183ed8934d07bdcf21b582aa076935391058b3c7614d39",
+      "sourceSha256": "19b76714dcf6460243183ed8934d07bdcf21b582aa076935391058b3c7614d39"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-actions-2.png",
+      "publishedSha256": "bc533b5403eb068bcb54c6131f5181c8e8ad61699e93f41709e4b4cbf3fad8fb",
+      "sourceSha256": "bc533b5403eb068bcb54c6131f5181c8e8ad61699e93f41709e4b4cbf3fad8fb"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-actions-3.png",
+      "publishedSha256": "75a514af7be60efaca1b6a218d1bc086cfe0d81b18ae35dacc33578cd16dd70a",
+      "sourceSha256": "75a514af7be60efaca1b6a218d1bc086cfe0d81b18ae35dacc33578cd16dd70a"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-board-0.png",
+      "publishedSha256": "99047bf0d347ae54a2859e7bd55ff5622f0bbf912fb6bc0fa2f1453e860cd709",
+      "sourceSha256": "99047bf0d347ae54a2859e7bd55ff5622f0bbf912fb6bc0fa2f1453e860cd709"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-board-1.png",
+      "publishedSha256": "da4a94093732b65719b4c2e5ec9e773f147a21d1bb0aa08165f6dd8c1783b88c",
+      "sourceSha256": "da4a94093732b65719b4c2e5ec9e773f147a21d1bb0aa08165f6dd8c1783b88c"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-board-2.png",
+      "publishedSha256": "c11445a68296056e9832bdec9fd190141c1ee2045e9e0e11b728b9df06f35299",
+      "sourceSha256": "c11445a68296056e9832bdec9fd190141c1ee2045e9e0e11b728b9df06f35299"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-board-3.png",
+      "publishedSha256": "8ae0190b0f3cb790ebb2baae73499af4b2e6e0b7eba5d5249df539bf422648b5",
+      "sourceSha256": "8ae0190b0f3cb790ebb2baae73499af4b2e6e0b7eba5d5249df539bf422648b5"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-forward-0.png",
+      "publishedSha256": "e1229c093a64c3c15bf1c07932176a34585e187201a7ae3f45592b6fe03bbc3b",
+      "sourceSha256": "e1229c093a64c3c15bf1c07932176a34585e187201a7ae3f45592b6fe03bbc3b"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-mid-0.png",
+      "publishedSha256": "2cd4370bec30789157360218be725979a20b99190f0b49dfad88c44d36618b03",
+      "sourceSha256": "2cd4370bec30789157360218be725979a20b99190f0b49dfad88c44d36618b03"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-views-0.png",
+      "publishedSha256": "865c30d5e94ab278734e7b58572499e933cbcc234c35fa1617ad01c1495bbe4d",
+      "sourceSha256": "865c30d5e94ab278734e7b58572499e933cbcc234c35fa1617ad01c1495bbe4d"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-views-1.png",
+      "publishedSha256": "e4dd49d78d361992e506889637218515d18af0e758d3bb3171b619acac36634e",
+      "sourceSha256": "e4dd49d78d361992e506889637218515d18af0e758d3bb3171b619acac36634e"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-views-2.png",
+      "publishedSha256": "51e78ff8b89fd5b6a030f533fdd758162cf647fcef3e55b3f51248bfa8796f59",
+      "sourceSha256": "51e78ff8b89fd5b6a030f533fdd758162cf647fcef3e55b3f51248bfa8796f59"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-panorama-views-3.png",
+      "publishedSha256": "50bb2396ca19353fc39c891dc4dee5f0e12cb0112edf4497df870686a7324bf2",
+      "sourceSha256": "50bb2396ca19353fc39c891dc4dee5f0e12cb0112edf4497df870686a7324bf2"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit-steer.png",
+      "publishedSha256": "e9ab96911cc5dde2bcfcc826569071688175f74be24d305ca8201593a1ec13db",
+      "sourceSha256": "e9ab96911cc5dde2bcfcc826569071688175f74be24d305ca8201593a1ec13db"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/cockpit.png",
+      "publishedSha256": "b268cb919b2fbf45c40d57176b6bac057fae519fc3d894efc2b80d103650c625",
+      "sourceSha256": "b268cb919b2fbf45c40d57176b6bac057fae519fc3d894efc2b80d103650c625"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/emote-applaud.png",
+      "publishedSha256": "5e7f285718084ca4493a9f11ed16a56cfe0b91bccda8ec43ac0f4d9cb6fa24d4",
+      "sourceSha256": "5e7f285718084ca4493a9f11ed16a56cfe0b91bccda8ec43ac0f4d9cb6fa24d4"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/emote-bow.png",
+      "publishedSha256": "cf2b4001fb8711b1a1064552c070a6eee720f675f11946f65c1e8ef661a45830",
+      "sourceSha256": "cf2b4001fb8711b1a1064552c070a6eee720f675f11946f65c1e8ef661a45830"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/emote-celebrate.png",
+      "publishedSha256": "dd5fdf8cc878dfaa88f4c075460d2053f26a09db54080b3c3397500d9f7596af",
+      "sourceSha256": "dd5fdf8cc878dfaa88f4c075460d2053f26a09db54080b3c3397500d9f7596af"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/emote-dance.png",
+      "publishedSha256": "0b2df2a1c72edab350dca0214c04ad3d6a4b2e409053e73802b54f98296f25c2",
+      "sourceSha256": "0b2df2a1c72edab350dca0214c04ad3d6a4b2e409053e73802b54f98296f25c2"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/emote-stretch.png",
+      "publishedSha256": "5d708056c50ad5c9ed2ad8531ef9aee76e70db98b662b769ee4451fbf9aee5e1",
+      "sourceSha256": "5d708056c50ad5c9ed2ad8531ef9aee76e70db98b662b769ee4451fbf9aee5e1"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/emote-sway.png",
+      "publishedSha256": "d48fb1034115f89d23687fcf261ebcc090179ebe4b596cc7cc932a55592bc046",
+      "sourceSha256": "d48fb1034115f89d23687fcf261ebcc090179ebe4b596cc7cc932a55592bc046"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/emote-talk.png",
+      "publishedSha256": "f16a65329bddc13b0a246f357cf7a5b4fd97d993437c509ebc24bac41e35da89",
+      "sourceSha256": "f16a65329bddc13b0a246f357cf7a5b4fd97d993437c509ebc24bac41e35da89"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/emote-wave.png",
+      "publishedSha256": "ad6effc8efe44239c5028fcb5d9defb0a21209053d0997993b898429fd28d590",
+      "sourceSha256": "ad6effc8efe44239c5028fcb5d9defb0a21209053d0997993b898429fd28d590"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/feel-forward.png",
+      "publishedSha256": "1e4a14c6952cf8728676627a2b56b63af6e64789dcfdb2040463b78dcf352dbe",
+      "sourceSha256": "1e4a14c6952cf8728676627a2b56b63af6e64789dcfdb2040463b78dcf352dbe"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/feel.png",
+      "publishedSha256": "9666ee6b7da1f0a1f969cd1db3b2d5000a0eb2664e96a2ce14bdbd3493221c67",
+      "sourceSha256": "9666ee6b7da1f0a1f969cd1db3b2d5000a0eb2664e96a2ce14bdbd3493221c67"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/manifest.json",
+      "publishedSha256": "46d2dcf478bfbd7bc4952a25c41bd96d0432f55c4c5519179be41caabe61a5b7",
+      "sourceSha256": "46d2dcf478bfbd7bc4952a25c41bd96d0432f55c4c5519179be41caabe61a5b7"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/run.png",
+      "publishedSha256": "db72bc2c53a66f4631d464838bb240616db6d31ad79b1059256baa1d6ca09af5",
+      "sourceSha256": "db72bc2c53a66f4631d464838bb240616db6d31ad79b1059256baa1d6ca09af5"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/strafe.png",
+      "publishedSha256": "e4fcd1ba53dcade459943345f575e02b69a92a35d6f7ba5f32397fd1ea8c2edc",
+      "sourceSha256": "e4fcd1ba53dcade459943345f575e02b69a92a35d6f7ba5f32397fd1ea8c2edc"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/views.png",
+      "publishedSha256": "18dabaa8562e5f052a99c52fa6930a9cbbf720186d5fa8814d1cacf298a94e6e",
+      "sourceSha256": "18dabaa8562e5f052a99c52fa6930a9cbbf720186d5fa8814d1cacf298a94e6e"
+    },
+    {
+      "path": "src/art/pvt-player-fp-25d-v3/walk.png",
+      "publishedSha256": "538d3f5af8d015550af8bfc9d833b23505299a6275a932a30848a9d1ce360a71",
+      "sourceSha256": "538d3f5af8d015550af8bfc9d833b23505299a6275a932a30848a9d1ce360a71"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/manifest.json",
+      "publishedSha256": "c109580ee301c190969ef3db5ed69a6aa36ee689cb014f8bf2e178baff8dd06c",
+      "sourceSha256": "c109580ee301c190969ef3db5ed69a6aa36ee689cb014f8bf2e178baff8dd06c"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-control-cardinal.png",
+      "publishedSha256": "e80f150909b2c9ec8aa82fe3d830cdbc8a06d0173808a3d6e7aabc6493bc96a8",
+      "sourceSha256": "e80f150909b2c9ec8aa82fe3d830cdbc8a06d0173808a3d6e7aabc6493bc96a8"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-control-diagonal.png",
+      "publishedSha256": "c34578795b4f06ca517ec175668d8c55f64a2c756d8e4e9e157e08062adf48f5",
+      "sourceSha256": "c34578795b4f06ca517ec175668d8c55f64a2c756d8e4e9e157e08062adf48f5"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-diagonal-air.png",
+      "publishedSha256": "accc0b47b61da9fb3c87ddee48cd8a08c2afb96e5fbca7eeaaaaf3b1661ac11a",
+      "sourceSha256": "accc0b47b61da9fb3c87ddee48cd8a08c2afb96e5fbca7eeaaaaf3b1661ac11a"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-diagonal-celebrate.png",
+      "publishedSha256": "96c0843aeb933e4fdaf798ca72273b87f9144c4c02230fda3231ef7230fdf143",
+      "sourceSha256": "96c0843aeb933e4fdaf798ca72273b87f9144c4c02230fda3231ef7230fdf143"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-diagonal-dance.png",
+      "publishedSha256": "d1d19ecfb98e378b5faa50269e35c606a9f1fdeffecef8eaaac1023174943891",
+      "sourceSha256": "d1d19ecfb98e378b5faa50269e35c606a9f1fdeffecef8eaaac1023174943891"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-diagonal-greet.png",
+      "publishedSha256": "99b191668b184c86931450394fe2c113a5e4b183353fbcd33ded6174b89a4aa9",
+      "sourceSha256": "99b191668b184c86931450394fe2c113a5e4b183353fbcd33ded6174b89a4aa9"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-diagonal-motion.png",
+      "publishedSha256": "e2f9efa4aad8ee20ec0a844378d516142eedf322eea41abdcfd27fbec7fc634b",
+      "sourceSha256": "e2f9efa4aad8ee20ec0a844378d516142eedf322eea41abdcfd27fbec7fc634b"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-diagonal-run.png",
+      "publishedSha256": "55b5f2d259d3fada9cc91ed5416d87c41df62f1bed8b93da284dc5d532711e9b",
+      "sourceSha256": "55b5f2d259d3fada9cc91ed5416d87c41df62f1bed8b93da284dc5d532711e9b"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-diagonal-social.png",
+      "publishedSha256": "ce32e251b4db8e577b1d67f912df8e07a9d32bf9628bcd2f9be090d187302275",
+      "sourceSha256": "ce32e251b4db8e577b1d67f912df8e07a9d32bf9628bcd2f9be090d187302275"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-fp-body.png",
+      "publishedSha256": "ac8cbd49bad81f38e61775a5a17f11c7171d02dd1b204f8a251b6155298d29cc",
+      "sourceSha256": "ac8cbd49bad81f38e61775a5a17f11c7171d02dd1b204f8a251b6155298d29cc"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-hands.png",
+      "publishedSha256": "25cdb32a524392efae0c795d9f999fa44027998e89e3f108bfb474ac69c312f4",
+      "sourceSha256": "25cdb32a524392efae0c795d9f999fa44027998e89e3f108bfb474ac69c312f4"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-overhead-emotes.png",
+      "publishedSha256": "521625b172529714f9078b5511bd50364bfb5988e69c50ac369f2afc48eee51f",
+      "sourceSha256": "521625b172529714f9078b5511bd50364bfb5988e69c50ac369f2afc48eee51f"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-overhead.png",
+      "publishedSha256": "bbb44bc031cde58bc09872b547e232a67658660560ab78e2a316d7ae00099092",
+      "sourceSha256": "bbb44bc031cde58bc09872b547e232a67658660560ab78e2a316d7ae00099092"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-raised-cardinal.png",
+      "publishedSha256": "a70df8e775226ee6724ebac9f1cf53697f9b6347cf0eeacce32850dda8246512",
+      "sourceSha256": "a70df8e775226ee6724ebac9f1cf53697f9b6347cf0eeacce32850dda8246512"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-raised-diagonal.png",
+      "publishedSha256": "cd20940a3a978f6c3086c20c46288c8dfd02314232b692ff9739ac5f1c2839d5",
+      "sourceSha256": "cd20940a3a978f6c3086c20c46288c8dfd02314232b692ff9739ac5f1c2839d5"
+    },
+    {
+      "path": "src/art/pvt-player-views-v2/v2-raised-run.png",
+      "publishedSha256": "16793423d6da21bec679de583741a2b17866ab05751c23895f3e044a5d19a8e9",
+      "sourceSha256": "16793423d6da21bec679de583741a2b17866ab05751c23895f3e044a5d19a8e9"
+    },
+    {
+      "path": "src/art/pvt-rave/canopy_b.png",
+      "publishedSha256": "2dce5ab4b522e0d266506c5b5d16aa002b45f61ed0d4ceb0ffcdd786fa4f0265",
+      "sourceSha256": "2dce5ab4b522e0d266506c5b5d16aa002b45f61ed0d4ceb0ffcdd786fa4f0265"
+    },
+    {
+      "path": "src/art/pvt-speakers/ameixa.png",
+      "publishedSha256": "f915461603671f4a851592234666f99e664fee2e1ac9d44e7990678801610efd",
+      "sourceSha256": "f915461603671f4a851592234666f99e664fee2e1ac9d44e7990678801610efd"
+    },
+    {
+      "path": "src/art/pvt-speakers/carbon.png",
+      "publishedSha256": "7abf63ad950baf5dbd462ead89cf0ae93bb4d6988cbf5937191ca574182786b1",
+      "sourceSha256": "7abf63ad950baf5dbd462ead89cf0ae93bb4d6988cbf5937191ca574182786b1"
+    },
+    {
+      "path": "src/art/pvt-speakers/cobre.png",
+      "publishedSha256": "86c368fb8abce408a912ec68ae9a5b0675738ddaf0d10c6f2cb04cd97fcc47f9",
+      "sourceSha256": "86c368fb8abce408a912ec68ae9a5b0675738ddaf0d10c6f2cb04cd97fcc47f9"
+    },
+    {
+      "path": "src/art/pvt-speakers/grafite.png",
+      "publishedSha256": "2a7e368989dd01d6b8d2afe95dc11ea72a205d7fe94b4c75fd7f344e566c0a1b",
+      "sourceSha256": "2a7e368989dd01d6b8d2afe95dc11ea72a205d7fe94b4c75fd7f344e566c0a1b"
+    },
+    {
+      "path": "src/art/pvt-speakers/rubi.png",
+      "publishedSha256": "255f9560f44890b2cc5480993c821fd92589c3635dca52562ebe84b0db7b231f",
+      "sourceSha256": "255f9560f44890b2cc5480993c821fd92589c3635dca52562ebe84b0db7b231f"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_agudo_retangular.webp",
+      "publishedSha256": "e840c751547cb94e4f7f97f4b626eb46ccd646fbdc61104fef245e4b5d7d44f3",
+      "sourceSha256": "e840c751547cb94e4f7f97f4b626eb46ccd646fbdc61104fef245e4b5d7d44f3"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_array_modulo.webp",
+      "publishedSha256": "d687da752d02f0f524b84967c298009d70312040b0b5dab3a275f957e09cb951",
+      "sourceSha256": "d687da752d02f0f524b84967c298009d70312040b0b5dab3a275f957e09cb951"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_array_seis.webp",
+      "publishedSha256": "080e40108c139581e571b7ba2a6fcf78f986f847b51849fdcccc8ca71ad55d19",
+      "sourceSha256": "080e40108c139581e571b7ba2a6fcf78f986f847b51849fdcccc8ca71ad55d19"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_coluna_oito.webp",
+      "publishedSha256": "a9867d08cbb0b62dfb963db0e9b916b49ebbd85a92a8da12ce7a49b36d6b0fe8",
+      "sourceSha256": "a9867d08cbb0b62dfb963db0e9b916b49ebbd85a92a8da12ce7a49b36d6b0fe8"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_corneta_agudo.webp",
+      "publishedSha256": "8bce7a5b3441a4716eef8501b0d3a323c2f567230393f67aefcbb3dd097a46b3",
+      "sourceSha256": "8bce7a5b3441a4716eef8501b0d3a323c2f567230393f67aefcbb3dd097a46b3"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_corneta_grande.webp",
+      "publishedSha256": "38f6fed3a5b3e852f18be31805ddfc4cb6b0cdad63952dda6bd788e9b56f5689",
+      "sourceSha256": "38f6fed3a5b3e852f18be31805ddfc4cb6b0cdad63952dda6bd788e9b56f5689"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_corneta_media.webp",
+      "publishedSha256": "5c277734c8dcd3cbc6bee871307641d79e5468babd71496508974417bb5d52c5",
+      "sourceSha256": "5c277734c8dcd3cbc6bee871307641d79e5468babd71496508974417bb5d52c5"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_dueto_cobre.webp",
+      "publishedSha256": "179b791ec8264a4be2117886442bdfee8bbc3510987c2795677391efa1c3ca7a",
+      "sourceSha256": "179b791ec8264a4be2117886442bdfee8bbc3510987c2795677391efa1c3ca7a"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_medio_retangular.webp",
+      "publishedSha256": "960f89bda03a1968e8f41863fde3d7c70d7c2868e4eac3c8a098217c2b39ce67",
+      "sourceSha256": "960f89bda03a1968e8f41863fde3d7c70d7c2868e4eac3c8a098217c2b39ce67"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_monitor.webp",
+      "publishedSha256": "6f01f282b5a3fad91519901ca183f94eba5045c48dd5e9593f5d1658aefea86b",
+      "sourceSha256": "6f01f282b5a3fad91519901ca183f94eba5045c48dd5e9593f5d1658aefea86b"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_booth_0.webp",
+      "publishedSha256": "9ee8771760b1480bcde1e90a55631f31416c55bbccbd43049f708d8390ad7e85",
+      "sourceSha256": "9ee8771760b1480bcde1e90a55631f31416c55bbccbd43049f708d8390ad7e85"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_booth_1.webp",
+      "publishedSha256": "50f72acebe4fbd1c9e3b6fdd1c4124f03d16b7100e0c8c000cd67eac1d01bb61",
+      "sourceSha256": "50f72acebe4fbd1c9e3b6fdd1c4124f03d16b7100e0c8c000cd67eac1d01bb61"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_booth_2.webp",
+      "publishedSha256": "60e17430992be5f89274ea9a6f9825450a649207de2d81762b41a03cbdac1434",
+      "sourceSha256": "60e17430992be5f89274ea9a6f9825450a649207de2d81762b41a03cbdac1434"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_deck_0.webp",
+      "publishedSha256": "7f6c4cf8e8704aa471894efab4723933a3cd6a2ac58b347cfc99c5b69acfb396",
+      "sourceSha256": "7f6c4cf8e8704aa471894efab4723933a3cd6a2ac58b347cfc99c5b69acfb396"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_deck_1.webp",
+      "publishedSha256": "cc8cb42de20d72b4e9d2c7429d46aa59407640a223d33d3da31bc9cfafb7ba0e",
+      "sourceSha256": "cc8cb42de20d72b4e9d2c7429d46aa59407640a223d33d3da31bc9cfafb7ba0e"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_deck_2.webp",
+      "publishedSha256": "415d895354b3c5e1cff8ca0eb00f3869ed5e8ba4e3c4fecb1374b9198e97e79d",
+      "sourceSha256": "415d895354b3c5e1cff8ca0eb00f3869ed5e8ba4e3c4fecb1374b9198e97e79d"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_grille_0.webp",
+      "publishedSha256": "d8f57b2e1fed6806f5935f540584bfe7753f1e053afb9965fa691bafb650761f",
+      "sourceSha256": "d8f57b2e1fed6806f5935f540584bfe7753f1e053afb9965fa691bafb650761f"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_grille_1.webp",
+      "publishedSha256": "499e4d97b4f810bd23dafab3dcf706e353146bbce357275ba9a000c25f764b18",
+      "sourceSha256": "499e4d97b4f810bd23dafab3dcf706e353146bbce357275ba9a000c25f764b18"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_grille_2.webp",
+      "publishedSha256": "22397cc1d994a029e11ca53163c11c7054d4b3d2ea455ed25654d5ee995fc6db",
+      "sourceSha256": "22397cc1d994a029e11ca53163c11c7054d4b3d2ea455ed25654d5ee995fc6db"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_grille_3.webp",
+      "publishedSha256": "789f830b61e327780584d6634f79ebd8e052d3bfc4e45cc9e3ebc080f8cb989c",
+      "sourceSha256": "789f830b61e327780584d6634f79ebd8e052d3bfc4e45cc9e3ebc080f8cb989c"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_horn_0.webp",
+      "publishedSha256": "1642cd984c55fecafcf4b5600960e236196f37bc2b2756afc44365ca2f11648d",
+      "sourceSha256": "1642cd984c55fecafcf4b5600960e236196f37bc2b2756afc44365ca2f11648d"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_horn_1.webp",
+      "publishedSha256": "5ac7ad3789c3ffc09028aab1069201891f0e490faaebab4d13e4c9b0b7993b85",
+      "sourceSha256": "5ac7ad3789c3ffc09028aab1069201891f0e490faaebab4d13e4c9b0b7993b85"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_horn_2.webp",
+      "publishedSha256": "9a3109c854f0c5b4cbd20958578ba4f858b6cd96d9c4874e854ccae5090cbc33",
+      "sourceSha256": "9a3109c854f0c5b4cbd20958578ba4f858b6cd96d9c4874e854ccae5090cbc33"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_horn_3.webp",
+      "publishedSha256": "a755b3f6d905dfa96e5103c807b71534f12f54c5814d2a313c0f44950b106552",
+      "sourceSha256": "a755b3f6d905dfa96e5103c807b71534f12f54c5814d2a313c0f44950b106552"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_horn_4.webp",
+      "publishedSha256": "d6f1eddcca8db23521bd052a7424452698e544670855fdb1e489ff703b889cc2",
+      "sourceSha256": "d6f1eddcca8db23521bd052a7424452698e544670855fdb1e489ff703b889cc2"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_horn_5.webp",
+      "publishedSha256": "c91cb9ccc346524bcf655e1e534bc53f67eb8d22630309529d3b483a3a127a48",
+      "sourceSha256": "c91cb9ccc346524bcf655e1e534bc53f67eb8d22630309529d3b483a3a127a48"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_horn_6.webp",
+      "publishedSha256": "3e8538e1347d84143f5dd1b7b17224690c089e1605f953e25099beb6e3822083",
+      "sourceSha256": "3e8538e1347d84143f5dd1b7b17224690c089e1605f953e25099beb6e3822083"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_horn_7.webp",
+      "publishedSha256": "0b4452d0047ea1a9af46f4e6026eb2d45460c405d1ebe58899cf564da4f19e94",
+      "sourceSha256": "0b4452d0047ea1a9af46f4e6026eb2d45460c405d1ebe58899cf564da4f19e94"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_stand.webp",
+      "publishedSha256": "7fef15d9da2c4c5784c7d48a3fc7ff2c902b79abb00bd55d868b9242f2607500",
+      "sourceSha256": "7fef15d9da2c4c5784c7d48a3fc7ff2c902b79abb00bd55d868b9242f2607500"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_sub_0.webp",
+      "publishedSha256": "797bd84b51a0b65919a725ca486a66c3b6c5dd48cc9c61fc97f3b95c11ccebc1",
+      "sourceSha256": "797bd84b51a0b65919a725ca486a66c3b6c5dd48cc9c61fc97f3b95c11ccebc1"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_sub_1.webp",
+      "publishedSha256": "82b3fa19565797b091d4ff8abdc77065af38c125ab3fdc13bb66acc9a8de154f",
+      "sourceSha256": "82b3fa19565797b091d4ff8abdc77065af38c125ab3fdc13bb66acc9a8de154f"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_sub_2.webp",
+      "publishedSha256": "cc1febe19543ef38c5fcf5ad268fcf3a6ab5342b221a42da2641fc0444b66d8d",
+      "sourceSha256": "cc1febe19543ef38c5fcf5ad268fcf3a6ab5342b221a42da2641fc0444b66d8d"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_sub_3.webp",
+      "publishedSha256": "ecc316f79d9c92a7125b0dd523a3e28e9a73017819d1fd823d546e786c986025",
+      "sourceSha256": "ecc316f79d9c92a7125b0dd523a3e28e9a73017819d1fd823d546e786c986025"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_sub_4.webp",
+      "publishedSha256": "0e7ac5e71e88db1f6c4707a0c0f19ed7aa14d71ba30bc6f04ce152f9367922b1",
+      "sourceSha256": "0e7ac5e71e88db1f6c4707a0c0f19ed7aa14d71ba30bc6f04ce152f9367922b1"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_sub_5.webp",
+      "publishedSha256": "95a641b9b01d46887dbd823cc3b2668bb5e1dcca969e03321ea59511a4e0083f",
+      "sourceSha256": "95a641b9b01d46887dbd823cc3b2668bb5e1dcca969e03321ea59511a4e0083f"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_sub_6.webp",
+      "publishedSha256": "1c08e237d5e6417786159c1d73626af26f346b0f488ea483909106c6702b36e3",
+      "sourceSha256": "1c08e237d5e6417786159c1d73626af26f346b0f488ea483909106c6702b36e3"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_sub_7.webp",
+      "publishedSha256": "099eeaf2c4a97f7b2036635e6c63223ed213bc1cb9fa2211302b839f918701a9",
+      "sourceSha256": "099eeaf2c4a97f7b2036635e6c63223ed213bc1cb9fa2211302b839f918701a9"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_top_0.webp",
+      "publishedSha256": "db1d93dc8ef151d290ba775d208007a8e513f2227e1f0fd186ac8bf65b8c33b5",
+      "sourceSha256": "db1d93dc8ef151d290ba775d208007a8e513f2227e1f0fd186ac8bf65b8c33b5"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_top_1.webp",
+      "publishedSha256": "e6d95a48e0a31715cff1866d408b73af42275c4eeede6a78681f410def72fb7e",
+      "sourceSha256": "e6d95a48e0a31715cff1866d408b73af42275c4eeede6a78681f410def72fb7e"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_top_2.webp",
+      "publishedSha256": "96d8fdf3c39bfeb55e363e7c723479a9896a900944bf2934afd01197097a30da",
+      "sourceSha256": "96d8fdf3c39bfeb55e363e7c723479a9896a900944bf2934afd01197097a30da"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_top_3.webp",
+      "publishedSha256": "0dc10982a3c14f71f4d4ddcdf91308eb9b1cc5661c3e7d0010f4920cb10b3b3d",
+      "sourceSha256": "0dc10982a3c14f71f4d4ddcdf91308eb9b1cc5661c3e7d0010f4920cb10b3b3d"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_top_4.webp",
+      "publishedSha256": "dccd3f300fd1721cbcadd3c6fa0d0c76a3f6e764178670ef7f80a7f07a09e678",
+      "sourceSha256": "dccd3f300fd1721cbcadd3c6fa0d0c76a3f6e764178670ef7f80a7f07a09e678"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_top_5.webp",
+      "publishedSha256": "8c661c35cc42e13c2c4c31c3606609d36884c80f96324920a85e18baa2bf8c14",
+      "sourceSha256": "8c661c35cc42e13c2c4c31c3606609d36884c80f96324920a85e18baa2bf8c14"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_top_6.webp",
+      "publishedSha256": "5dd4e13e75f629868bf4a10a6d77458a5b405bb552904bc0aac726cfcb3cdd1f",
+      "sourceSha256": "5dd4e13e75f629868bf4a10a6d77458a5b405bb552904bc0aac726cfcb3cdd1f"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_top_7.webp",
+      "publishedSha256": "9540fa90ae516bb106573613852c2b646a38e2ca8cc46b96f51f86aadf5129cc",
+      "sourceSha256": "9540fa90ae516bb106573613852c2b646a38e2ca8cc46b96f51f86aadf5129cc"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_tower_0.webp",
+      "publishedSha256": "af719895594da5b1ffb9f3f21f8830fa2b0d41f21a2a9af9e7f43f95e83485bf",
+      "sourceSha256": "af719895594da5b1ffb9f3f21f8830fa2b0d41f21a2a9af9e7f43f95e83485bf"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_tower_1.webp",
+      "publishedSha256": "2654f96e00e2decaddba2ee0ef9deb2a89b187d1e5626890d0610ce0f79365c7",
+      "sourceSha256": "2654f96e00e2decaddba2ee0ef9deb2a89b187d1e5626890d0610ce0f79365c7"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_truss_0.webp",
+      "publishedSha256": "466659ab0178556f5a2819b4e2f5085f3426527f610119c4d83e58a39537e604",
+      "sourceSha256": "466659ab0178556f5a2819b4e2f5085f3426527f610119c4d83e58a39537e604"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_truss_1.webp",
+      "publishedSha256": "a4e3d41d20e6fc8b3f3c3ebbb0d0261c070c2cb0722c1f6033c4b89e992f69f6",
+      "sourceSha256": "a4e3d41d20e6fc8b3f3c3ebbb0d0261c070c2cb0722c1f6033c4b89e992f69f6"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_original_truss_2.webp",
+      "publishedSha256": "c8b64d180d70c7fa9c14c10392f57c2a892ffff19e75ce1672f39eb1e7da608c",
+      "sourceSha256": "c8b64d180d70c7fa9c14c10392f57c2a892ffff19e75ce1672f39eb1e7da608c"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_ballast.webp",
+      "publishedSha256": "3621f033743f71159a58913a6cdb5e336d822bdbe415dd34139e0b57d6355f14",
+      "sourceSha256": "3621f033743f71159a58913a6cdb5e336d822bdbe415dd34139e0b57d6355f14"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_corner.webp",
+      "publishedSha256": "d14e5b0bf333fb83ca2cbab5b32efb3c9f2318b879be3b5288063c3d47e8ceef",
+      "sourceSha256": "d14e5b0bf333fb83ca2cbab5b32efb3c9f2318b879be3b5288063c3d47e8ceef"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_cross.webp",
+      "publishedSha256": "0c4b7173af07c877c504de791f24cd6e51158f85010f3cfd1d3d54c51f0f95b3",
+      "sourceSha256": "0c4b7173af07c877c504de791f24cd6e51158f85010f3cfd1d3d54c51f0f95b3"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_fly.webp",
+      "publishedSha256": "27333d6756cfc4af3ab405db40c43e20e7cd72603ed5cd69b4e2393ba1602c30",
+      "sourceSha256": "27333d6756cfc4af3ab405db40c43e20e7cd72603ed5cd69b4e2393ba1602c30"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_layout_0.webp",
+      "publishedSha256": "884a068490fe1aed44556c5c97cb621354fe72e796975a70fbe9ef727d7d73c0",
+      "sourceSha256": "884a068490fe1aed44556c5c97cb621354fe72e796975a70fbe9ef727d7d73c0"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_layout_1.webp",
+      "publishedSha256": "e5b74c94efe383051d887e56bf67df36569d48941a6058bd3ed53be06879c0fd",
+      "sourceSha256": "e5b74c94efe383051d887e56bf67df36569d48941a6058bd3ed53be06879c0fd"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_layout_2.webp",
+      "publishedSha256": "8a626a1318724ec8e02f3741c34519f23a219aced1ac947fbfbe8d02d6a0f557",
+      "sourceSha256": "8a626a1318724ec8e02f3741c34519f23a219aced1ac947fbfbe8d02d6a0f557"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_layout_3.webp",
+      "publishedSha256": "7ec7711741d75e83f4a12be111160b20c4ab7e5f16e54191d0e7bd1d622b6c39",
+      "sourceSha256": "7ec7711741d75e83f4a12be111160b20c4ab7e5f16e54191d0e7bd1d622b6c39"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_layout_4.webp",
+      "publishedSha256": "8d81b75f192d4a1b3ebbe328809ce970465dd7fdae7865fe25636c2e38dc88a6",
+      "sourceSha256": "8d81b75f192d4a1b3ebbe328809ce970465dd7fdae7865fe25636c2e38dc88a6"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_layout_5.webp",
+      "publishedSha256": "660b33a18d6de481ef61083926a58e24b9b7c452576774ce77312101406b6935",
+      "sourceSha256": "660b33a18d6de481ef61083926a58e24b9b7c452576774ce77312101406b6935"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_outrigger.webp",
+      "publishedSha256": "d8f8435adbdeec3e2e0c84996cd7c040d27b8576000c575528f3422d7ecb4839",
+      "sourceSha256": "d8f8435adbdeec3e2e0c84996cd7c040d27b8576000c575528f3422d7ecb4839"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_rail.webp",
+      "publishedSha256": "e0314e2fdb69b5c22483620897b210d998a35de553d4cbab43ec429cc0c1d02f",
+      "sourceSha256": "e0314e2fdb69b5c22483620897b210d998a35de553d4cbab43ec429cc0c1d02f"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_speaker_lift.webp",
+      "publishedSha256": "dd95124fe4510c9de743bee7b07050d55edb2bd5aa7e8dbf6c301b3552893f82",
+      "sourceSha256": "dd95124fe4510c9de743bee7b07050d55edb2bd5aa7e8dbf6c301b3552893f82"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_steps.webp",
+      "publishedSha256": "15290bbcfdc48113d7e931be4a72b3be42fd69d4c8305c9735b6a56c14dc533b",
+      "sourceSha256": "15290bbcfdc48113d7e931be4a72b3be42fd69d4c8305c9735b6a56c14dc533b"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_scar_tee.webp",
+      "publishedSha256": "c17f2e49ea500bbe93756366c6ebfa00e0c4417a68869ca6f8df076114197817",
+      "sourceSha256": "c17f2e49ea500bbe93756366c6ebfa00e0c4417a68869ca6f8df076114197817"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_sub_garganta_dupla.webp",
+      "publishedSha256": "8c72e4cf28be895e921c0aed898b2a45519e95c9b5936825894f2bcd44f89d5a",
+      "sourceSha256": "8c72e4cf28be895e921c0aed898b2a45519e95c9b5936825894f2bcd44f89d5a"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_sub_garganta_unica.webp",
+      "publishedSha256": "e64a6284c05631ba3e8e7ac8a57b1fb94c834828b647cfe63c21ba7ffcbf03a1",
+      "sourceSha256": "e64a6284c05631ba3e8e7ac8a57b1fb94c834828b647cfe63c21ba7ffcbf03a1"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_sub_labirinto.webp",
+      "publishedSha256": "df392476d706b33606ae2216fe2c41bcf165837927b44fdb6f2580c7b53673ae",
+      "sourceSha256": "df392476d706b33606ae2216fe2c41bcf165837927b44fdb6f2580c7b53673ae"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_sub_profundo.webp",
+      "publishedSha256": "10d94ea480e8c04401bd608161250da7997167508801e9d1bd08bf7a169192a7",
+      "sourceSha256": "10d94ea480e8c04401bd608161250da7997167508801e9d1bd08bf7a169192a7"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_sub_reflex_18.webp",
+      "publishedSha256": "38c42512fb5696880465470cd8726f1442a6a986054b318f9719b9fb62a44f0d",
+      "sourceSha256": "38c42512fb5696880465470cd8726f1442a6a986054b318f9719b9fb62a44f0d"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_sub_reflex_duplo.webp",
+      "publishedSha256": "cdc07e8ee01c8ff5e03f41f6432ecfa1a964f1902dc6deb805167c8e640c2f66",
+      "sourceSha256": "cdc07e8ee01c8ff5e03f41f6432ecfa1a964f1902dc6deb805167c8e640c2f66"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_sub_scoop.webp",
+      "publishedSha256": "a7f95a314f20e8c4b721af75a50f5492b0f3903ccb614fdee7280ed7f74e728d",
+      "sourceSha256": "a7f95a314f20e8c4b721af75a50f5492b0f3903ccb614fdee7280ed7f74e728d"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_sub_vermelho_duplo.webp",
+      "publishedSha256": "6d2341e5e5a64f5836be43f7a2e23c442936cd62844487000f2e403de6a9a19e",
+      "sourceSha256": "6d2341e5e5a64f5836be43f7a2e23c442936cd62844487000f2e403de6a9a19e"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_sub_vermelho.webp",
+      "publishedSha256": "db159ff97df56c7bd32e526255a247e01bee66d7ba816bbac3283aa076649af4",
+      "sourceSha256": "db159ff97df56c7bd32e526255a247e01bee66d7ba816bbac3283aa076649af4"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_top_diamante.webp",
+      "publishedSha256": "f2aeab8612b29d646b08e4ad0f65badc388c3413247eb1f5de9a06ae0f18f4c0",
+      "sourceSha256": "f2aeab8612b29d646b08e4ad0f65badc388c3413247eb1f5de9a06ae0f18f4c0"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_top_duas_vias.webp",
+      "publishedSha256": "712214b40b667175d89412c7b902811c6a606fb4b8ffae6b9cc8ec032e2c934f",
+      "sourceSha256": "712214b40b667175d89412c7b902811c6a606fb4b8ffae6b9cc8ec032e2c934f"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_top_fenda.webp",
+      "publishedSha256": "3c3de87649ceed9e75238adeb43132ff35dbaf461881ce306778fa0d8e459e0d",
+      "sourceSha256": "3c3de87649ceed9e75238adeb43132ff35dbaf461881ce306778fa0d8e459e0d"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_top_tres_vias.webp",
+      "publishedSha256": "59acf8beb9ac153aa4049e78480278d485ab0bb3f6360e4b1162f89f58766ea2",
+      "sourceSha256": "59acf8beb9ac153aa4049e78480278d485ab0bb3f6360e4b1162f89f58766ea2"
+    },
+    {
+      "path": "src/art/pvt-speakers/previews/pvt_spk_triade_rubi.webp",
+      "publishedSha256": "a08e3faadf6ecd87ca48abe1553cc29b78797fdfd0cd6fc29a75abaf9ee1d564",
+      "sourceSha256": "a08e3faadf6ecd87ca48abe1553cc29b78797fdfd0cd6fc29a75abaf9ee1d564"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/ameixa-albedo.png",
+      "publishedSha256": "e7c947247d79dc96917111680c5a64b27668334b822f8cc3ff20a5d4317aeefa",
+      "sourceSha256": "e7c947247d79dc96917111680c5a64b27668334b822f8cc3ff20a5d4317aeefa"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/carbon-albedo.png",
+      "publishedSha256": "7abf63ad950baf5dbd462ead89cf0ae93bb4d6988cbf5937191ca574182786b1",
+      "sourceSha256": "7abf63ad950baf5dbd462ead89cf0ae93bb4d6988cbf5937191ca574182786b1"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/cobre-albedo.png",
+      "publishedSha256": "92aa1028aac5b25dc3143f44011fafe3a29c66b8d4e1f5f9ec566ce250f0d86a",
+      "sourceSha256": "92aa1028aac5b25dc3143f44011fafe3a29c66b8d4e1f5f9ec566ce250f0d86a"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/f1-cabinet-albedo.png",
+      "publishedSha256": "eafeda8222e8b09aa7f445c2276725ec715eb242d378b1f23d5d31e0517b2d31",
+      "sourceSha256": "eafeda8222e8b09aa7f445c2276725ec715eb242d378b1f23d5d31e0517b2d31"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/f1-cabinet-nrao.png",
+      "publishedSha256": "5388f92460354d8cbe386b99ee3070ef56166329dd61c8b9f8d8b469c4fd967d",
+      "sourceSha256": "5388f92460354d8cbe386b99ee3070ef56166329dd61c8b9f8d8b469c4fd967d"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/f1-horn-albedo.png",
+      "publishedSha256": "390e032132ae73683d7980475929d3410151855eb1686e246d558c62fde93957",
+      "sourceSha256": "390e032132ae73683d7980475929d3410151855eb1686e246d558c62fde93957"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/f1-horn-nrao.png",
+      "publishedSha256": "a5a4056cc121daa227fa702b01aee296bb79916a24e83c72db69ab488e0cdadd",
+      "sourceSha256": "a5a4056cc121daa227fa702b01aee296bb79916a24e83c72db69ab488e0cdadd"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/grafite-albedo.png",
+      "publishedSha256": "352e3d74465a3c2b9d41ed8062cbdd2dacdb7526e7e4419c5bacfca6ceb6d101",
+      "sourceSha256": "352e3d74465a3c2b9d41ed8062cbdd2dacdb7526e7e4419c5bacfca6ceb6d101"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/rubi-albedo.png",
+      "publishedSha256": "9111e0377892f1f1fa5575a79ea3559ff4669f98ac0f7402e49a265ca150f927",
+      "sourceSha256": "9111e0377892f1f1fa5575a79ea3559ff4669f98ac0f7402e49a265ca150f927"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/speaker-height.png",
+      "publishedSha256": "0ab39e7623eaa5e984847a53ceaac5308d9350dd8f9200d4cef2459452001321",
+      "sourceSha256": "0ab39e7623eaa5e984847a53ceaac5308d9350dd8f9200d4cef2459452001321"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/speaker-nrao.png",
+      "publishedSha256": "ad2b83f5fc8d6dee718bae3def02e6741b2726e433e8e947b3c3a7197ba62373",
+      "sourceSha256": "ad2b83f5fc8d6dee718bae3def02e6741b2726e433e8e947b3c3a7197ba62373"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/brand/alloy.png",
+      "publishedSha256": "6cfdebc0c866936c67214825d473860658b377778c169f0799ac1c3be0db7f48",
+      "sourceSha256": "6cfdebc0c866936c67214825d473860658b377778c169f0799ac1c3be0db7f48"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/brand/graphite.png",
+      "publishedSha256": "ecd58bfc942eac96ec8217ba1595eea4787bbd91f3bb6e5aa7cf49196ef95508",
+      "sourceSha256": "ecd58bfc942eac96ec8217ba1595eea4787bbd91f3bb6e5aa7cf49196ef95508"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/brand/taiskar-pvt.png",
+      "publishedSha256": "a1375b3cc256a1a581d5b65d357488d30575dedef9fdaba67f7b4251b158d478",
+      "sourceSha256": "a1375b3cc256a1a581d5b65d357488d30575dedef9fdaba67f7b4251b158d478"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/LICENSE.txt",
+      "publishedSha256": "02612d86895143e0375d504b8d55dbaa741c5fb6691209fae0691ff0cb3af72b",
+      "sourceSha256": "02612d86895143e0375d504b8d55dbaa741c5fb6691209fae0691ff0cb3af72b"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/raver-1.png",
+      "publishedSha256": "16aa111f4dd4f1f9e065478b293e09e4b027be91c138bf2c6003faf2a9bfb0ce",
+      "sourceSha256": "16aa111f4dd4f1f9e065478b293e09e4b027be91c138bf2c6003faf2a9bfb0ce"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/raver-2.png",
+      "publishedSha256": "62475694b8a7ac9891c1c5cca54ce568ae66b086789fc710a15fb8522b8e1c56",
+      "sourceSha256": "62475694b8a7ac9891c1c5cca54ce568ae66b086789fc710a15fb8522b8e1c56"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/raver-3.png",
+      "publishedSha256": "114597ff7767133ce3d8261e0d23b6d705deade30eaf61d618838d17cd7917b9",
+      "sourceSha256": "114597ff7767133ce3d8261e0d23b6d705deade30eaf61d618838d17cd7917b9"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/raver-4.png",
+      "publishedSha256": "9eccfb8fda0b1e2bd9e270cce0cdbdefa5caf917dd13371c63966e7f9d67343d",
+      "sourceSha256": "9eccfb8fda0b1e2bd9e270cce0cdbdefa5caf917dd13371c63966e7f9d67343d"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/raver-5.png",
+      "publishedSha256": "83dcab41a19b4743631f86d1beb55f1fca308c3d3d9001e0e1c0964b940e4945",
+      "sourceSha256": "83dcab41a19b4743631f86d1beb55f1fca308c3d3d9001e0e1c0964b940e4945"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/raver-6.png",
+      "publishedSha256": "d48094444b0eab9d6023844432aeb82e84c8ac26b6762c6ae934c0e5d9a25a90",
+      "sourceSha256": "d48094444b0eab9d6023844432aeb82e84c8ac26b6762c6ae934c0e5d9a25a90"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/sky.png",
+      "publishedSha256": "354ef6855d41123118eba68075c12176d9845c8d2d8547e69f7e6e926a672df6",
+      "sourceSha256": "354ef6855d41123118eba68075c12176d9845c8d2d8547e69f7e6e926a672df6"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/npc-v2/alien-drummer.png",
+      "publishedSha256": "94a2f60efed27cb7ed20ac76505f827375bdfba3352d06ae7ef9fcb07b172268",
+      "sourceSha256": "94a2f60efed27cb7ed20ac76505f827375bdfba3352d06ae7ef9fcb07b172268"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/npc-v2/chillout.png",
+      "publishedSha256": "5c20cefc1f5917b9bddce6c89f80faf0ac8c47cb93f31c2e3b92652a48f3dce3",
+      "sourceSha256": "5c20cefc1f5917b9bddce6c89f80faf0ac8c47cb93f31c2e3b92652a48f3dce3"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/npc-v2/circus.png",
+      "publishedSha256": "59f5d289b9968632ced39301649d23bc828e93807d36918f58c5a4f44bc667f3",
+      "sourceSha256": "59f5d289b9968632ced39301649d23bc828e93807d36918f58c5a4f44bc667f3"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/npc-v2/cleaning.png",
+      "publishedSha256": "86bead4599ab0c37982ea0502d3b28674f5dd80d09d018024bf1b7e21f3ed1d7",
+      "sourceSha256": "86bead4599ab0c37982ea0502d3b28674f5dd80d09d018024bf1b7e21f3ed1d7"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/npc-v2/flow-artists.png",
+      "publishedSha256": "69d5f4e8ed6215b76dd70627317a9a300f54e8f373501d9b5d2be4cf18585cab",
+      "sourceSha256": "69d5f4e8ed6215b76dd70627317a9a300f54e8f373501d9b5d2be4cf18585cab"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/npc-v2/medical.png",
+      "publishedSha256": "11b47f37a95b5ed3299f444ff6f4aeda50f1bde4af5a527e173ae81be28d2aff",
+      "sourceSha256": "11b47f37a95b5ed3299f444ff6f4aeda50f1bde4af5a527e173ae81be28d2aff"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/npc-v2/procession.png",
+      "publishedSha256": "06f6a1ec0e2996f3a307f97650e154c51f29516008e2a3728e9f7b9805d33abd",
+      "sourceSha256": "06f6a1ec0e2996f3a307f97650e154c51f29516008e2a3728e9f7b9805d33abd"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/npc-v2/ravers-a.png",
+      "publishedSha256": "c439998576601cf7c9c32228ee4d5070cec40a2c377c1b335258ad1a2e27e246",
+      "sourceSha256": "c439998576601cf7c9c32228ee4d5070cec40a2c377c1b335258ad1a2e27e246"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/npc-v2/ravers-b.png",
+      "publishedSha256": "ad1fb11a4aaa33034ce4bcae10ce6a3cbabaa9ef906c4ed79984c3dfd35a341d",
+      "sourceSha256": "ad1fb11a4aaa33034ce4bcae10ce6a3cbabaa9ef906c4ed79984c3dfd35a341d"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/npc-v2/security.png",
+      "publishedSha256": "8c8c96c94e556c65f66f9548314cdd66ff6edef2c3dff26c275903fa48ec6947",
+      "sourceSha256": "8c8c96c94e556c65f66f9548314cdd66ff6edef2c3dff26c275903fa48ec6947"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/first-set/npc-v2/social.png",
+      "publishedSha256": "3cda8a32aa1de350b38b49e6be391b2dffda3fb2bf9d97af4514dc5b08758022",
+      "sourceSha256": "3cda8a32aa1de350b38b49e6be391b2dffda3fb2bf9d97af4514dc5b08758022"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-cosmico/atum.png",
+      "publishedSha256": "9e722e3edd06608dd22990e9409f6705451391644a9148ea30748cfb28c06d7f",
+      "sourceSha256": "9e722e3edd06608dd22990e9409f6705451391644a9148ea30748cfb28c06d7f"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-cosmico/polvo.png",
+      "publishedSha256": "6a269ab8d4f37783de41e216dbd7dea51327a37831cd294092ba164fbc071942",
+      "sourceSha256": "6a269ab8d4f37783de41e216dbd7dea51327a37831cd294092ba164fbc071942"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-cosmico/siri-dj-directions.png",
+      "publishedSha256": "36f8f6598d438daab733e2ca5eb8bd007c1cf6579b7ec3de5623cd0eab08d5c3",
+      "sourceSha256": "36f8f6598d438daab733e2ca5eb8bd007c1cf6579b7ec3de5623cd0eab08d5c3"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-cosmico/siri-logo-white-purple.png",
+      "publishedSha256": "3c77c6a1b08ab6c8b725d6fc038d580aec5a8fbcd6469d6db148c11ad1d9ecf3",
+      "sourceSha256": "3c77c6a1b08ab6c8b725d6fc038d580aec5a8fbcd6469d6db148c11ad1d9ecf3"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-cosmico/tainha.png",
+      "publishedSha256": "6950e3f4d4f9990983296092bb0cd9e0fa1b739e3a4458d4622639773c7dee07",
+      "sourceSha256": "6950e3f4d4f9990983296092bb0cd9e0fa1b739e3a4458d4622639773c7dee07"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/earth.png",
+      "publishedSha256": "03d02cd02f8bc78d28ddbebaf2a4b3e456ce5d16602d776cfd60172a9d9a7b43",
+      "sourceSha256": "03d02cd02f8bc78d28ddbebaf2a4b3e456ce5d16602d776cfd60172a9d9a7b43"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/festival-art.png",
+      "publishedSha256": "5cb6d0cfad05de564c84bbe84572e8e8a71d5b36a669cdf0bfe4264527525890",
+      "sourceSha256": "5cb6d0cfad05de564c84bbe84572e8e8a71d5b36a669cdf0bfe4264527525890"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/graphite.png",
+      "publishedSha256": "f2a635f57c36d31495fa949c4bd2fd9dffb433bc7a152e6d0370d6fb7ffd0973",
+      "sourceSha256": "f2a635f57c36d31495fa949c4bd2fd9dffb433bc7a152e6d0370d6fb7ffd0973"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/weave-amber.png",
+      "publishedSha256": "6a2b06ea74048d186b0e3842d33f2108e60f6c1e3c29aa82e3f6c8e11e71737b",
+      "sourceSha256": "6a2b06ea74048d186b0e3842d33f2108e60f6c1e3c29aa82e3f6c8e11e71737b"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/weave-cyan.png",
+      "publishedSha256": "f07771093880748cddf608fe7ffa7cce9e0e14e22735c6e4810d856dc8bb9ffa",
+      "sourceSha256": "f07771093880748cddf608fe7ffa7cce9e0e14e22735c6e4810d856dc8bb9ffa"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/weave-violet.png",
+      "publishedSha256": "91e727c61fcf2c0902ed615f7d858c9df9c2235859efa258483cbe924435e3be",
+      "sourceSha256": "91e727c61fcf2c0902ed615f7d858c9df9c2235859efa258483cbe924435e3be"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/previews/pvt_env_mandala_lunar_ampulheta.png",
+      "publishedSha256": "910b4fab69d848ca57c218b542e8e6541d1b1b1b678d616aadeca10be8aca0d9",
+      "sourceSha256": "910b4fab69d848ca57c218b542e8e6541d1b1b1b678d616aadeca10be8aca0d9"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/previews/pvt_env_mandala_lunar_armilar.png",
+      "publishedSha256": "2bbf5eabe18a80027e153198c261c75ef74b4d87682e0e17ad6d7f8e007a7ad7",
+      "sourceSha256": "2bbf5eabe18a80027e153198c261c75ef74b4d87682e0e17ad6d7f8e007a7ad7"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/previews/pvt_env_mandala_lunar_eclipse.png",
+      "publishedSha256": "8ee1f29d14d83e51f863660046e619ba12d22888546a5933c479a6bc1330985e",
+      "sourceSha256": "8ee1f29d14d83e51f863660046e619ba12d22888546a5933c479a6bc1330985e"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/previews/pvt_env_mandala_lunar_helice.png",
+      "publishedSha256": "e160a5a310f2a0332de3eedb04b5cb7c511f951239a527deda73ee647c587e64",
+      "sourceSha256": "e160a5a310f2a0332de3eedb04b5cb7c511f951239a527deda73ee647c587e64"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/previews/pvt_env_mandala_lunar_lotus.png",
+      "publishedSha256": "19b92ba78515ef426e1ae64e734f206ad757db1cef8d3ff257084e8076192162",
+      "sourceSha256": "19b92ba78515ef426e1ae64e734f206ad757db1cef8d3ff257084e8076192162"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/previews/pvt_env_mandala_lunar_micelio.png",
+      "publishedSha256": "5b3a01b7694c7ddff1e35535b0d8de539d6205f053dedf166028d44d05264794",
+      "sourceSha256": "5b3a01b7694c7ddff1e35535b0d8de539d6205f053dedf166028d44d05264794"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/previews/pvt_env_mandala_lunar_nautilus.png",
+      "publishedSha256": "616b5e7ddb509d0e9ab131256d05a6ff7e090e55ddf4894761c413853c43486d",
+      "sourceSha256": "616b5e7ddb509d0e9ab131256d05a6ff7e090e55ddf4894761c413853c43486d"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/previews/pvt_env_mandala_lunar_no.png",
+      "publishedSha256": "f2a272d4b17464d681c1e6f156b3923e96f07a74e6db14e21144020dd7df04f6",
+      "sourceSha256": "f2a272d4b17464d681c1e6f156b3923e96f07a74e6db14e21144020dd7df04f6"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/previews/pvt_env_mandala_lunar_portal.png",
+      "publishedSha256": "5dc144e1a3f6e4d37bb0df6c05a608820d7ab0a18dc73244bda113484fa09f9b",
+      "sourceSha256": "5dc144e1a3f6e4d37bb0df6c05a608820d7ab0a18dc73244bda113484fa09f9b"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/previews/pvt_env_mandala_lunar_terra.png",
+      "publishedSha256": "99e1060508fcab98c71ae17927d887ba3db6801a3cef835490db148aaeb83b0a",
+      "sourceSha256": "99e1060508fcab98c71ae17927d887ba3db6801a3cef835490db148aaeb83b0a"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/siri-lunar/previews/pvt_env_mandala_lunar_vela.png",
+      "publishedSha256": "adaa01a36954d3239b04a7e955550ead6371c03960014c9ac7baaa286340038e",
+      "sourceSha256": "adaa01a36954d3239b04a7e955550ead6371c03960014c9ac7baaa286340038e"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/worlds/bosque-aurora-detail.png",
+      "publishedSha256": "a429e37b0aa6332dc13e631fc911893576338cb75dae172e3ceee0c59fe37c9a",
+      "sourceSha256": "a429e37b0aa6332dc13e631fc911893576338cb75dae172e3ceee0c59fe37c9a"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/worlds/bosque-aurora-nrao.png",
+      "publishedSha256": "09ce19d3d2a3dc0bc7483de4034f383ff6f08ed6fb6db4f8a017fce8200dcd6d",
+      "sourceSha256": "09ce19d3d2a3dc0bc7483de4034f383ff6f08ed6fb6db4f8a017fce8200dcd6d"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/worlds/bosque-aurora.png",
+      "publishedSha256": "f49205340dac49e2852284efe47c40916f3a64b8e1e89f45eaa342d8286a927e",
+      "sourceSha256": "f49205340dac49e2852284efe47c40916f3a64b8e1e89f45eaa342d8286a927e"
+    },
+    {
+      "path": "src/art/pvt-surfaces-v1/worlds/bosque-solo-v1.png",
+      "publishedSha256": "ebc4f190217b23bd4df910072af2414111456a05ff8bd98ca1cc8fefade5483f",
+      "sourceSha256": "ebc4f190217b23bd4df910072af2414111456a05ff8bd98ca1cc8fefade5483f"
+    },
+    {
+      "path": "src/art/pvt-systems/abismo-duas-colunas-top.svg",
+      "publishedSha256": "b7e75c5aa40751f63bf396778bbf89656604926822072608f820cde4f58ab31b",
+      "sourceSha256": "b7e75c5aa40751f63bf396778bbf89656604926822072608f820cde4f58ab31b"
+    },
+    {
+      "path": "src/art/pvt-systems/abismo-duas-colunas.webp",
+      "publishedSha256": "0606fb72d7b085c5336163e9dd4fd85bf4184a1f903095ce8bc143c4d539e18f",
+      "sourceSha256": "0606fb72d7b085c5336163e9dd4fd85bf4184a1f903095ce8bc143c4d539e18f"
+    },
+    {
+      "path": "src/art/pvt-systems/alas-colmeia-top.svg",
+      "publishedSha256": "e280da0775b0514f7995fc1d8aebe23c544219fed4dfc770eda5afb11f8dbf42",
+      "sourceSha256": "e280da0775b0514f7995fc1d8aebe23c544219fed4dfc770eda5afb11f8dbf42"
+    },
+    {
+      "path": "src/art/pvt-systems/alas-colmeia.webp",
+      "publishedSha256": "d428bdd12e825dd18ebb13b58595d0aec58fecee1ab1a8fc934418d43dcd9093",
+      "sourceSha256": "d428bdd12e825dd18ebb13b58595d0aec58fecee1ab1a8fc934418d43dcd9093"
+    },
+    {
+      "path": "src/art/pvt-systems/anfiteatro-aberto-top.svg",
+      "publishedSha256": "ad7fd0aa34078837ef075ddd4146b42d92ec7ba7a3451abe8a58d278f233292d",
+      "sourceSha256": "ad7fd0aa34078837ef075ddd4146b42d92ec7ba7a3451abe8a58d278f233292d"
+    },
+    {
+      "path": "src/art/pvt-systems/anfiteatro-aberto.webp",
+      "publishedSha256": "acee3d8b7ff425add95bd807f8b664d8e2d04038a52d36909a23527512f503cb",
+      "sourceSha256": "acee3d8b7ff425add95bd807f8b664d8e2d04038a52d36909a23527512f503cb"
+    },
+    {
+      "path": "src/art/pvt-systems/arco-intimo-top.svg",
+      "publishedSha256": "de7bcfd7c9aad0177841c9154ebc214199751e41993ff275a40e0d4d3d3c4bcb",
+      "sourceSha256": "de7bcfd7c9aad0177841c9154ebc214199751e41993ff275a40e0d4d3d3c4bcb"
+    },
+    {
+      "path": "src/art/pvt-systems/arco-intimo.webp",
+      "publishedSha256": "cb4ab6cc7b27fcb1277928f9dcdabf7d5316a2a6742cdc90e9308373276f28c9",
+      "sourceSha256": "cb4ab6cc7b27fcb1277928f9dcdabf7d5316a2a6742cdc90e9308373276f28c9"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-abismo-top.svg",
+      "publishedSha256": "72bb1aaa7c9f896d2160fe35ecd8afebadc09ac700564a7aae7a8e3a59afbe87",
+      "sourceSha256": "72bb1aaa7c9f896d2160fe35ecd8afebadc09ac700564a7aae7a8e3a59afbe87"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-abismo.webp",
+      "publishedSha256": "46c03e3e25176e9fa39c37164fd73688a19dbe49dd5e7dc5f6a2ec530bd2719f",
+      "sourceSha256": "46c03e3e25176e9fa39c37164fd73688a19dbe49dd5e7dc5f6a2ec530bd2719f"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-asas-top.svg",
+      "publishedSha256": "480969605ad4b4a25fadb5a49d1bfc6dde53d8a9fa29d1aaab95883d43ea1331",
+      "sourceSha256": "480969605ad4b4a25fadb5a49d1bfc6dde53d8a9fa29d1aaab95883d43ea1331"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-asas.webp",
+      "publishedSha256": "3c42b4cf795e65b5e5d04ffac8cf3aa9b19b312c02d4dc46bf4cbfa8582965b0",
+      "sourceSha256": "3c42b4cf795e65b5e5d04ffac8cf3aa9b19b312c02d4dc46bf4cbfa8582965b0"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-bassline-top.svg",
+      "publishedSha256": "b29ffc2bf3181fdb0ab3bc0d541a82d508c870c55c5883ef3da58c592ebb2afb",
+      "sourceSha256": "b29ffc2bf3181fdb0ab3bc0d541a82d508c870c55c5883ef3da58c592ebb2afb"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-bassline.webp",
+      "publishedSha256": "b7b532a355aca1ecc5fe4d3f4f7c7c8b5116a8211ff0a3339ca847ea5d09c78e",
+      "sourceSha256": "b7b532a355aca1ecc5fe4d3f4f7c7c8b5116a8211ff0a3339ca847ea5d09c78e"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-duplo-banco-top.svg",
+      "publishedSha256": "a8ad74fbddfd2ba702dd40e9286153120bdc6db5eec836107b26d4859a3ab2e2",
+      "sourceSha256": "a8ad74fbddfd2ba702dd40e9286153120bdc6db5eec836107b26d4859a3ab2e2"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-duplo-banco.webp",
+      "publishedSha256": "83bc088df431ad880850571a58c547dc688d511955ae5662b3ad651c834f707f",
+      "sourceSha256": "83bc088df431ad880850571a58c547dc688d511955ae5662b3ad651c834f707f"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-frontal-top.svg",
+      "publishedSha256": "9ab80883a8bb9e72dfa93b93a9410b5b398cb0729f31e476af6894bdc25c1055",
+      "sourceSha256": "9ab80883a8bb9e72dfa93b93a9410b5b398cb0729f31e476af6894bdc25c1055"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-frontal.webp",
+      "publishedSha256": "7effd9dafdf1e12ddfc24240685c279c7ea7a34bd43253e5ba2382f74a53a3fb",
+      "sourceSha256": "7effd9dafdf1e12ddfc24240685c279c7ea7a34bd43253e5ba2382f74a53a3fb"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-malha-top.svg",
+      "publishedSha256": "ceb337a3c90ef3c141258e33f125aa776c9ee7eb658c7c4ed522037b873ee3f3",
+      "sourceSha256": "ceb337a3c90ef3c141258e33f125aa776c9ee7eb658c7c4ed522037b873ee3f3"
+    },
+    {
+      "path": "src/art/pvt-systems/aresta-malha.webp",
+      "publishedSha256": "c5a20044718072c8181021eae014b0e3f8ff7e1951b1f9534d6804296a9c3f54",
+      "sourceSha256": "c5a20044718072c8181021eae014b0e3f8ff7e1951b1f9534d6804296a9c3f54"
+    },
+    {
+      "path": "src/art/pvt-systems/asas-abertas-top.svg",
+      "publishedSha256": "c6a19d6734ca9258ef619c3f345c8f0adb46667832088c3ea017d84726d2b3dd",
+      "sourceSha256": "c6a19d6734ca9258ef619c3f345c8f0adb46667832088c3ea017d84726d2b3dd"
+    },
+    {
+      "path": "src/art/pvt-systems/asas-abertas.webp",
+      "publishedSha256": "20708316a943f5733839cf308d2ad59ad35badae7d75c1d7b89f463f39e78ac7",
+      "sourceSha256": "20708316a943f5733839cf308d2ad59ad35badae7d75c1d7b89f463f39e78ac7"
+    },
+    {
+      "path": "src/art/pvt-systems/bastiao-tres-vias-top.svg",
+      "publishedSha256": "4827306cf4055d64e3fe4744fac691b362e617dee2b6ab9b8c56237752e2a58e",
+      "sourceSha256": "4827306cf4055d64e3fe4744fac691b362e617dee2b6ab9b8c56237752e2a58e"
+    },
+    {
+      "path": "src/art/pvt-systems/bastiao-tres-vias.webp",
+      "publishedSha256": "5da403af9cfaaef323d2b37cc46b8a906985a0ddcfcc4ef3cac09247de7f17ec",
+      "sourceSha256": "5da403af9cfaaef323d2b37cc46b8a906985a0ddcfcc4ef3cac09247de7f17ec"
+    },
+    {
+      "path": "src/art/pvt-systems/CATALOGO.jpg",
+      "publishedSha256": "907e6c38906eb1bb01cb44e30534ecf3703ca0bd43d4751de9ceb9d8951493e2",
+      "sourceSha256": "907e6c38906eb1bb01cb44e30534ecf3703ca0bd43d4751de9ceb9d8951493e2"
+    },
+    {
+      "path": "src/art/pvt-systems/corredor-pulso-top.svg",
+      "publishedSha256": "b183cd94566b6907c96126e821e98e5c3db30082f51e43c3f4138e61eb804640",
+      "sourceSha256": "b183cd94566b6907c96126e821e98e5c3db30082f51e43c3f4138e61eb804640"
+    },
+    {
+      "path": "src/art/pvt-systems/corredor-pulso.webp",
+      "publishedSha256": "d39c8fe6485548c7f8aa18b2d8c01b84eb243a34feadd202793b373c39983958",
+      "sourceSha256": "d39c8fe6485548c7f8aa18b2d8c01b84eb243a34feadd202793b373c39983958"
+    },
+    {
+      "path": "src/art/pvt-systems/dupla-profunda-top.svg",
+      "publishedSha256": "5902e45cd1beeb95f7e99a64784e2634737f42b48f8ad929f7f02c054e315d32",
+      "sourceSha256": "5902e45cd1beeb95f7e99a64784e2634737f42b48f8ad929f7f02c054e315d32"
+    },
+    {
+      "path": "src/art/pvt-systems/dupla-profunda.webp",
+      "publishedSha256": "13dc1244eeed9cbe7bb1d18c084d8abcd2583414a64575d672fb2d743aa13c4f",
+      "sourceSha256": "13dc1244eeed9cbe7bb1d18c084d8abcd2583414a64575d672fb2d743aa13c4f"
+    },
+    {
+      "path": "src/art/pvt-systems/escada-orbital-top.svg",
+      "publishedSha256": "2dd9b2480e725b9bf43c63f6386a9ba3eb88e9ce4c4e13dc044c9ccbbb7c8d36",
+      "sourceSha256": "2dd9b2480e725b9bf43c63f6386a9ba3eb88e9ce4c4e13dc044c9ccbbb7c8d36"
+    },
+    {
+      "path": "src/art/pvt-systems/escada-orbital.webp",
+      "publishedSha256": "5cd491272dc10637cf46831fe20c60966d71a8373b69e5a77aae021ca03a5baf",
+      "sourceSha256": "5cd491272dc10637cf46831fe20c60966d71a8373b69e5a77aae021ca03a5baf"
+    },
+    {
+      "path": "src/art/pvt-systems/estrela-tres-nucleos-top.svg",
+      "publishedSha256": "1d7d2c0081363d2289ec98beb911e2cb616d3031276aaeb2959a69e01b76332d",
+      "sourceSha256": "1d7d2c0081363d2289ec98beb911e2cb616d3031276aaeb2959a69e01b76332d"
+    },
+    {
+      "path": "src/art/pvt-systems/estrela-tres-nucleos.webp",
+      "publishedSha256": "b3ef0a6c950ddd59f5d8e93c47633543028d81d3c1fb88ca78be6624c4518aef",
+      "sourceSha256": "b3ef0a6c950ddd59f5d8e93c47633543028d81d3c1fb88ca78be6624c4518aef"
+    },
+    {
+      "path": "src/art/pvt-systems/ferradura-floresta-top.svg",
+      "publishedSha256": "af84b8683a80bea20dfa7512c1bab2911e985268ad045d6bcc592909064a8baa",
+      "sourceSha256": "af84b8683a80bea20dfa7512c1bab2911e985268ad045d6bcc592909064a8baa"
+    },
+    {
+      "path": "src/art/pvt-systems/ferradura-floresta.webp",
+      "publishedSha256": "f3656b691a73fb5398ecb91e82656627c062dd87d6d1fec496ccd7018069d5f6",
+      "sourceSha256": "f3656b691a73fb5398ecb91e82656627c062dd87d6d1fec496ccd7018069d5f6"
+    },
+    {
+      "path": "src/art/pvt-systems/festival-quatro-alas-top.svg",
+      "publishedSha256": "0d8b430e4b0bb94a64e345b1219db37d1606a0fe0d12720928743a3093a9a74a",
+      "sourceSha256": "0d8b430e4b0bb94a64e345b1219db37d1606a0fe0d12720928743a3093a9a74a"
+    },
+    {
+      "path": "src/art/pvt-systems/festival-quatro-alas.webp",
+      "publishedSha256": "b4bf7d1d1321ce4db493e2a156b7e8c364457388b232cecc02abe9d9c8a1634f",
+      "sourceSha256": "b4bf7d1d1321ce4db493e2a156b7e8c364457388b232cecc02abe9d9c8a1634f"
+    },
+    {
+      "path": "src/art/pvt-systems/hexagono-sonoro-top.svg",
+      "publishedSha256": "fe66290ebaf903990851f293095962c0e123a8e4b8fedbc03536b9a66377b239",
+      "sourceSha256": "fe66290ebaf903990851f293095962c0e123a8e4b8fedbc03536b9a66377b239"
+    },
+    {
+      "path": "src/art/pvt-systems/hexagono-sonoro.webp",
+      "publishedSha256": "18ac425e3a593c59a99c76470ab2bc868cadcafa1472ece5f1e83e0baed256c2",
+      "sourceSha256": "18ac425e3a593c59a99c76470ab2bc868cadcafa1472ece5f1e83e0baed256c2"
+    },
+    {
+      "path": "src/art/pvt-systems/horizonte-aberto-top.svg",
+      "publishedSha256": "65a8c278d39e3d9ff178aa20d112583b20f1517ff782cb4eb9057719d8500aca",
+      "sourceSha256": "65a8c278d39e3d9ff178aa20d112583b20f1517ff782cb4eb9057719d8500aca"
+    },
+    {
+      "path": "src/art/pvt-systems/horizonte-aberto.webp",
+      "publishedSha256": "54aa555cb4fbfdff20330be62aeb396789451967e76103c7806f68b4b7bd61f0",
+      "sourceSha256": "54aa555cb4fbfdff20330be62aeb396789451967e76103c7806f68b4b7bd61f0"
+    },
+    {
+      "path": "src/art/pvt-systems/ilhas-estereo-top.svg",
+      "publishedSha256": "cbe0b897f16e4ff591a9821c30ce16253626507fe68de5284508b1858b9a0f7e",
+      "sourceSha256": "cbe0b897f16e4ff591a9821c30ce16253626507fe68de5284508b1858b9a0f7e"
+    },
+    {
+      "path": "src/art/pvt-systems/ilhas-estereo.webp",
+      "publishedSha256": "6768a4134d7b418299188993fe8869cfcdfade4037c803f9f83a5e320dec2042",
+      "sourceSha256": "6768a4134d7b418299188993fe8869cfcdfade4037c803f9f83a5e320dec2042"
+    },
+    {
+      "path": "src/art/pvt-systems/ion-quadrante-top.svg",
+      "publishedSha256": "92736ee802f097b3fa3a79a61e43f6e65662c7297d5998fa747c713a5269fa76",
+      "sourceSha256": "92736ee802f097b3fa3a79a61e43f6e65662c7297d5998fa747c713a5269fa76"
+    },
+    {
+      "path": "src/art/pvt-systems/ion-quadrante.webp",
+      "publishedSha256": "4209eb16dbc8d9f487fe5e3372b62aa23e8696c25e92b6f7bae2cb646a25e62c",
+      "sourceSha256": "4209eb16dbc8d9f487fe5e3372b62aa23e8696c25e92b6f7bae2cb646a25e62c"
+    },
+    {
+      "path": "src/art/pvt-systems/iris-subgrave-top.svg",
+      "publishedSha256": "d54d630f558908a436f070ad89196b9d82dc53b7673ae050f01e710d8f21997a",
+      "sourceSha256": "d54d630f558908a436f070ad89196b9d82dc53b7673ae050f01e710d8f21997a"
+    },
+    {
+      "path": "src/art/pvt-systems/iris-subgrave.webp",
+      "publishedSha256": "1bd526396483e3e1133c6306a3d3c8509ae43b9a8a7384049e61638c72fd5357",
+      "sourceSha256": "1bd526396483e3e1133c6306a3d3c8509ae43b9a8a7384049e61638c72fd5357"
+    },
+    {
+      "path": "src/art/pvt-systems/labirinto-dobrado-top.svg",
+      "publishedSha256": "d266083b792d0705a4a9e9b4deab568db2a962aed05dcdb5f605886c317e7b3c",
+      "sourceSha256": "d266083b792d0705a4a9e9b4deab568db2a962aed05dcdb5f605886c317e7b3c"
+    },
+    {
+      "path": "src/art/pvt-systems/labirinto-dobrado.webp",
+      "publishedSha256": "9a0d3716c944ad6941aba3d9fdadeb28aec1148b821d3ae12b317ad7f7d1734e",
+      "sourceSha256": "9a0d3716c944ad6941aba3d9fdadeb28aec1148b821d3ae12b317ad7f7d1734e"
+    },
+    {
+      "path": "src/art/pvt-systems/lamina-geminada-top.svg",
+      "publishedSha256": "d09c9ce00aaed6d6960e77e936efcedd6c96584f21f679257c3e9b3bba8f69e4",
+      "sourceSha256": "d09c9ce00aaed6d6960e77e936efcedd6c96584f21f679257c3e9b3bba8f69e4"
+    },
+    {
+      "path": "src/art/pvt-systems/lamina-geminada.webp",
+      "publishedSha256": "c61741deed07b35d54ad35f7c05f1392070cd24bf40f6f81929fe727e29612a7",
+      "sourceSha256": "c61741deed07b35d54ad35f7c05f1392070cd24bf40f6f81929fe727e29612a7"
+    },
+    {
+      "path": "src/art/pvt-systems/malha-lounge-top.svg",
+      "publishedSha256": "e3c7415c39af1f89a58104bb41ca5b5a2055d9b123073cbfa9c0f04afc10609a",
+      "sourceSha256": "e3c7415c39af1f89a58104bb41ca5b5a2055d9b123073cbfa9c0f04afc10609a"
+    },
+    {
+      "path": "src/art/pvt-systems/malha-lounge.webp",
+      "publishedSha256": "739934462e09470f19d03750bf7ee8c2c67cac8dd36986e9917fc333b06cc273",
+      "sourceSha256": "739934462e09470f19d03750bf7ee8c2c67cac8dd36986e9917fc333b06cc273"
+    },
+    {
+      "path": "src/art/pvt-systems/malha-sala-top.svg",
+      "publishedSha256": "9d961b38a8fee9db7af83faf09db512866c80288bb499d6b3ad5cede3c600681",
+      "sourceSha256": "9d961b38a8fee9db7af83faf09db512866c80288bb499d6b3ad5cede3c600681"
+    },
+    {
+      "path": "src/art/pvt-systems/malha-sala.webp",
+      "publishedSha256": "7f766a8fc5e9d9db6769f19d3a7a1cba1be31ab6127d382ffa70f6c96f95b3ce",
+      "sourceSha256": "7f766a8fc5e9d9db6769f19d3a7a1cba1be31ab6127d382ffa70f6c96f95b3ce"
+    },
+    {
+      "path": "src/art/pvt-systems/monolitos-laterais-top.svg",
+      "publishedSha256": "c109583f9665810664ff93d0d5e7cc26e40d03927a5109f426804e33acaaf4a5",
+      "sourceSha256": "c109583f9665810664ff93d0d5e7cc26e40d03927a5109f426804e33acaaf4a5"
+    },
+    {
+      "path": "src/art/pvt-systems/monolitos-laterais.webp",
+      "publishedSha256": "1dc0eedd1b878da1d68b76a018efeb43b0467cabfa2bf740d4c96c3eeafd7749",
+      "sourceSha256": "1dc0eedd1b878da1d68b76a018efeb43b0467cabfa2bf740d4c96c3eeafd7749"
+    },
+    {
+      "path": "src/art/pvt-systems/mural-com-outfill-top.svg",
+      "publishedSha256": "fcb48f45db53008122d0fd02fe0a7b30ec5bc1b277dcc57803e39b91d583817f",
+      "sourceSha256": "fcb48f45db53008122d0fd02fe0a7b30ec5bc1b277dcc57803e39b91d583817f"
+    },
+    {
+      "path": "src/art/pvt-systems/mural-com-outfill.webp",
+      "publishedSha256": "96506b21aaf817751278dde01d86c68f3e921848d0ff34936e913c16a39eb9d8",
+      "sourceSha256": "96506b21aaf817751278dde01d86c68f3e921848d0ff34936e913c16a39eb9d8"
+    },
+    {
+      "path": "src/art/pvt-systems/mural-leviata-top.svg",
+      "publishedSha256": "617a013292874f9897cdcd8b17b51be026bc460f42e3da0c873767c373d20f2f",
+      "sourceSha256": "617a013292874f9897cdcd8b17b51be026bc460f42e3da0c873767c373d20f2f"
+    },
+    {
+      "path": "src/art/pvt-systems/mural-leviata.webp",
+      "publishedSha256": "b0dc4f89e3e0db8bb095cf43319fdebc581f0ebccc79c6e70180c4369d9b1c22",
+      "sourceSha256": "b0dc4f89e3e0db8bb095cf43319fdebc581f0ebccc79c6e70180c4369d9b1c22"
+    },
+    {
+      "path": "src/art/pvt-systems/nexo-catedral-top.svg",
+      "publishedSha256": "390b1d90317fd4cc9bf959ac1d611f4d57a1dce6b512889340a8173969edf0d2",
+      "sourceSha256": "390b1d90317fd4cc9bf959ac1d611f4d57a1dce6b512889340a8173969edf0d2"
+    },
+    {
+      "path": "src/art/pvt-systems/nexo-catedral.webp",
+      "publishedSha256": "2b302c17347e1f4a089d125063bd204570e24490b533aa29b0e5ff22056730f8",
+      "sourceSha256": "2b302c17347e1f4a089d125063bd204570e24490b533aa29b0e5ff22056730f8"
+    },
+    {
+      "path": "src/art/pvt-systems/nucleo-dual-top.svg",
+      "publishedSha256": "845d4ed9407fa52b23fbadfdf52c9b1e5656a6b69caed7fcdcbd154ba6647e21",
+      "sourceSha256": "845d4ed9407fa52b23fbadfdf52c9b1e5656a6b69caed7fcdcbd154ba6647e21"
+    },
+    {
+      "path": "src/art/pvt-systems/nucleo-dual.webp",
+      "publishedSha256": "0baa7e9eba43dc3c908bbc96e4a75f03e82011acd5649cba85e5223b650991a2",
+      "sourceSha256": "0baa7e9eba43dc3c908bbc96e4a75f03e82011acd5649cba85e5223b650991a2"
+    },
+    {
+      "path": "src/art/pvt-systems/obsidiana-trina-top.svg",
+      "publishedSha256": "fde572bfb3aae2c9a98bccf9a978c3d83b4e2169c6c93faff168991343955dec",
+      "sourceSha256": "fde572bfb3aae2c9a98bccf9a978c3d83b4e2169c6c93faff168991343955dec"
+    },
+    {
+      "path": "src/art/pvt-systems/obsidiana-trina.webp",
+      "publishedSha256": "6f1812d9b5441b522e9b5072a71e2dc7daadf933b8835647daff107605add1d3",
+      "sourceSha256": "6f1812d9b5441b522e9b5072a71e2dc7daadf933b8835647daff107605add1d3"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-cobre-top.svg",
+      "publishedSha256": "1d0984ff882b4e76b9d0b8d0fc28c19e1145ac2824f104072dc4e74f39db76af",
+      "sourceSha256": "1d0984ff882b4e76b9d0b8d0fc28c19e1145ac2824f104072dc4e74f39db76af"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-cobre.webp",
+      "publishedSha256": "7b6999049d42a1ac8efe3b44ab6307b128698d5349435b155817d57bd79ae780",
+      "sourceSha256": "7b6999049d42a1ac8efe3b44ab6307b128698d5349435b155817d57bd79ae780"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-eclipse-top.svg",
+      "publishedSha256": "43ccaa94e242ac750717eb2208b64bd7614d36d7c0598a6d56bec4e34d9b4baf",
+      "sourceSha256": "43ccaa94e242ac750717eb2208b64bd7614d36d7c0598a6d56bec4e34d9b4baf"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-eclipse.webp",
+      "publishedSha256": "299b638f12615cfc8bacba97f94d3f48f173adbac9f0efd73a5c4d3aed1d623f",
+      "sourceSha256": "299b638f12615cfc8bacba97f94d3f48f173adbac9f0efd73a5c4d3aed1d623f"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-fenda-top.svg",
+      "publishedSha256": "670fa33fa0f0342469a7ed12812bfed1bbfbf571b383a0303810bb221db55316",
+      "sourceSha256": "670fa33fa0f0342469a7ed12812bfed1bbfbf571b383a0303810bb221db55316"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-fenda.webp",
+      "publishedSha256": "2675cb3b393867e9666d4ade9c5450c097837443aaa7bcc941aa4f5c466801d2",
+      "sourceSha256": "2675cb3b393867e9666d4ade9c5450c097837443aaa7bcc941aa4f5c466801d2"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-malha-top.svg",
+      "publishedSha256": "5fcce964b4015d11cd2a3dcacfa90fe292753a22ddc5e7bad75beb2b38670e2a",
+      "sourceSha256": "5fcce964b4015d11cd2a3dcacfa90fe292753a22ddc5e7bad75beb2b38670e2a"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-malha.webp",
+      "publishedSha256": "c2c00aec972fa51b3711bf5ebfde292381e4b25bcf938e4525f4776914b6ee27",
+      "sourceSha256": "c2c00aec972fa51b3711bf5ebfde292381e4b25bcf938e4525f4776914b6ee27"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-orbita-top.svg",
+      "publishedSha256": "88e30563e7ccbb8918568c12267431a90842a1f380999e5c28c1c12eaca9e3f6",
+      "sourceSha256": "88e30563e7ccbb8918568c12267431a90842a1f380999e5c28c1c12eaca9e3f6"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-orbita.webp",
+      "publishedSha256": "e7fa2a5c538ba1bd5d352e984f3942b8d45e6af3f4c5b7da125b513e763c8b05",
+      "sourceSha256": "e7fa2a5c538ba1bd5d352e984f3942b8d45e6af3f4c5b7da125b513e763c8b05"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-rubi-top.svg",
+      "publishedSha256": "bf67b04d1fff4010292634aebd7983df80ca00391c184c57f834025a65e678d0",
+      "sourceSha256": "bf67b04d1fff4010292634aebd7983df80ca00391c184c57f834025a65e678d0"
+    },
+    {
+      "path": "src/art/pvt-systems/portal-rubi.webp",
+      "publishedSha256": "e41adc810c772c5b03bb0259836ade56ae27fee28d2807d25f10949f15528fc8",
+      "sourceSha256": "e41adc810c772c5b03bb0259836ade56ae27fee28d2807d25f10949f15528fc8"
+    },
+    {
+      "path": "src/art/pvt-systems/prisma-quatro-top.svg",
+      "publishedSha256": "def810b5ba05c0b640f25e3aa28cc3b0cc45611e41b1f148509252a340c059ac",
+      "sourceSha256": "def810b5ba05c0b640f25e3aa28cc3b0cc45611e41b1f148509252a340c059ac"
+    },
+    {
+      "path": "src/art/pvt-systems/prisma-quatro.webp",
+      "publishedSha256": "c2e529309a01e49deed7fe83f15144b4b86a0b9dd404a76af86c1eedfac3d542",
+      "sourceSha256": "c2e529309a01e49deed7fe83f15144b4b86a0b9dd404a76af86c1eedfac3d542"
+    },
+    {
+      "path": "src/art/pvt-systems/pulso-central-top.svg",
+      "publishedSha256": "512ed56970d8efe13ca7835c5c499ebc5b18c08bd16ab61c9d0097821c503822",
+      "sourceSha256": "512ed56970d8efe13ca7835c5c499ebc5b18c08bd16ab61c9d0097821c503822"
+    },
+    {
+      "path": "src/art/pvt-systems/pulso-central.webp",
+      "publishedSha256": "ec9e88b5e322b3c526cf55d156b9630b62fbb8c618b87b915614b98048f30029",
+      "sourceSha256": "ec9e88b5e322b3c526cf55d156b9630b62fbb8c618b87b915614b98048f30029"
+    },
+    {
+      "path": "src/art/pvt-systems/quadrado-escuta-top.svg",
+      "publishedSha256": "f98231170514d272a931d3b13a653219bba4e8f70e3df2f685f1c27f1ca0e389",
+      "sourceSha256": "f98231170514d272a931d3b13a653219bba4e8f70e3df2f685f1c27f1ca0e389"
+    },
+    {
+      "path": "src/art/pvt-systems/quadrado-escuta.webp",
+      "publishedSha256": "c2b3e3cc50b8932df2cc83a11474bda4d90f3dda8197a3fc8e64a0597af74465",
+      "sourceSha256": "c2b3e3cc50b8932df2cc83a11474bda4d90f3dda8197a3fc8e64a0597af74465"
+    },
+    {
+      "path": "src/art/pvt-systems/rubi-aresta-top.svg",
+      "publishedSha256": "d00d8e1b1659c77aec61bbb6a5e63d6694b028645fa517babca53e61cf4be447",
+      "sourceSha256": "d00d8e1b1659c77aec61bbb6a5e63d6694b028645fa517babca53e61cf4be447"
+    },
+    {
+      "path": "src/art/pvt-systems/rubi-aresta.webp",
+      "publishedSha256": "4f9401af86953f439612b64b482c363f259cdd69d3c0f8a29a988df7996cb943",
+      "sourceSha256": "4f9401af86953f439612b64b482c363f259cdd69d3c0f8a29a988df7996cb943"
+    },
+    {
+      "path": "src/art/pvt-systems/rubi-tripartido-top.svg",
+      "publishedSha256": "4f4257c8f5f593214dd08ccc6c43f8dc21f9d5c3d4c28a70b0b4c5f5b10d76ee",
+      "sourceSha256": "4f4257c8f5f593214dd08ccc6c43f8dc21f9d5c3d4c28a70b0b4c5f5b10d76ee"
+    },
+    {
+      "path": "src/art/pvt-systems/rubi-tripartido.webp",
+      "publishedSha256": "cb8a51dc5bc6aed55bec19bad852701c3366c05adcf9a8975218f454e114cf57",
+      "sourceSha256": "cb8a51dc5bc6aed55bec19bad852701c3366c05adcf9a8975218f454e114cf57"
+    },
+    {
+      "path": "src/art/pvt-systems/templo-pressao-top.svg",
+      "publishedSha256": "2866be3fb4c223fce55909e03899401baabd7528947596202b49e3cd6357e3e5",
+      "sourceSha256": "2866be3fb4c223fce55909e03899401baabd7528947596202b49e3cd6357e3e5"
+    },
+    {
+      "path": "src/art/pvt-systems/templo-pressao.webp",
+      "publishedSha256": "6d47f607d797efd154be377ae32154d342b61ada7d9b34ff136331e92cda65ed",
+      "sourceSha256": "6d47f607d797efd154be377ae32154d342b61ada7d9b34ff136331e92cda65ed"
+    },
+    {
+      "path": "src/art/pvt-systems/triangulo-cobre-top.svg",
+      "publishedSha256": "6463319422207b2ad6790b5517236724395c7b355819f25c0115e666bce87c81",
+      "sourceSha256": "6463319422207b2ad6790b5517236724395c7b355819f25c0115e666bce87c81"
+    },
+    {
+      "path": "src/art/pvt-systems/triangulo-cobre.webp",
+      "publishedSha256": "4ee1c20718f14b1a30a7bc350632d254319b303d0cfeac0e22a35dd7fdc9cbc8",
+      "sourceSha256": "4ee1c20718f14b1a30a7bc350632d254319b303d0cfeac0e22a35dd7fdc9cbc8"
+    },
+    {
+      "path": "src/art/pvt-systems/vertice-escadaria-top.svg",
+      "publishedSha256": "da92f9bc6fb3d8c158f4ea0d58604b347453b52616adccd9d6fa6d2631f59d95",
+      "sourceSha256": "da92f9bc6fb3d8c158f4ea0d58604b347453b52616adccd9d6fa6d2631f59d95"
+    },
+    {
+      "path": "src/art/pvt-systems/vertice-escadaria.webp",
+      "publishedSha256": "23b7286a193d730e4ca89661b36154cefba7ba13be293a5e8f0008fff5d746cd",
+      "sourceSha256": "23b7286a193d730e4ca89661b36154cefba7ba13be293a5e8f0008fff5d746cd"
+    },
+    {
+      "path": "src/art/pvt-systems/vortice-roots-top.svg",
+      "publishedSha256": "7c2d43889a6d5de5ded250e81deeacd610fc6307c9ed486e4763638f5c6cbed0",
+      "sourceSha256": "7c2d43889a6d5de5ded250e81deeacd610fc6307c9ed486e4763638f5c6cbed0"
+    },
+    {
+      "path": "src/art/pvt-systems/vortice-roots.webp",
+      "publishedSha256": "4b55147c1bce04ce340a760f78e84bb1f8847d55e63b11208e20624145fbb3a3",
+      "sourceSha256": "4b55147c1bce04ce340a760f78e84bb1f8847d55e63b11208e20624145fbb3a3"
+    },
+    {
+      "path": "src/art/pvt-tendas/01-portico-nucleo.glb",
+      "publishedSha256": "ff5af74d86a36c06daa3c2038f4e036871d903c06bc878dd1698ac9eabd4a218",
+      "sourceSha256": "ff5af74d86a36c06daa3c2038f4e036871d903c06bc878dd1698ac9eabd4a218"
+    },
+    {
+      "path": "src/art/pvt-tendas/02-cupula-ion.glb",
+      "publishedSha256": "32c9d368a299dc975743d5a33317499a8ae574c29f949c3c827c353319da1c2e",
+      "sourceSha256": "32c9d368a299dc975743d5a33317499a8ae574c29f949c3c827c353319da1c2e"
+    },
+    {
+      "path": "src/art/pvt-tendas/03-estrela-prisma.glb",
+      "publishedSha256": "0097f00140bd79bec3ae404875150359d99d52426433e10c42432442f89981aa",
+      "sourceSha256": "0097f00140bd79bec3ae404875150359d99d52426433e10c42432442f89981aa"
+    },
+    {
+      "path": "src/art/pvt-tendas/04-tunel-fluxo.glb",
+      "publishedSha256": "82329adf73bc23345b67ffde65c1c589829756c928328fdec8d98f25c44812d4",
+      "sourceSha256": "82329adf73bc23345b67ffde65c1c589829756c928328fdec8d98f25c44812d4"
+    },
+    {
+      "path": "src/art/pvt-tendas/05-lounge-eclipse.glb",
+      "publishedSha256": "9f3484b5fb217d7e0982793c5a1ea203ff3e031619b076fa016b03b5dff76e23",
+      "sourceSha256": "9f3484b5fb217d7e0982793c5a1ea203ff3e031619b076fa016b03b5dff76e23"
+    },
+    {
+      "path": "src/art/pvt-tendas/catalogo.js",
+      "publishedSha256": "658044f20ab825ab1072613ac4ee8eee9994c26d1165ea210ee3b2b4b07a5538",
+      "sourceSha256": "658044f20ab825ab1072613ac4ee8eee9994c26d1165ea210ee3b2b4b07a5538"
+    },
+    {
+      "path": "src/art/pvt-tendas-v3/01-nave-nucleo.glb",
+      "publishedSha256": "b1153deb8e72ebecbba9ec17ff53ebc0bc4705e70726996caf3c1169dcfec454",
+      "sourceSha256": "b1153deb8e72ebecbba9ec17ff53ebc0bc4705e70726996caf3c1169dcfec454"
+    },
+    {
+      "path": "src/art/pvt-tendas-v3/01-nave-nucleo.png",
+      "publishedSha256": "57d0acc037e9e291df6e44ca35bb08531da3fa53d67ee4cbf5f994dc2ce3d780",
+      "sourceSha256": "57d0acc037e9e291df6e44ca35bb08531da3fa53d67ee4cbf5f994dc2ce3d780"
+    },
+    {
+      "path": "src/art/pvt-tendas-v3/02-ilha-ion.glb",
+      "publishedSha256": "232f14df80355ed8e96dc76bfa3642365e7cb31b17bc3b3e74939d0fcfe97d97",
+      "sourceSha256": "232f14df80355ed8e96dc76bfa3642365e7cb31b17bc3b3e74939d0fcfe97d97"
+    },
+    {
+      "path": "src/art/pvt-tendas-v3/02-ilha-ion.png",
+      "publishedSha256": "68d4a609030795fec0f963e6c78cdfea01e54a9fa45379c63e8e8d67c1957dde",
+      "sourceSha256": "68d4a609030795fec0f963e6c78cdfea01e54a9fa45379c63e8e8d67c1957dde"
+    },
+    {
+      "path": "src/art/pvt-tendas-v3/03-observatorio-prisma.glb",
+      "publishedSha256": "8dc29ee5dedb7155f549b4f9ac66219ae9351e9e42be5b26cf861d6d97d70bb3",
+      "sourceSha256": "8dc29ee5dedb7155f549b4f9ac66219ae9351e9e42be5b26cf861d6d97d70bb3"
+    },
+    {
+      "path": "src/art/pvt-tendas-v3/03-observatorio-prisma.png",
+      "publishedSha256": "054825a7faef70a0dfe2974115e0350cc5a219ba889c4d8a049b57861ab030fe",
+      "sourceSha256": "054825a7faef70a0dfe2974115e0350cc5a219ba889c4d8a049b57861ab030fe"
+    },
+    {
+      "path": "src/art/pvt-tendas-v3/04-corrente-fluxo.glb",
+      "publishedSha256": "b11c1f086869b648bf5370756992f4514aedd4b4d5c51c6fbfbeb8e448c32e34",
+      "sourceSha256": "b11c1f086869b648bf5370756992f4514aedd4b4d5c51c6fbfbeb8e448c32e34"
+    },
+    {
+      "path": "src/art/pvt-tendas-v3/04-corrente-fluxo.png",
+      "publishedSha256": "c06191bb19af6577081ed6abaf30eef984824aeb73f3faddd4c5fd10eddf2473",
+      "sourceSha256": "c06191bb19af6577081ed6abaf30eef984824aeb73f3faddd4c5fd10eddf2473"
+    },
+    {
+      "path": "src/art/pvt-tendas-v3/05-cripta-eclipse.glb",
+      "publishedSha256": "d8c201cbc2e6befcf029da518ada5afe298b12d0fa6abfd91f45d758e9492b83",
+      "sourceSha256": "d8c201cbc2e6befcf029da518ada5afe298b12d0fa6abfd91f45d758e9492b83"
+    },
+    {
+      "path": "src/art/pvt-tendas-v3/05-cripta-eclipse.png",
+      "publishedSha256": "456f4d3fc120c45ca2aa6c436bfeb3b3c8af986744233b4e86158157beda2c86",
+      "sourceSha256": "456f4d3fc120c45ca2aa6c436bfeb3b3c8af986744233b4e86158157beda2c86"
+    },
+    {
+      "path": "src/art/pvt-tendas-v3/catalogo.js",
+      "publishedSha256": "8f699c098b89968fdb55a8e2c9ee81dc7f597c9ca1afa97cfc2563e864da7de2",
+      "sourceSha256": "8f699c098b89968fdb55a8e2c9ee81dc7f597c9ca1afa97cfc2563e864da7de2"
+    },
+    {
+      "path": "src/art/pvt-ui/taiskar-pvt-logo.png",
+      "publishedSha256": "edc5c41f10e21e857a34fb87ba30be2a0b5fad78e9124118cdf1ac35e0293252",
+      "sourceSha256": "edc5c41f10e21e857a34fb87ba30be2a0b5fad78e9124118cdf1ac35e0293252"
+    },
+    {
+      "path": "src/art/worlds/catalog/bosque-aurora-map.jpg",
+      "publishedSha256": "1e7ef3cff8152e5bc628c494c551ec28a38491aed9e8519e6a19c7ab20b01a83",
+      "sourceSha256": "1e7ef3cff8152e5bc628c494c551ec28a38491aed9e8519e6a19c7ab20b01a83"
+    },
+    {
+      "path": "src/art/worlds/catalog/bosque-aurora-preview.jpg",
+      "publishedSha256": "74f82f867066457b06ea14adeaed18923489cce0d240607c63b915bc219bb7fd",
+      "sourceSha256": "74f82f867066457b06ea14adeaed18923489cce0d240607c63b915bc219bb7fd"
+    },
+    {
+      "path": "src/characters/pvt_env_brand_plaque.data.js",
+      "publishedSha256": "66aca98702b0227720e92c0c748ed9476b943c80a811f589fb4c304d0a5910ff",
+      "sourceSha256": "66aca98702b0227720e92c0c748ed9476b943c80a811f589fb4c304d0a5910ff"
+    },
+    {
+      "path": "src/characters/pvt_env_brand_sign.data.js",
+      "publishedSha256": "354511e9224d58ed04eff852e6de2ae4046fd6d65c6402ec36d2681df9ad1a43",
+      "sourceSha256": "354511e9224d58ed04eff852e6de2ae4046fd6d65c6402ec36d2681df9ad1a43"
+    },
+    {
+      "path": "src/characters/pvt_env_helios_sky.data.js",
+      "publishedSha256": "023c280b84d60b14d3279500829f16eb9c5dab865583acd14b497b538fb64720",
+      "sourceSha256": "023c280b84d60b14d3279500829f16eb9c5dab865583acd14b497b538fb64720"
+    },
+    {
+      "path": "src/characters/pvt_env_mandala_lunar_ampulheta.data.js",
+      "publishedSha256": "18ac08b4ea9d9be64da8fa131b5d600ee769e67ee359c957751b13b8ed80122a",
+      "sourceSha256": "18ac08b4ea9d9be64da8fa131b5d600ee769e67ee359c957751b13b8ed80122a"
+    },
+    {
+      "path": "src/characters/pvt_env_mandala_lunar_armilar.data.js",
+      "publishedSha256": "010d270300d7fe1ddb9c0d2d29e2d7bdb0663f37fa48e5c10588abfa7d9f4056",
+      "sourceSha256": "010d270300d7fe1ddb9c0d2d29e2d7bdb0663f37fa48e5c10588abfa7d9f4056"
+    },
+    {
+      "path": "src/characters/pvt_env_mandala_lunar_eclipse.data.js",
+      "publishedSha256": "80ed9acebbdc6c647c402d94ecb6d44af3f25a8d63d226275bdbd4f74aaf9d25",
+      "sourceSha256": "80ed9acebbdc6c647c402d94ecb6d44af3f25a8d63d226275bdbd4f74aaf9d25"
+    },
+    {
+      "path": "src/characters/pvt_env_mandala_lunar_helice.data.js",
+      "publishedSha256": "52f9f084344719549b9fb4f851d013f0b4f24470b1d4dd4c2fb2b73d66590d6d",
+      "sourceSha256": "52f9f084344719549b9fb4f851d013f0b4f24470b1d4dd4c2fb2b73d66590d6d"
+    },
+    {
+      "path": "src/characters/pvt_env_mandala_lunar_lotus.data.js",
+      "publishedSha256": "77c2c916e7edf6be5d5397fa82ba7f5d5c865f43464f1fd38311da09161b2669",
+      "sourceSha256": "77c2c916e7edf6be5d5397fa82ba7f5d5c865f43464f1fd38311da09161b2669"
+    },
+    {
+      "path": "src/characters/pvt_env_mandala_lunar_micelio.data.js",
+      "publishedSha256": "833e288b080b463177f0a40d7dc6619300ec2d72f72fb783afdc82b574b6faf7",
+      "sourceSha256": "833e288b080b463177f0a40d7dc6619300ec2d72f72fb783afdc82b574b6faf7"
+    },
+    {
+      "path": "src/characters/pvt_env_mandala_lunar_nautilus.data.js",
+      "publishedSha256": "e2997c1389f00dee826aa19473807bae382fd3b0ba0e6e603b91a59fd9897ca4",
+      "sourceSha256": "e2997c1389f00dee826aa19473807bae382fd3b0ba0e6e603b91a59fd9897ca4"
+    },
+    {
+      "path": "src/characters/pvt_env_mandala_lunar_no.data.js",
+      "publishedSha256": "0de07772f1d425b00babc13aa687cb872f9e5249dc0d102e76fc414a10fc0548",
+      "sourceSha256": "0de07772f1d425b00babc13aa687cb872f9e5249dc0d102e76fc414a10fc0548"
+    },
+    {
+      "path": "src/characters/pvt_env_mandala_lunar_portal.data.js",
+      "publishedSha256": "cb4a84e5f00fe5deb7601dcba2d1f13be07c64053c008081ee3194276bc1f367",
+      "sourceSha256": "cb4a84e5f00fe5deb7601dcba2d1f13be07c64053c008081ee3194276bc1f367"
+    },
+    {
+      "path": "src/characters/pvt_env_mandala_lunar_terra.data.js",
+      "publishedSha256": "6b2349dbb90bd9f7891f85368b89ad24c6cb68b2cc27e398fee8da6adb7cd9a4",
+      "sourceSha256": "6b2349dbb90bd9f7891f85368b89ad24c6cb68b2cc27e398fee8da6adb7cd9a4"
+    },
+    {
+      "path": "src/characters/pvt_env_mandala_lunar_vela.data.js",
+      "publishedSha256": "4bfce92944ccf2f715eb5309f195d2f31591ac29fc1a76d2d83cb9b20462d133",
+      "sourceSha256": "4bfce92944ccf2f715eb5309f195d2f31591ac29fc1a76d2d83cb9b20462d133"
+    },
+    {
+      "path": "src/characters/pvt_env_siri_cosmico_logo.data.js",
+      "publishedSha256": "ba95488d1fc28ee37372377ff54dc56e4466b118f86f507d2b5e0bc90fa3189e",
+      "sourceSha256": "ba95488d1fc28ee37372377ff54dc56e4466b118f86f507d2b5e0bc90fa3189e"
+    },
+    {
+      "path": "src/characters/pvt_spk_agudo_retangular.data.js",
+      "publishedSha256": "7cbfb340b4b170fac4f7c9c55d0d5b88db7007d94cde25c98d45fd03ee969ad8",
+      "sourceSha256": "7cbfb340b4b170fac4f7c9c55d0d5b88db7007d94cde25c98d45fd03ee969ad8"
+    },
+    {
+      "path": "src/characters/pvt_spk_array_modulo.data.js",
+      "publishedSha256": "ef5dfbd1946896198b5e43145c495214f96a98553e897290eb80d5f0ca2b7cf5",
+      "sourceSha256": "ef5dfbd1946896198b5e43145c495214f96a98553e897290eb80d5f0ca2b7cf5"
+    },
+    {
+      "path": "src/characters/pvt_spk_array_seis.data.js",
+      "publishedSha256": "64a800e2ba3c1a04241c44ddb1a489e5e93e020ec7cc82a105acce7d004a6db2",
+      "sourceSha256": "64a800e2ba3c1a04241c44ddb1a489e5e93e020ec7cc82a105acce7d004a6db2"
+    },
+    {
+      "path": "src/characters/pvt_spk_coluna_oito.data.js",
+      "publishedSha256": "322f1e7791014f40867b0f1b190be3d756111b3e1f356f6d8467f431352d3c7a",
+      "sourceSha256": "322f1e7791014f40867b0f1b190be3d756111b3e1f356f6d8467f431352d3c7a"
+    },
+    {
+      "path": "src/characters/pvt_spk_corneta_agudo.data.js",
+      "publishedSha256": "126660941d7743484e34e3d0fe5f8570adf0071728f57f99f61e0263ae8f80eb",
+      "sourceSha256": "126660941d7743484e34e3d0fe5f8570adf0071728f57f99f61e0263ae8f80eb"
+    },
+    {
+      "path": "src/characters/pvt_spk_corneta_grande.data.js",
+      "publishedSha256": "96de0c65b23f69397d7036171d8ebba95610a512ff403814ad46ebac011d8871",
+      "sourceSha256": "96de0c65b23f69397d7036171d8ebba95610a512ff403814ad46ebac011d8871"
+    },
+    {
+      "path": "src/characters/pvt_spk_corneta_media.data.js",
+      "publishedSha256": "464fdb1cdb7cb831d6b695ae50989c7581b59c1f8b6e9a95c34af90b0e38fcd7",
+      "sourceSha256": "464fdb1cdb7cb831d6b695ae50989c7581b59c1f8b6e9a95c34af90b0e38fcd7"
+    },
+    {
+      "path": "src/characters/pvt_spk_dueto_cobre.data.js",
+      "publishedSha256": "26a2bc12a88357ba077e48baf900e955a4a6c33c350e26ccda5a9a85a70dcefb",
+      "sourceSha256": "26a2bc12a88357ba077e48baf900e955a4a6c33c350e26ccda5a9a85a70dcefb"
+    },
+    {
+      "path": "src/characters/pvt_spk_medio_retangular.data.js",
+      "publishedSha256": "3f5b91a654de81ca15b1930df37af98eb2d049ebe23982a3204ba87f4a808228",
+      "sourceSha256": "3f5b91a654de81ca15b1930df37af98eb2d049ebe23982a3204ba87f4a808228"
+    },
+    {
+      "path": "src/characters/pvt_spk_monitor.data.js",
+      "publishedSha256": "556b21060f28a35cf1fae4cef74528415cccc3a026e3ef7322ae6f1bfafcd276",
+      "sourceSha256": "556b21060f28a35cf1fae4cef74528415cccc3a026e3ef7322ae6f1bfafcd276"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_booth_0.data.js",
+      "publishedSha256": "b774e40f67fb1e120139be5126b0346c564df78bb4c0d1d7147bb338a3e90727",
+      "sourceSha256": "b774e40f67fb1e120139be5126b0346c564df78bb4c0d1d7147bb338a3e90727"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_booth_1.data.js",
+      "publishedSha256": "c9b648b2f27c56661868c21b8e26a9ff592928c275b8dd59676f518c4e68059c",
+      "sourceSha256": "c9b648b2f27c56661868c21b8e26a9ff592928c275b8dd59676f518c4e68059c"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_booth_2.data.js",
+      "publishedSha256": "3cd349a549833a99df4d506745a2dd87e04e9aa90bbf0af41ad15cb59ddc2ceb",
+      "sourceSha256": "3cd349a549833a99df4d506745a2dd87e04e9aa90bbf0af41ad15cb59ddc2ceb"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_deck_0.data.js",
+      "publishedSha256": "4d9a4a1c6596b75e28b15e056b4712c33731d362dc7007dafef0ea71b0726190",
+      "sourceSha256": "4d9a4a1c6596b75e28b15e056b4712c33731d362dc7007dafef0ea71b0726190"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_deck_1.data.js",
+      "publishedSha256": "af7aab90dfaad49c90fe586e627edb2045fe3092010c0fc198430a371c1ace79",
+      "sourceSha256": "af7aab90dfaad49c90fe586e627edb2045fe3092010c0fc198430a371c1ace79"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_deck_2.data.js",
+      "publishedSha256": "74ae2af18f4a08b76b0990b0f6086f7844e6eb273881f0ff1f5d22f68911e6fe",
+      "sourceSha256": "74ae2af18f4a08b76b0990b0f6086f7844e6eb273881f0ff1f5d22f68911e6fe"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_grille_0.data.js",
+      "publishedSha256": "93b9a5b51e58bed8143a7aa27edcdfaba5815fb19ba310055053b853fcbabd0b",
+      "sourceSha256": "93b9a5b51e58bed8143a7aa27edcdfaba5815fb19ba310055053b853fcbabd0b"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_grille_1.data.js",
+      "publishedSha256": "d70ea2b9ac64c30eb92dec10d4c3e88c5c13162e249a42f8a1b777c74d1875fd",
+      "sourceSha256": "d70ea2b9ac64c30eb92dec10d4c3e88c5c13162e249a42f8a1b777c74d1875fd"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_grille_2.data.js",
+      "publishedSha256": "30eb9d426397728cd61e0aa608e3195b0b2b7d07aefb08107bfacbd2f69dd689",
+      "sourceSha256": "30eb9d426397728cd61e0aa608e3195b0b2b7d07aefb08107bfacbd2f69dd689"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_grille_3.data.js",
+      "publishedSha256": "d4171b62a64d485dc811d63546c909b8e6d801f9bc105aefbf8fa1c88dc368fd",
+      "sourceSha256": "d4171b62a64d485dc811d63546c909b8e6d801f9bc105aefbf8fa1c88dc368fd"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_horn_0.data.js",
+      "publishedSha256": "f0ff9edaf96c76705cbbac5791e5abf52fa3d4520ea4b7d4f7ee23f3aa71d214",
+      "sourceSha256": "f0ff9edaf96c76705cbbac5791e5abf52fa3d4520ea4b7d4f7ee23f3aa71d214"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_horn_1.data.js",
+      "publishedSha256": "09106f8d5dd4f88cf9a39459d2c58b40aa306e5b4591c650952f9b27fc92c48d",
+      "sourceSha256": "09106f8d5dd4f88cf9a39459d2c58b40aa306e5b4591c650952f9b27fc92c48d"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_horn_2.data.js",
+      "publishedSha256": "32eb59cfd52001ad41a6eb04792960fae9f2eb61e331d799fd9d1ce563e0e8be",
+      "sourceSha256": "32eb59cfd52001ad41a6eb04792960fae9f2eb61e331d799fd9d1ce563e0e8be"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_horn_3.data.js",
+      "publishedSha256": "f576772a94c75c8fdb14de193c99682fa31bbf9f262b3c4c44822f6a90de11d0",
+      "sourceSha256": "f576772a94c75c8fdb14de193c99682fa31bbf9f262b3c4c44822f6a90de11d0"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_horn_4.data.js",
+      "publishedSha256": "841c74af979a55a7eac5e34f2b2e62d6f6ad655da26270e0554b6d6f67b06e61",
+      "sourceSha256": "841c74af979a55a7eac5e34f2b2e62d6f6ad655da26270e0554b6d6f67b06e61"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_horn_5.data.js",
+      "publishedSha256": "a2af6a9410d4bbeb1ab98e679cab2c4a1e867d11c80cee66706e53c6553bd62e",
+      "sourceSha256": "a2af6a9410d4bbeb1ab98e679cab2c4a1e867d11c80cee66706e53c6553bd62e"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_horn_6.data.js",
+      "publishedSha256": "af0fdfeba6ea38dfcf337bcac195db148ed5ab964e8debd03e48f57bacc27133",
+      "sourceSha256": "af0fdfeba6ea38dfcf337bcac195db148ed5ab964e8debd03e48f57bacc27133"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_horn_7.data.js",
+      "publishedSha256": "ba2ef7b7c31eed09b43fc16af650cb086e7eb16e709922422b41858473967d08",
+      "sourceSha256": "ba2ef7b7c31eed09b43fc16af650cb086e7eb16e709922422b41858473967d08"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_stand.data.js",
+      "publishedSha256": "4eecd70860bd6ef511c6ec3de17abb1f2cc617fcc92af199d4e86afd3605df7a",
+      "sourceSha256": "4eecd70860bd6ef511c6ec3de17abb1f2cc617fcc92af199d4e86afd3605df7a"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_sub_0.data.js",
+      "publishedSha256": "e2c774706ce23ff9e7aa887db6434da2911a2a32ed2a7980b0a5d527e50da864",
+      "sourceSha256": "e2c774706ce23ff9e7aa887db6434da2911a2a32ed2a7980b0a5d527e50da864"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_sub_1.data.js",
+      "publishedSha256": "c8a1659c2428c7569f8173c4ad52907eab81f91322a1ed8ef54e4b1e038cb9c9",
+      "sourceSha256": "c8a1659c2428c7569f8173c4ad52907eab81f91322a1ed8ef54e4b1e038cb9c9"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_sub_2.data.js",
+      "publishedSha256": "94fd7ec572892fa152bdecdaf7127672e904ab8648a3230076c90381a426a4df",
+      "sourceSha256": "94fd7ec572892fa152bdecdaf7127672e904ab8648a3230076c90381a426a4df"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_sub_3.data.js",
+      "publishedSha256": "cafda4965c7c03aae77c9c249c27f120275d1dc08dbaa66625004fcd3e163666",
+      "sourceSha256": "cafda4965c7c03aae77c9c249c27f120275d1dc08dbaa66625004fcd3e163666"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_sub_4.data.js",
+      "publishedSha256": "35cf2f0113744dd2936e613bb2268e8039e00fc41d03c17d82bafc13850a46b6",
+      "sourceSha256": "35cf2f0113744dd2936e613bb2268e8039e00fc41d03c17d82bafc13850a46b6"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_sub_5.data.js",
+      "publishedSha256": "32da3cd37d69d79ffd86af65e3f4eeb78aca395c0c48d1a62f122108a3dc9d44",
+      "sourceSha256": "32da3cd37d69d79ffd86af65e3f4eeb78aca395c0c48d1a62f122108a3dc9d44"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_sub_6.data.js",
+      "publishedSha256": "9e9953d164a837b5d2d5b99b7b240312435144af6d84675ad1ebb2e61bb037c5",
+      "sourceSha256": "9e9953d164a837b5d2d5b99b7b240312435144af6d84675ad1ebb2e61bb037c5"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_sub_7.data.js",
+      "publishedSha256": "45ba3705be0b3c13992d2aac06c4f754b3f84bcb11d492351eb156ca9409530e",
+      "sourceSha256": "45ba3705be0b3c13992d2aac06c4f754b3f84bcb11d492351eb156ca9409530e"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_top_0.data.js",
+      "publishedSha256": "5576ba991ad1d3b9d125a3bb6a52f51b24863372d9e40677cf603fc9c4378474",
+      "sourceSha256": "5576ba991ad1d3b9d125a3bb6a52f51b24863372d9e40677cf603fc9c4378474"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_top_1.data.js",
+      "publishedSha256": "12117d57917fd68bf4244d1a95ad56bdc3135537fc491038edd49d57d1155ac6",
+      "sourceSha256": "12117d57917fd68bf4244d1a95ad56bdc3135537fc491038edd49d57d1155ac6"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_top_2.data.js",
+      "publishedSha256": "8db085e233242c2a36e72db10d412edf913548f2adb106bc89ec6c184dafb3b9",
+      "sourceSha256": "8db085e233242c2a36e72db10d412edf913548f2adb106bc89ec6c184dafb3b9"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_top_3.data.js",
+      "publishedSha256": "2ab16b97f87d2e1e9ea501eed3d091537625f6a2dfb85d92aa4bb177a6d83b34",
+      "sourceSha256": "2ab16b97f87d2e1e9ea501eed3d091537625f6a2dfb85d92aa4bb177a6d83b34"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_top_4.data.js",
+      "publishedSha256": "dc65ddf6a9c3b106ddb5c2d8fca2d84283de3af13c289ac4bdc126a417a5e501",
+      "sourceSha256": "dc65ddf6a9c3b106ddb5c2d8fca2d84283de3af13c289ac4bdc126a417a5e501"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_top_5.data.js",
+      "publishedSha256": "d98fbf192c172c54976129bb8e4ac687459d0592fa9042c6e86c54f9b0b68851",
+      "sourceSha256": "d98fbf192c172c54976129bb8e4ac687459d0592fa9042c6e86c54f9b0b68851"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_top_6.data.js",
+      "publishedSha256": "a56431fc8d664737d313694a51f497a873efbdc99f4f12ab7dbc0ec7a9751517",
+      "sourceSha256": "a56431fc8d664737d313694a51f497a873efbdc99f4f12ab7dbc0ec7a9751517"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_top_7.data.js",
+      "publishedSha256": "23f79b68ac7ee9da8a2126f3944484a7302a4e1636419c7afe67ab42efad51ba",
+      "sourceSha256": "23f79b68ac7ee9da8a2126f3944484a7302a4e1636419c7afe67ab42efad51ba"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_tower_0.data.js",
+      "publishedSha256": "113c8f7fd385cf7fa41c6b2209856cd8f34a75da309960f51975c3e9bb5c1095",
+      "sourceSha256": "113c8f7fd385cf7fa41c6b2209856cd8f34a75da309960f51975c3e9bb5c1095"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_tower_1.data.js",
+      "publishedSha256": "4c2aab52b201b37e9843bd7eb413e3e8b082b9f8a82580d4e26ac7cc78724418",
+      "sourceSha256": "4c2aab52b201b37e9843bd7eb413e3e8b082b9f8a82580d4e26ac7cc78724418"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_truss_0.data.js",
+      "publishedSha256": "5b76cab09f58489206d9a4910646571e6b958aeb72eee65a2394e2e59a1a0fd8",
+      "sourceSha256": "5b76cab09f58489206d9a4910646571e6b958aeb72eee65a2394e2e59a1a0fd8"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_truss_1.data.js",
+      "publishedSha256": "04627c99375749500d37732bad42ee47b0279c8653f8e72ada5683d8d98e8511",
+      "sourceSha256": "04627c99375749500d37732bad42ee47b0279c8653f8e72ada5683d8d98e8511"
+    },
+    {
+      "path": "src/characters/pvt_spk_original_truss_2.data.js",
+      "publishedSha256": "c1c103c36a3e37d554236a87bb0bae6295663b9b1163fe3c11b67a573554146b",
+      "sourceSha256": "c1c103c36a3e37d554236a87bb0bae6295663b9b1163fe3c11b67a573554146b"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_ballast.data.js",
+      "publishedSha256": "65ce84b12745197af0ab338f2eea1c81ae71751929e47f2ede0b5dd3ded55f71",
+      "sourceSha256": "65ce84b12745197af0ab338f2eea1c81ae71751929e47f2ede0b5dd3ded55f71"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_corner.data.js",
+      "publishedSha256": "1cd30d28c3d4efd1ac80dd0f13bee0f9c2d0f2bec38de12db3209a056b7b4cf1",
+      "sourceSha256": "1cd30d28c3d4efd1ac80dd0f13bee0f9c2d0f2bec38de12db3209a056b7b4cf1"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_cross.data.js",
+      "publishedSha256": "eba07629c16a1d144adadf1b006458e38ce2580c351b8ccc4181490cd6e52f87",
+      "sourceSha256": "eba07629c16a1d144adadf1b006458e38ce2580c351b8ccc4181490cd6e52f87"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_fly.data.js",
+      "publishedSha256": "2d412ccf394b9000864b378e977ee7dcdc390d712f0bcb1d213071abd0309218",
+      "sourceSha256": "2d412ccf394b9000864b378e977ee7dcdc390d712f0bcb1d213071abd0309218"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_layout_0.data.js",
+      "publishedSha256": "51181c5ff78d9cc5eee43ff9c405c163af55a76ce8d8f8c36b7687913a7f568a",
+      "sourceSha256": "51181c5ff78d9cc5eee43ff9c405c163af55a76ce8d8f8c36b7687913a7f568a"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_layout_1.data.js",
+      "publishedSha256": "b18217616ef9aaccf727686173358d03cddf68dc7b553dc934b539a23bf69f6e",
+      "sourceSha256": "b18217616ef9aaccf727686173358d03cddf68dc7b553dc934b539a23bf69f6e"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_layout_2.data.js",
+      "publishedSha256": "59eaee4a23b31a510779fa2ca608748a8418542d4056ab95ed89b33826e8d821",
+      "sourceSha256": "59eaee4a23b31a510779fa2ca608748a8418542d4056ab95ed89b33826e8d821"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_layout_3.data.js",
+      "publishedSha256": "acf4f47114910c966df9ad940eb35e048c6b86fb30c2a912e80c0897e343ae77",
+      "sourceSha256": "acf4f47114910c966df9ad940eb35e048c6b86fb30c2a912e80c0897e343ae77"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_layout_4.data.js",
+      "publishedSha256": "d5a80288f8d4e7addb19c3a15f83588eb60a9d2631b6126367fb2b8fd967e5b6",
+      "sourceSha256": "d5a80288f8d4e7addb19c3a15f83588eb60a9d2631b6126367fb2b8fd967e5b6"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_layout_5.data.js",
+      "publishedSha256": "8a74a64eae78b8ce0655ab1ca678be5e33dfd47d2c7202c082c59091bfe557b0",
+      "sourceSha256": "8a74a64eae78b8ce0655ab1ca678be5e33dfd47d2c7202c082c59091bfe557b0"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_outrigger.data.js",
+      "publishedSha256": "d6bddc682d4225a59448f0678c9e1677dfe4c661218811114f8ef1f765dbc701",
+      "sourceSha256": "d6bddc682d4225a59448f0678c9e1677dfe4c661218811114f8ef1f765dbc701"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_rail.data.js",
+      "publishedSha256": "7d0d619d576f5baa2580b45378b859c5bea467b4dcecab03cd3fbcd6e283bb43",
+      "sourceSha256": "7d0d619d576f5baa2580b45378b859c5bea467b4dcecab03cd3fbcd6e283bb43"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_speaker_lift.data.js",
+      "publishedSha256": "0f0e62f2f03af8268b15e77eacde7849deca1039297c6e9c5839b1441f95541d",
+      "sourceSha256": "0f0e62f2f03af8268b15e77eacde7849deca1039297c6e9c5839b1441f95541d"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_steps.data.js",
+      "publishedSha256": "a15e886a45eb03147a040c13e55f452e3b1ffbdd8281768235b90e29a8f70743",
+      "sourceSha256": "a15e886a45eb03147a040c13e55f452e3b1ffbdd8281768235b90e29a8f70743"
+    },
+    {
+      "path": "src/characters/pvt_spk_scar_tee.data.js",
+      "publishedSha256": "59205365d6b148cdf671b3fcf14ccec48e0f90dbfe50411016de6a166e6c5462",
+      "sourceSha256": "59205365d6b148cdf671b3fcf14ccec48e0f90dbfe50411016de6a166e6c5462"
+    },
+    {
+      "path": "src/characters/pvt_spk_sub_garganta_dupla.data.js",
+      "publishedSha256": "abb99499dc8fa896479b05d20e443e08e701db077591db833e6493712af239e5",
+      "sourceSha256": "abb99499dc8fa896479b05d20e443e08e701db077591db833e6493712af239e5"
+    },
+    {
+      "path": "src/characters/pvt_spk_sub_garganta_unica.data.js",
+      "publishedSha256": "087ec281198113b3dd2ce23faf0995b0d8517e5986ba2bf4e501dcd9692bc404",
+      "sourceSha256": "087ec281198113b3dd2ce23faf0995b0d8517e5986ba2bf4e501dcd9692bc404"
+    },
+    {
+      "path": "src/characters/pvt_spk_sub_labirinto.data.js",
+      "publishedSha256": "28d21f9ff4e5297b5ac9d63550b481528cbfe889b56527044bc62e22e088ed15",
+      "sourceSha256": "28d21f9ff4e5297b5ac9d63550b481528cbfe889b56527044bc62e22e088ed15"
+    },
+    {
+      "path": "src/characters/pvt_spk_sub_profundo.data.js",
+      "publishedSha256": "56fea2c74b8ac038089c7c6bfd6798bf9c00a809db1f0adaed43bb700e2acf05",
+      "sourceSha256": "56fea2c74b8ac038089c7c6bfd6798bf9c00a809db1f0adaed43bb700e2acf05"
+    },
+    {
+      "path": "src/characters/pvt_spk_sub_reflex_18.data.js",
+      "publishedSha256": "fbef0c88d36e8bf8e8638373a1c25293a488eb043fa1f7f4b41c25f1d29a93c4",
+      "sourceSha256": "fbef0c88d36e8bf8e8638373a1c25293a488eb043fa1f7f4b41c25f1d29a93c4"
+    },
+    {
+      "path": "src/characters/pvt_spk_sub_reflex_duplo.data.js",
+      "publishedSha256": "5d345f7aa6abfbd28111106ac5dd3664b29ba17279f5c86349a7423c90e57e4a",
+      "sourceSha256": "5d345f7aa6abfbd28111106ac5dd3664b29ba17279f5c86349a7423c90e57e4a"
+    },
+    {
+      "path": "src/characters/pvt_spk_sub_scoop.data.js",
+      "publishedSha256": "182a8a6f31cf2670d8d92a07bc7533cf6a20637322860eba6d97ab5dfd2c7df4",
+      "sourceSha256": "182a8a6f31cf2670d8d92a07bc7533cf6a20637322860eba6d97ab5dfd2c7df4"
+    },
+    {
+      "path": "src/characters/pvt_spk_sub_vermelho_duplo.data.js",
+      "publishedSha256": "64f6a7399d1932ff5f952d4ad08198c381a6fa6c9949b9a9910329b96f40bfa1",
+      "sourceSha256": "64f6a7399d1932ff5f952d4ad08198c381a6fa6c9949b9a9910329b96f40bfa1"
+    },
+    {
+      "path": "src/characters/pvt_spk_sub_vermelho.data.js",
+      "publishedSha256": "b0cc98cff35b32529238dbafcb502cc390ae3f6f7d1e254a5175b9d5a5b12739",
+      "sourceSha256": "b0cc98cff35b32529238dbafcb502cc390ae3f6f7d1e254a5175b9d5a5b12739"
+    },
+    {
+      "path": "src/characters/pvt_spk_top_diamante.data.js",
+      "publishedSha256": "c29daf69a012d62850a85200756271ea9cfb19c7ea3ad85c619284faf77f9d17",
+      "sourceSha256": "c29daf69a012d62850a85200756271ea9cfb19c7ea3ad85c619284faf77f9d17"
+    },
+    {
+      "path": "src/characters/pvt_spk_top_duas_vias.data.js",
+      "publishedSha256": "0756e6c15d0c1dbe6c00955774678b30ad9e7dedc631f614df81cb3df1309c50",
+      "sourceSha256": "0756e6c15d0c1dbe6c00955774678b30ad9e7dedc631f614df81cb3df1309c50"
+    },
+    {
+      "path": "src/characters/pvt_spk_top_fenda.data.js",
+      "publishedSha256": "12474dc2943a6cffbe97e5d63b457785080a1d6907fccbc91019ab1c9edfba16",
+      "sourceSha256": "12474dc2943a6cffbe97e5d63b457785080a1d6907fccbc91019ab1c9edfba16"
+    },
+    {
+      "path": "src/characters/pvt_spk_top_tres_vias.data.js",
+      "publishedSha256": "98157e23ed2c2c5eaf39e0b5aa1360b3877f74fede9fb9049ed8bb3018861f27",
+      "sourceSha256": "98157e23ed2c2c5eaf39e0b5aa1360b3877f74fede9fb9049ed8bb3018861f27"
+    },
+    {
+      "path": "src/characters/pvt_spk_triade_rubi.data.js",
+      "publishedSha256": "a26d6209b5c45d0188b28ec24323fd5fe0d489fc37a3330612c7599dd73f31e6",
+      "sourceSha256": "a26d6209b5c45d0188b28ec24323fd5fe0d489fc37a3330612c7599dd73f31e6"
+    },
+    {
+      "path": "src/characters/pvt_vehicle_jetski.data.js",
+      "publishedSha256": "f4236388bf87a97e63fafdf833ecac9b3fc2b217b0d31551faee116e40fb47fe",
+      "sourceSha256": "f4236388bf87a97e63fafdf833ecac9b3fc2b217b0d31551faee116e40fb47fe"
+    },
+    {
+      "path": "src/characters/pvt_vehicle_motion.data.js",
+      "publishedSha256": "b6bcbd489f42922605bd9c973ae572bfd55f1720c76ad3130495ae46b97ba62e",
+      "sourceSha256": "b6bcbd489f42922605bd9c973ae572bfd55f1720c76ad3130495ae46b97ba62e"
+    },
+    {
+      "path": "src/mixer-next/controls.js",
+      "publishedSha256": "297a5938a16efe27258969609be4615f7ee0626c4a5414f96bfd6231ce6e8681",
+      "sourceSha256": "297a5938a16efe27258969609be4615f7ee0626c4a5414f96bfd6231ce6e8681"
+    },
+    {
+      "path": "src/mixer-next/cue-output.js",
+      "publishedSha256": "238424357ff02f3de4a7795c5e0eaf3b59b686334803678dd6741d4a94ecbde4",
+      "sourceSha256": "238424357ff02f3de4a7795c5e0eaf3b59b686334803678dd6741d4a94ecbde4"
+    },
+    {
+      "path": "src/mixer-next/engine.js",
+      "publishedSha256": "156c75448bb7e465514467ea10b9c33cdc77ed9166480bffe159f855c13f4f17",
+      "sourceSha256": "156c75448bb7e465514467ea10b9c33cdc77ed9166480bffe159f855c13f4f17"
+    },
+    {
+      "path": "src/mixer-next/grid.js",
+      "publishedSha256": "b5a34dbd44f89f990e2027a3d7b05acee4cf7ce826d2a79e5c264c25b14bc520",
+      "sourceSha256": "b5a34dbd44f89f990e2027a3d7b05acee4cf7ce826d2a79e5c264c25b14bc520"
+    },
+    {
+      "path": "src/mixer-next/host.js",
+      "publishedSha256": "05cabe531709d561fc82d0f0c2e8e18ad04d8e45c4211f0af1553750aa735619",
+      "sourceSha256": "05cabe531709d561fc82d0f0c2e8e18ad04d8e45c4211f0af1553750aa735619"
+    },
+    {
+      "path": "src/mixer-next/index.html",
+      "publishedSha256": "6a6924dc96985248473e7f598e003e54763caf3395f96092d1c8e36aa772ab5d",
+      "sourceSha256": "6a6924dc96985248473e7f598e003e54763caf3395f96092d1c8e36aa772ab5d"
+    },
+    {
+      "path": "src/mixer-next/mix-bridge.js",
+      "publishedSha256": "a3e6195710178a7a133a532e1ff9dc7d980c6a9323d0a980da4ab5e5cbce639d",
+      "sourceSha256": "a3e6195710178a7a133a532e1ff9dc7d980c6a9323d0a980da4ab5e5cbce639d"
+    },
+    {
+      "path": "src/mixer-next/normal-mix-choice.js",
+      "publishedSha256": "4ded67d14824d89488e62a6aea8fdc145cefc29f63ed43f4cd9277c61625d941",
+      "sourceSha256": "4ded67d14824d89488e62a6aea8fdc145cefc29f63ed43f4cd9277c61625d941"
+    },
+    {
+      "path": "src/mixer-next/peaks-worker.js",
+      "publishedSha256": "48c43a610c76588f11b1d2a216c52ed67a4bef0771ddd84360be81bfcf64b053",
+      "sourceSha256": "48c43a610c76588f11b1d2a216c52ed67a4bef0771ddd84360be81bfcf64b053"
+    },
+    {
+      "path": "src/mixer-next/performance.js",
+      "publishedSha256": "c5bdaaeffa67514af73fbb7c00e8a18d72352b5a380c1a67229834a1fbbdf9ee",
+      "sourceSha256": "c5bdaaeffa67514af73fbb7c00e8a18d72352b5a380c1a67229834a1fbbdf9ee"
+    },
+    {
+      "path": "src/mixer-next/wave.js",
+      "publishedSha256": "364c32f8a7ddfe2458f93a29564050e49f3efd753324eee1e3efc69a08d6d34b",
+      "sourceSha256": "364c32f8a7ddfe2458f93a29564050e49f3efd753324eee1e3efc69a08d6d34b"
+    },
+    {
+      "path": "src/worlds/bosque-aurora.terrain.json",
+      "publishedSha256": "f698af291bb04686264a3482f6a0c92b43a90c4f2f873e85c18a8af76888c1ba",
+      "sourceSha256": "f698af291bb04686264a3482f6a0c92b43a90c4f2f873e85c18a8af76888c1ba"
+    },
+    {
+      "path": "game/BUILD-VERSION.json",
+      "publishedSha256": "88b96b6a784842cf8f5c63d47864052147ff509f37c6419dc619e74df6ba11c2",
+      "sourceSha256": "88b96b6a784842cf8f5c63d47864052147ff509f37c6419dc619e74df6ba11c2"
+    },
+    {
+      "path": "game/Cutscenes/scar-dialogo-repouso.png",
+      "publishedSha256": "cb873c125860df6906fa3d074ab455c5d949f00a8bd660c754ecc9a6a5f2ea59",
+      "sourceSha256": "cb873c125860df6906fa3d074ab455c5d949f00a8bd660c754ecc9a6a5f2ea59"
+    },
+    {
+      "path": "game/Cutscenes/scar-dialogo.png",
+      "publishedSha256": "29195e1ffc055d1ae87c9256bca309d9b7defb4ebc74a2166ddae46f37b52c8b",
+      "sourceSha256": "29195e1ffc055d1ae87c9256bca309d9b7defb4ebc74a2166ddae46f37b52c8b"
+    },
+    {
+      "path": "game/maps/litoral-r27-nrao.png",
+      "publishedSha256": "5fa40df123bd13b746f2410dd9947041d58b47e436712e02a142d127b25ee0b9",
+      "sourceSha256": "5fa40df123bd13b746f2410dd9947041d58b47e436712e02a142d127b25ee0b9"
+    },
+    {
+      "path": "game/maps/litoral-r27.png",
+      "publishedSha256": "3636a395533f66fb84f2e33adc3f15018f5972b3415ce8ab2b7a2e40600873e7",
+      "sourceSha256": "3636a395533f66fb84f2e33adc3f15018f5972b3415ce8ab2b7a2e40600873e7"
+    },
+    {
+      "path": "game/maps/map-rave-primeira-noite.json",
+      "publishedSha256": "8bff5e1a4e50cb2c29f813761d194922857d206852a118a3a7082267e3ebf1c7",
+      "sourceSha256": "8bff5e1a4e50cb2c29f813761d194922857d206852a118a3a7082267e3ebf1c7"
+    },
+    {
+      "path": "game/native/bosque-primeira-noite-v1.json",
+      "publishedSha256": "a74c93af93afe5d4cd297ab281b9fbc49c4b863880baabe26eadc4032d1de97b",
+      "sourceSha256": "a74c93af93afe5d4cd297ab281b9fbc49c4b863880baabe26eadc4032d1de97b"
+    },
+    {
+      "path": "game/native/catalogo-ui.js",
+      "publishedSha256": "257f9a2e2f369b6f7e5527107997f49ec3057fe75328f781b2003976ca6b80f5",
+      "sourceSha256": "56687df6bae05fcb391b36124d095d6789e6ea4be6f5f1d6f3730b43de2b646f"
+    },
+    {
+      "path": "game/native/catalogo.js",
+      "publishedSha256": "d0bb07698e2dfe78ac5ddf7ccf586ce3715660ba6ff9736903920e9da56a35ce",
+      "sourceSha256": "d0bb07698e2dfe78ac5ddf7ccf586ce3715660ba6ff9736903920e9da56a35ce"
+    },
+    {
+      "path": "game/native/palco-frente.js",
+      "publishedSha256": "e92bb09ae46b683edc79fab3d75d2f01c641516c7e14771f8d97a06d47e82b38",
+      "sourceSha256": "e92bb09ae46b683edc79fab3d75d2f01c641516c7e14771f8d97a06d47e82b38"
+    },
+    {
+      "path": "game/native/pvt_rave_acustica.js",
+      "publishedSha256": "422df04a3e30ef73b907466762f3713c0f436363ef8706b08936daf95e66c76a",
+      "sourceSha256": "422df04a3e30ef73b907466762f3713c0f436363ef8706b08936daf95e66c76a"
+    },
+    {
+      "path": "game/native/pvt_rave_aim.js",
+      "publishedSha256": "2ec66000b352e1383ac5496fcbc1b8da3b9bff87a328b72a7daaf3684c2735ef",
+      "sourceSha256": "2ec66000b352e1383ac5496fcbc1b8da3b9bff87a328b72a7daaf3684c2735ef"
+    },
+    {
+      "path": "game/native/pvt_rave_backstage.js",
+      "publishedSha256": "ed35298f723511e7e1183b3cf211a854ff7cbee300634ea31b75c0d57f49974f",
+      "sourceSha256": "ed35298f723511e7e1183b3cf211a854ff7cbee300634ea31b75c0d57f49974f"
+    },
+    {
+      "path": "game/native/pvt_rave_bar.js",
+      "publishedSha256": "b941629fe29ed78f03a8a764cd9bb435a45ebc7b4097db8bc1d8cef2ed4e8730",
+      "sourceSha256": "b941629fe29ed78f03a8a764cd9bb435a45ebc7b4097db8bc1d8cef2ed4e8730"
+    },
+    {
+      "path": "game/native/pvt_rave_bosque.js",
+      "publishedSha256": "b1e1e8a3b2413c6b874376e9784f8c4fb0f8069971e0f2baa61bc5004380d508",
+      "sourceSha256": "b1e1e8a3b2413c6b874376e9784f8c4fb0f8069971e0f2baa61bc5004380d508"
+    },
+    {
+      "path": "game/native/pvt_rave_build.js",
+      "publishedSha256": "6d7e95a25eba9ca78cabaa3f10942e0d8875fafda18677556a9bdb8e1a8edddf",
+      "sourceSha256": "6d7e95a25eba9ca78cabaa3f10942e0d8875fafda18677556a9bdb8e1a8edddf"
+    },
+    {
+      "path": "game/native/pvt_rave_business.js",
+      "publishedSha256": "c4490f26828fdaabe284b175cc6aa997384cd6e9b5d91b900e6f40137989ab41",
+      "sourceSha256": "c4490f26828fdaabe284b175cc6aa997384cd6e9b5d91b900e6f40137989ab41"
+    },
+    {
+      "path": "game/native/pvt_rave_camera.js",
+      "publishedSha256": "a991abca4fe02076b69400e2bf3c5f23168a9c8385db702d3ff664084b7719eb",
+      "sourceSha256": "a991abca4fe02076b69400e2bf3c5f23168a9c8385db702d3ff664084b7719eb"
+    },
+    {
+      "path": "game/native/pvt_rave_campaign_ledger.js",
+      "publishedSha256": "0543d0d5792d2302b004d159d0ce948c428b8b7c151d8777502b364f74d9ed58",
+      "sourceSha256": "0543d0d5792d2302b004d159d0ce948c428b8b7c151d8777502b364f74d9ed58"
+    },
+    {
+      "path": "game/native/pvt_rave_campaign_runtime.js",
+      "publishedSha256": "e0920a773bcbb48c448d295f8933a24cf2f787d143b528ac3fde310be136103f",
+      "sourceSha256": "e0920a773bcbb48c448d295f8933a24cf2f787d143b528ac3fde310be136103f"
+    },
+    {
+      "path": "game/native/pvt_rave_campaign.js",
+      "publishedSha256": "298569102ce8b28a7a433456350abe91b9780dfe4e731ac2d9efcd0804e7071b",
+      "sourceSha256": "298569102ce8b28a7a433456350abe91b9780dfe4e731ac2d9efcd0804e7071b"
+    },
+    {
+      "path": "game/native/pvt_rave_camping.js",
+      "publishedSha256": "185e82df4f12ee4c528350b02e221412554605c99af054e032a7b09afbde602e",
+      "sourceSha256": "185e82df4f12ee4c528350b02e221412554605c99af054e032a7b09afbde602e"
+    },
+    {
+      "path": "game/native/pvt_rave_dawn.js",
+      "publishedSha256": "f22b0e820a3599e8be86491d450d1fc9ce94908f6275c8bfd2fb5413e3c7ed77",
+      "sourceSha256": "f22b0e820a3599e8be86491d450d1fc9ce94908f6275c8bfd2fb5413e3c7ed77"
+    },
+    {
+      "path": "game/native/pvt_rave_decor_art.js",
+      "publishedSha256": "b763805e8553fad695a6c90ed8948573cb85b41c8cce5f3b5e65600ff487a032",
+      "sourceSha256": "b763805e8553fad695a6c90ed8948573cb85b41c8cce5f3b5e65600ff487a032"
+    },
+    {
+      "path": "game/native/pvt_rave_depot_art.js",
+      "publishedSha256": "19ae3784aa9dc7bc6f13a3424610ecb81fc43d81ac96dffdbb121df00291ec1c",
+      "sourceSha256": "19ae3784aa9dc7bc6f13a3424610ecb81fc43d81ac96dffdbb121df00291ec1c"
+    },
+    {
+      "path": "game/native/pvt_rave_depot.js",
+      "publishedSha256": "408287f55ad005b1f32bd4c4c29fe9dd912afd9d36e1a18bb7a8b4bd8cf20fe7",
+      "sourceSha256": "408287f55ad005b1f32bd4c4c29fe9dd912afd9d36e1a18bb7a8b4bd8cf20fe7"
+    },
+    {
+      "path": "game/native/pvt_rave_dialogos.js",
+      "publishedSha256": "8683eb128645f1ff181489542861cbcf70e65db3a528c7e0a992f5dc3e7b11c9",
+      "sourceSha256": "8683eb128645f1ff181489542861cbcf70e65db3a528c7e0a992f5dc3e7b11c9"
+    },
+    {
+      "path": "game/native/pvt_rave_energia_art.js",
+      "publishedSha256": "a33a5cb0c83b860117583c570696385c140b5a1709b0e8f3332a54386785d2f0",
+      "sourceSha256": "a33a5cb0c83b860117583c570696385c140b5a1709b0e8f3332a54386785d2f0"
+    },
+    {
+      "path": "game/native/pvt_rave_film_fpv.js",
+      "publishedSha256": "837bc99a0dc38e59b0b673bb8b5b7e7c7c97b0af58c6b39ae5f082a40c9fd1c1",
+      "sourceSha256": "837bc99a0dc38e59b0b673bb8b5b7e7c7c97b0af58c6b39ae5f082a40c9fd1c1"
+    },
+    {
+      "path": "game/native/pvt_rave_film_host.js",
+      "publishedSha256": "560bac6e66b04058261775a5e2f8ff5055c928f31e718422e122ce4628baf5fc",
+      "sourceSha256": "560bac6e66b04058261775a5e2f8ff5055c928f31e718422e122ce4628baf5fc"
+    },
+    {
+      "path": "game/native/pvt_rave_film_live.js",
+      "publishedSha256": "26b21472c6830f7bb0d23ce608b975a7cb23eac98ddb27344b1f634a0c0b5874",
+      "sourceSha256": "26b21472c6830f7bb0d23ce608b975a7cb23eac98ddb27344b1f634a0c0b5874"
+    },
+    {
+      "path": "game/native/pvt_rave_film_record.js",
+      "publishedSha256": "34ba5ea88faa8de676f9d2106a688e1424252d8e9000360c5bbd7404e2dea5fa",
+      "sourceSha256": "34ba5ea88faa8de676f9d2106a688e1424252d8e9000360c5bbd7404e2dea5fa"
+    },
+    {
+      "path": "game/native/pvt_rave_film_ui.js",
+      "publishedSha256": "82fcf1caab5576f40034ff479bbb09add89d750927e575b2f37ff92a099b8847",
+      "sourceSha256": "82fcf1caab5576f40034ff479bbb09add89d750927e575b2f37ff92a099b8847"
+    },
+    {
+      "path": "game/native/pvt_rave_film.js",
+      "publishedSha256": "70bae645c545ad42ca009260269b33cd5889ae05a697b86fbd287e33b2147a28",
+      "sourceSha256": "70bae645c545ad42ca009260269b33cd5889ae05a697b86fbd287e33b2147a28"
+    },
+    {
+      "path": "game/native/pvt_rave_fog.js",
+      "publishedSha256": "536c4c48268d6f94e2d5806a502300a8628919f903cfa2afea3d11d670251b40",
+      "sourceSha256": "536c4c48268d6f94e2d5806a502300a8628919f903cfa2afea3d11d670251b40"
+    },
+    {
+      "path": "game/native/pvt_rave_fpv_persistence.js",
+      "publishedSha256": "ece1f67ad4ae9bff55a1b71a8f4ecf4c34065a3e253fc2cc0ab6f4e98195cd4f",
+      "sourceSha256": "ece1f67ad4ae9bff55a1b71a8f4ecf4c34065a3e253fc2cc0ab6f4e98195cd4f"
+    },
+    {
+      "path": "game/native/pvt_rave_frontier_grants.js",
+      "publishedSha256": "e0afecbcc9b42b2a450c0c5532131fc22f940080d6515f84f124cdfb3dbaba24",
+      "sourceSha256": "e0afecbcc9b42b2a450c0c5532131fc22f940080d6515f84f124cdfb3dbaba24"
+    },
+    {
+      "path": "game/native/pvt_rave_game.js",
+      "publishedSha256": "3f6bfeb6c0b22bba3d519de3033689d6c076c21bc50a9d435e0861e4904ad6be",
+      "sourceSha256": "3f6bfeb6c0b22bba3d519de3033689d6c076c21bc50a9d435e0861e4904ad6be"
+    },
+    {
+      "path": "game/native/pvt_rave_graphics.js",
+      "publishedSha256": "46085263cc27ef4774bdf1106c905619b9ceca8a3d12e60faed52772bf008c6c",
+      "sourceSha256": "46085263cc27ef4774bdf1106c905619b9ceca8a3d12e60faed52772bf008c6c"
+    },
+    {
+      "path": "game/native/pvt_rave_grove.js",
+      "publishedSha256": "10ecbda6ffd2a93fd63b13220282d9035e16c1008fb9e169cd0874f119bd7126",
+      "sourceSha256": "10ecbda6ffd2a93fd63b13220282d9035e16c1008fb9e169cd0874f119bd7126"
+    },
+    {
+      "path": "game/native/pvt_rave_hud.js",
+      "publishedSha256": "c4df056f9d89dbb06fe6ccd956652f3ef10636ed6cd2a580f9bb8a72b98614ca",
+      "sourceSha256": "c4df056f9d89dbb06fe6ccd956652f3ef10636ed6cd2a580f9bb8a72b98614ca"
+    },
+    {
+      "path": "game/native/pvt_rave_irradiance.js",
+      "publishedSha256": "f485cbe30acfa857ad34b0ac02ecf3f74c2873b4d4eb6db80a63b623becee04c",
+      "sourceSha256": "f485cbe30acfa857ad34b0ac02ecf3f74c2873b4d4eb6db80a63b623becee04c"
+    },
+    {
+      "path": "game/native/pvt_rave_laser_npc.js",
+      "publishedSha256": "b412bb081f60a73ccd2efd4ca4e8f6a290dc419deaeb0033d50ec89c689c1c3c",
+      "sourceSha256": "b412bb081f60a73ccd2efd4ca4e8f6a290dc419deaeb0033d50ec89c689c1c3c"
+    },
+    {
+      "path": "game/native/pvt_rave_laser_surface.js",
+      "publishedSha256": "05dafff74e4116c9099232b454dbc9604431dd0e2baa723eeae74c31273212a5",
+      "sourceSha256": "05dafff74e4116c9099232b454dbc9604431dd0e2baa723eeae74c31273212a5"
+    },
+    {
+      "path": "game/native/pvt_rave_ledger.js",
+      "publishedSha256": "e38d88b2663dddc4d467c1e44284d8eb7b349a92c7512a1bcb57a0fd23b853ae",
+      "sourceSha256": "e38d88b2663dddc4d467c1e44284d8eb7b349a92c7512a1bcb57a0fd23b853ae"
+    },
+    {
+      "path": "game/native/pvt_rave_light_cue.js",
+      "publishedSha256": "d1e00c0a5a9aa360a32e3df191e4229aafe291aacb7a6012f6fa7a65d60528ff",
+      "sourceSha256": "d1e00c0a5a9aa360a32e3df191e4229aafe291aacb7a6012f6fa7a65d60528ff"
+    },
+    {
+      "path": "game/native/pvt_rave_litoral.js",
+      "publishedSha256": "80c9825a0da3b846183807711e5e3d15ceb4ec44253766ea1d49cd10f67f1737",
+      "sourceSha256": "80c9825a0da3b846183807711e5e3d15ceb4ec44253766ea1d49cd10f67f1737"
+    },
+    {
+      "path": "game/native/pvt_rave_menus.js",
+      "publishedSha256": "198ad198487e71cbd66568328cfc4831806ee3ef1a45f8a7c86ed45b19ea1c53",
+      "sourceSha256": "198ad198487e71cbd66568328cfc4831806ee3ef1a45f8a7c86ed45b19ea1c53"
+    },
+    {
+      "path": "game/native/pvt_rave_mesh.js",
+      "publishedSha256": "a9315d4c8d72f816d023b69abef58015910fa3269576d01ba35c34304426da80",
+      "sourceSha256": "a9315d4c8d72f816d023b69abef58015910fa3269576d01ba35c34304426da80"
+    },
+    {
+      "path": "game/native/pvt_rave_mitos.js",
+      "publishedSha256": "124e779923e0f960f26d707559c362980112dd65a95045976c27d639bbf20b63",
+      "sourceSha256": "124e779923e0f960f26d707559c362980112dd65a95045976c27d639bbf20b63"
+    },
+    {
+      "path": "game/native/pvt_rave_mood.js",
+      "publishedSha256": "36c7c22189a665a9f5cb8f40bee213092a13a951b452e3e62b97f1f351c9b4af",
+      "sourceSha256": "36c7c22189a665a9f5cb8f40bee213092a13a951b452e3e62b97f1f351c9b4af"
+    },
+    {
+      "path": "game/native/pvt_rave_nights.js",
+      "publishedSha256": "eda1a26264b03dcdfacf20c9aea3c1485cacb7b27f8a015b4ccc61272070ed0a",
+      "sourceSha256": "eda1a26264b03dcdfacf20c9aea3c1485cacb7b27f8a015b4ccc61272070ed0a"
+    },
+    {
+      "path": "game/native/pvt_rave_observers.js",
+      "publishedSha256": "b1f1bff725964295cb473c0d420f3e4086e7a71cc61cd912582281219a12315b",
+      "sourceSha256": "b1f1bff725964295cb473c0d420f3e4086e7a71cc61cd912582281219a12315b"
+    },
+    {
+      "path": "game/native/pvt_rave_oficina.js",
+      "publishedSha256": "7e4fb83a308db403d04062cd68d824c7ae55bb7b8259b9dc844bb1ef39e84335",
+      "sourceSha256": "7e4fb83a308db403d04062cd68d824c7ae55bb7b8259b9dc844bb1ef39e84335"
+    },
+    {
+      "path": "game/native/pvt_rave_operations.js",
+      "publishedSha256": "853be6c565a88ac8fc8a4d31cbb9126dbc79f450414dd76c54201d9ff9036657",
+      "sourceSha256": "853be6c565a88ac8fc8a4d31cbb9126dbc79f450414dd76c54201d9ff9036657"
+    },
+    {
+      "path": "game/native/pvt_rave_pa_camera.js",
+      "publishedSha256": "dbb2439a4625de8763bbf004889872c5fbd596d6ff82be300f61907698322d01",
+      "sourceSha256": "dbb2439a4625de8763bbf004889872c5fbd596d6ff82be300f61907698322d01"
+    },
+    {
+      "path": "game/native/pvt_rave_paisagem.js",
+      "publishedSha256": "216a382299d01fd3fce2e2d02e8c02b8c26d98a73f683134ed37fb78bfa5e151",
+      "sourceSha256": "216a382299d01fd3fce2e2d02e8c02b8c26d98a73f683134ed37fb78bfa5e151"
+    },
+    {
+      "path": "game/native/pvt_rave_panels.js",
+      "publishedSha256": "3c51e34cda837e2206a9643d18d73ef142ee20ebf749da2e481c262e80b46502",
+      "sourceSha256": "3c51e34cda837e2206a9643d18d73ef142ee20ebf749da2e481c262e80b46502"
+    },
+    {
+      "path": "game/native/pvt_rave_paths.js",
+      "publishedSha256": "007dd1d2deb2d4a740bb8e27de8b0c9810d34f853b9ae3bee7bf166dce47031a",
+      "sourceSha256": "007dd1d2deb2d4a740bb8e27de8b0c9810d34f853b9ae3bee7bf166dce47031a"
+    },
+    {
+      "path": "game/native/pvt_rave_place.js",
+      "publishedSha256": "9acd42c5795d0e85d16e772c781491ef5ccbadc73d68f0f5c73c0aeacc42d1b1",
+      "sourceSha256": "9acd42c5795d0e85d16e772c781491ef5ccbadc73d68f0f5c73c0aeacc42d1b1"
+    },
+    {
+      "path": "game/native/pvt_rave_planner.js",
+      "publishedSha256": "f52657f02337de310c030bb3a0107aba22cd9c06486b50c6202ad3f638a2207c",
+      "sourceSha256": "f52657f02337de310c030bb3a0107aba22cd9c06486b50c6202ad3f638a2207c"
+    },
+    {
+      "path": "game/native/pvt_rave_play_modes.js",
+      "publishedSha256": "62c38f937df5c8553fb01048c225bffae73362169c0e97817f91de39ffdb9fa2",
+      "sourceSha256": "62c38f937df5c8553fb01048c225bffae73362169c0e97817f91de39ffdb9fa2"
+    },
+    {
+      "path": "game/native/pvt_rave_player.js",
+      "publishedSha256": "d71a44b628e1388cf881411a552fe6ab346fbcf7171510a4134a2e8d672685e2",
+      "sourceSha256": "d71a44b628e1388cf881411a552fe6ab346fbcf7171510a4134a2e8d672685e2"
+    },
+    {
+      "path": "game/native/pvt_rave_pressure.js",
+      "publishedSha256": "df67557fb2d119930e41f049dd5b6749545fefd05e005f7854fc607b274d6266",
+      "sourceSha256": "df67557fb2d119930e41f049dd5b6749545fefd05e005f7854fc607b274d6266"
+    },
+    {
+      "path": "game/native/pvt_rave_production.js",
+      "publishedSha256": "bb473f3593d3c1385356bddb229b687bac790dc16021f6ae2b28ca058f64708f",
+      "sourceSha256": "bb473f3593d3c1385356bddb229b687bac790dc16021f6ae2b28ca058f64708f"
+    },
+    {
+      "path": "game/native/pvt_rave_reactions.js",
+      "publishedSha256": "549bd0996c9aa578af5007bd5da95a82e1ae2e68ddf25d111e9a110b42370393",
+      "sourceSha256": "549bd0996c9aa578af5007bd5da95a82e1ae2e68ddf25d111e9a110b42370393"
+    },
+    {
+      "path": "game/native/pvt_rave_route.js",
+      "publishedSha256": "aabc3af479c01f9050c86edeca5327cef619a44dc109777af87f061bcaddc356",
+      "sourceSha256": "aabc3af479c01f9050c86edeca5327cef619a44dc109777af87f061bcaddc356"
+    },
+    {
+      "path": "game/native/pvt_rave_services.js",
+      "publishedSha256": "c7e695d5389b10f7d326eeb9a6866784da7e46283a0907da199610093a360db0",
+      "sourceSha256": "c7e695d5389b10f7d326eeb9a6866784da7e46283a0907da199610093a360db0"
+    },
+    {
+      "path": "game/native/pvt_rave_session.js",
+      "publishedSha256": "234deaa036ed94586ece68a8fc1ff87b3bdc6fe498772a48f6629fee7774acc5",
+      "sourceSha256": "234deaa036ed94586ece68a8fc1ff87b3bdc6fe498772a48f6629fee7774acc5"
+    },
+    {
+      "path": "game/native/pvt_rave_set.js",
+      "publishedSha256": "148db864ab36c3d0acdaa825a6950838853887a63f75ed4f4a821a09a1d42588",
+      "sourceSha256": "148db864ab36c3d0acdaa825a6950838853887a63f75ed4f4a821a09a1d42588"
+    },
+    {
+      "path": "game/native/pvt_rave_shoals.js",
+      "publishedSha256": "540b41115bc6b40370f9d0437b0f67314f3c5fe8c7592f71464aa06903202173",
+      "sourceSha256": "540b41115bc6b40370f9d0437b0f67314f3c5fe8c7592f71464aa06903202173"
+    },
+    {
+      "path": "game/native/pvt_rave_site.js",
+      "publishedSha256": "2b6334b63532eaae02a718ca4ae12d6e1f3839ed4fce7676cc9a32b60f90028e",
+      "sourceSha256": "2b6334b63532eaae02a718ca4ae12d6e1f3839ed4fce7676cc9a32b60f90028e"
+    },
+    {
+      "path": "game/native/pvt_rave_sound.js",
+      "publishedSha256": "f983dccf80c83f86c505f8ad05709e11aedbc5c2478ea6ddc62c966e0bf58c0b",
+      "sourceSha256": "f983dccf80c83f86c505f8ad05709e11aedbc5c2478ea6ddc62c966e0bf58c0b"
+    },
+    {
+      "path": "game/native/pvt_rave_staff_art.js",
+      "publishedSha256": "2905750fbd786a3d3441774019e839ede58c030b294f67023ede8f65a1a4c561",
+      "sourceSha256": "2905750fbd786a3d3441774019e839ede58c030b294f67023ede8f65a1a4c561"
+    },
+    {
+      "path": "game/native/pvt_rave_standard_host.js",
+      "publishedSha256": "6ad10e18d8142b82d6f5ae139e99f81501104b86c2620357c3225e3bf9b516c0",
+      "sourceSha256": "6ad10e18d8142b82d6f5ae139e99f81501104b86c2620357c3225e3bf9b516c0"
+    },
+    {
+      "path": "game/native/pvt_rave_standard_maps.js",
+      "publishedSha256": "7c4104a1beb9e08e5b72dc9ed9c47488dbb98dfe898f80e1999f928eaffddb1c",
+      "sourceSha256": "7c4104a1beb9e08e5b72dc9ed9c47488dbb98dfe898f80e1999f928eaffddb1c"
+    },
+    {
+      "path": "game/native/pvt_rave_standard_rules.js",
+      "publishedSha256": "3434f76e3a7ee8789a368ce2d9d6725ff333a26ed9714aee704658fd96523053",
+      "sourceSha256": "3434f76e3a7ee8789a368ce2d9d6725ff333a26ed9714aee704658fd96523053"
+    },
+    {
+      "path": "game/native/pvt_rave_standard_worlds.js",
+      "publishedSha256": "ef23b72f4bd0f8fa7121f612da4a6d5537360e78e49211ae3931447ec411d759",
+      "sourceSha256": "ef23b72f4bd0f8fa7121f612da4a6d5537360e78e49211ae3931447ec411d759"
+    },
+    {
+      "path": "game/native/pvt_rave_storage.js",
+      "publishedSha256": "1f5654a431960e6e2024caf17506d4d6deb545e4a37cdbfed988c497374fffdf",
+      "sourceSha256": "1f5654a431960e6e2024caf17506d4d6deb545e4a37cdbfed988c497374fffdf"
+    },
+    {
+      "path": "game/native/pvt_rave_story_ui.js",
+      "publishedSha256": "51908ee9c3a2aed41ae7ea8de37033408c1db15e73cdcd7568701c14d74ffac6",
+      "sourceSha256": "51908ee9c3a2aed41ae7ea8de37033408c1db15e73cdcd7568701c14d74ffac6"
+    },
+    {
+      "path": "game/native/pvt_rave_story.js",
+      "publishedSha256": "1a48afe6f81d7ac9f83b47e1f31f35850e28bdd488c26309bdbfe2043f421def",
+      "sourceSha256": "1a48afe6f81d7ac9f83b47e1f31f35850e28bdd488c26309bdbfe2043f421def"
+    },
+    {
+      "path": "game/native/pvt_rave_sub_dust.js",
+      "publishedSha256": "8be160b848145c55af19ba2eb9db81397a22a5c10cd372257ecb3dec846afe5d",
+      "sourceSha256": "8be160b848145c55af19ba2eb9db81397a22a5c10cd372257ecb3dec846afe5d"
+    },
+    {
+      "path": "game/native/pvt_rave_tendas.js",
+      "publishedSha256": "1843b154527f3cc7af40139d5869c21698a65234dcf85f9298fcc076f547e1a9",
+      "sourceSha256": "1843b154527f3cc7af40139d5869c21698a65234dcf85f9298fcc076f547e1a9"
+    },
+    {
+      "path": "game/native/pvt_rave_theme.js",
+      "publishedSha256": "c3e3519ea3a6d94564fbb1ce1e16ab7476e38e35c3206a6e34ba25b554a60fcc",
+      "sourceSha256": "c3e3519ea3a6d94564fbb1ce1e16ab7476e38e35c3206a6e34ba25b554a60fcc"
+    },
+    {
+      "path": "game/native/pvt_rave_torres.js",
+      "publishedSha256": "1f1052d9c62805202ffda15cedebbcd6c9f3d0d65099f742ebdc98faf9e86a43",
+      "sourceSha256": "1f1052d9c62805202ffda15cedebbcd6c9f3d0d65099f742ebdc98faf9e86a43"
+    },
+    {
+      "path": "game/native/pvt_rave_town_art.js",
+      "publishedSha256": "333fd42ffe9ab67f82d20720d719990a10bf3ffe05c9646783a80791fad0aaab",
+      "sourceSha256": "333fd42ffe9ab67f82d20720d719990a10bf3ffe05c9646783a80791fad0aaab"
+    },
+    {
+      "path": "game/native/pvt_rave_town.js",
+      "publishedSha256": "92920b12bb978be0a7606e7e5c42a8c7e2820e007601bc9f1a1f61b5357612f9",
+      "sourceSha256": "92920b12bb978be0a7606e7e5c42a8c7e2820e007601bc9f1a1f61b5357612f9"
+    },
+    {
+      "path": "game/native/pvt_rave_traffic_art.js",
+      "publishedSha256": "0d5d37a599da5b399efb329dca7270d4a6d2d052f3d8c5eeeccb8994150668fd",
+      "sourceSha256": "0d5d37a599da5b399efb329dca7270d4a6d2d052f3d8c5eeeccb8994150668fd"
+    },
+    {
+      "path": "game/native/pvt_rave_traffic.js",
+      "publishedSha256": "9c67a3ea69b2205acdced1dc14ec343cb3146d152c2687f3ebe5cea6f73c8b82",
+      "sourceSha256": "9c67a3ea69b2205acdced1dc14ec343cb3146d152c2687f3ebe5cea6f73c8b82"
+    },
+    {
+      "path": "game/native/pvt_rave_tycoon.js",
+      "publishedSha256": "ec29990751dfd437d05f4ffa40160878d9d24890c01f8dfc4acf88567a08d9f9",
+      "sourceSha256": "ec29990751dfd437d05f4ffa40160878d9d24890c01f8dfc4acf88567a08d9f9"
+    },
+    {
+      "path": "game/native/pvt_rave_venue_upgrade.js",
+      "publishedSha256": "1d75a261d993006e16233d43a4fc52219631f592c8bf8543182d949d901c999b",
+      "sourceSha256": "1d75a261d993006e16233d43a4fc52219631f592c8bf8543182d949d901c999b"
+    },
+    {
+      "path": "game/native/pvt_rave_view.js",
+      "publishedSha256": "b4285693fc22b7b5bd46423b3513eb147f72f9ff45395ce70bfdb731ba10754b",
+      "sourceSha256": "b4285693fc22b7b5bd46423b3513eb147f72f9ff45395ce70bfdb731ba10754b"
+    },
+    {
+      "path": "game/native/pvt_rave_visor.js",
+      "publishedSha256": "bd5837b3efae9d65d666aeb55dd25ac9ce87048ff7e08561a00d3afcb4077222",
+      "sourceSha256": "bd5837b3efae9d65d666aeb55dd25ac9ce87048ff7e08561a00d3afcb4077222"
+    },
+    {
+      "path": "game/native/pvt_rave_workshop.js",
+      "publishedSha256": "ca1fe8779e129832145484cf387ecca0fffc1e13a8fb6fa74b830c37324fcaf1",
+      "sourceSha256": "ca1fe8779e129832145484cf387ecca0fffc1e13a8fb6fa74b830c37324fcaf1"
+    },
+    {
+      "path": "game/native/reputacao.js",
+      "publishedSha256": "c78d94c51af427cf0dcf97e441514b3a627d12edf76a7d07379a0a3d76aa715d",
+      "sourceSha256": "c78d94c51af427cf0dcf97e441514b3a627d12edf76a7d07379a0a3d76aa715d"
+    },
+    {
+      "path": "game/native/scar-corp-entry.svg",
+      "publishedSha256": "8eabb16b1339225fb942736f34f95175dd599367489788792fa77472dbec7070",
+      "sourceSha256": "8eabb16b1339225fb942736f34f95175dd599367489788792fa77472dbec7070"
+    },
+    {
+      "path": "game/native/taiskar-pvt-simulator-tycoon.svg",
+      "publishedSha256": "684a6335224a2258cdcdb2f3d0d66ab160d2f680e2dbc83fb4693140a00ca11a",
+      "sourceSha256": "684a6335224a2258cdcdb2f3d0d66ab160d2f680e2dbc83fb4693140a00ca11a"
+    },
+    {
+      "path": "game/native/taiskar-scar-lockup.svg",
+      "publishedSha256": "324dc185dbf02049563d72087f38dca7f1b7ebc7bcd7d3b31828d382c3cfc69b",
+      "sourceSha256": "324dc185dbf02049563d72087f38dca7f1b7ebc7bcd7d3b31828d382c3cfc69b"
+    },
+    {
+      "path": "game/native/town-assets.json",
+      "publishedSha256": "7da628af837a8bb88ba0e3d30efac65f208cbaa549fe4ad3ec35e7c0e3c6845d",
+      "sourceSha256": "7da628af837a8bb88ba0e3d30efac65f208cbaa549fe4ad3ec35e7c0e3c6845d"
+    },
+    {
+      "path": "game/native/entry-menu/assinatura-pvt.svg",
+      "publishedSha256": "57b7f7857925fdf08da1769fd7cd3423cbf82c1bcde7d9b7479e04f4fa7f906b",
+      "sourceSha256": "57b7f7857925fdf08da1769fd7cd3423cbf82c1bcde7d9b7479e04f4fa7f906b"
+    },
+    {
+      "path": "game/native/entry-menu/entrada.jpg",
+      "publishedSha256": "013776a357e4776f7435106505fc9916fa75eb54a10c1f41d504046780547603",
+      "sourceSha256": "013776a357e4776f7435106505fc9916fa75eb54a10c1f41d504046780547603"
+    },
+    {
+      "path": "game/native/town/beach.png",
+      "publishedSha256": "bd42032c082140686ab78dcae55ca6eae4f00e840504407dda16dd37bfdaab60",
+      "sourceSha256": "bd42032c082140686ab78dcae55ca6eae4f00e840504407dda16dd37bfdaab60"
+    },
+    {
+      "path": "game/native/town/beatriz.png",
+      "publishedSha256": "4236feec0594a53bc3e3772d880e4884a7b0fd3cd37c793090ea4f4ead0eb0f6",
+      "sourceSha256": "4236feec0594a53bc3e3772d880e4884a7b0fd3cd37c793090ea4f4ead0eb0f6"
+    },
+    {
+      "path": "game/native/town/bento-fonte.png",
+      "publishedSha256": "ff6a5ba1894f9de54c23cbfb13529c65f9fa3ce26dc4152f6c10b6ee8a713c9f",
+      "sourceSha256": "ff6a5ba1894f9de54c23cbfb13529c65f9fa3ce26dc4152f6c10b6ee8a713c9f"
+    },
+    {
+      "path": "game/native/town/child.png",
+      "publishedSha256": "d53a89c2884d4693d150f79847d04a0cb26558d3cac3c7bd55d1e5f6dadf24a0",
+      "sourceSha256": "d53a89c2884d4693d150f79847d04a0cb26558d3cac3c7bd55d1e5f6dadf24a0"
+    },
+    {
+      "path": "game/native/town/dandara.png",
+      "publishedSha256": "fbdbad24e7c994440dba3af40c9006be1377b3c0ae5567837bca00c7e2ab5cd1",
+      "sourceSha256": "fbdbad24e7c994440dba3af40c9006be1377b3c0ae5567837bca00c7e2ab5cd1"
+    },
+    {
+      "path": "game/native/town/elder.png",
+      "publishedSha256": "4e2856b6a70ff81338eebf86e296c3ee5ea5a4b82ec44da1eee33f58fd79bfde",
+      "sourceSha256": "4e2856b6a70ff81338eebf86e296c3ee5ea5a4b82ec44da1eee33f58fd79bfde"
+    },
+    {
+      "path": "game/native/town/fauna-litoral.png",
+      "publishedSha256": "dbf243af65f44b11f30416259fb02c543d0b04328e5fe8ae53e758aaa8adae29",
+      "sourceSha256": "dbf243af65f44b11f30416259fb02c543d0b04328e5fe8ae53e758aaa8adae29"
+    },
+    {
+      "path": "game/native/town/fish.png",
+      "publishedSha256": "32b1ca6b3b595798ba6722176773574778a040f7fa3cdf7ba565145feaf85a12",
+      "sourceSha256": "32b1ca6b3b595798ba6722176773574778a040f7fa3cdf7ba565145feaf85a12"
+    },
+    {
+      "path": "game/native/town/fisher.png",
+      "publishedSha256": "8a3a277471b1937b3dbe15b539cc994c65194fdf6b18666897bfec72c775b233",
+      "sourceSha256": "8a3a277471b1937b3dbe15b539cc994c65194fdf6b18666897bfec72c775b233"
+    },
+    {
+      "path": "game/native/town/lie.png",
+      "publishedSha256": "cb2578b7b91182c066df2f94d8fab1eee1e9be40c225bd466dafdf9d514d4d8b",
+      "sourceSha256": "cb2578b7b91182c066df2f94d8fab1eee1e9be40c225bd466dafdf9d514d4d8b"
+    },
+    {
+      "path": "game/native/town/mito-bernunca-retrato.png",
+      "publishedSha256": "2ca4067ba50af62ca2a9b2ea5a460c6c89d11ea509a6fafd6c1fc6306adfe854",
+      "sourceSha256": "2ca4067ba50af62ca2a9b2ea5a460c6c89d11ea509a6fafd6c1fc6306adfe854"
+    },
+    {
+      "path": "game/native/town/mito-boi_de_mamao-retrato.png",
+      "publishedSha256": "472131896990c55187f322aeae4af5ef662a89060b63dc1c8b8f748cf04a5ca6",
+      "sourceSha256": "472131896990c55187f322aeae4af5ef662a89060b63dc1c8b8f748cf04a5ca6"
+    },
+    {
+      "path": "game/native/town/mito-maricota-retrato.png",
+      "publishedSha256": "926c5af39ad38813e6c39f39ebe3866dbb07c8d9f16210987355d65fd5d62f44",
+      "sourceSha256": "926c5af39ad38813e6c39f39ebe3866dbb07c8d9f16210987355d65fd5d62f44"
+    },
+    {
+      "path": "game/native/town/mitos-litoral.png",
+      "publishedSha256": "8a7b9b5697579fc6aec3b84d08ba177d149d1b309f71b31135a35316143988ce",
+      "sourceSha256": "8a7b9b5697579fc6aec3b84d08ba177d149d1b309f71b31135a35316143988ce"
+    },
+    {
+      "path": "game/native/town/play.png",
+      "publishedSha256": "fa88c84556c24b7daf1d722b27dc31e484febf7a5f63c10985eae5f34f88a841",
+      "sourceSha256": "fa88c84556c24b7daf1d722b27dc31e484febf7a5f63c10985eae5f34f88a841"
+    },
+    {
+      "path": "game/native/town/police.png",
+      "publishedSha256": "bf6dd3feb727e8e18956b3164d1bf0b5067b4aa0f784be4f99b90cb51c587cf3",
+      "sourceSha256": "bf6dd3feb727e8e18956b3164d1bf0b5067b4aa0f784be4f99b90cb51c587cf3"
+    },
+    {
+      "path": "game/native/town/prefeito-retrato.png",
+      "publishedSha256": "5e05c89fbe93819bfe29e85ead3a409a30060d02dc931c722dd6e8d91b402fe1",
+      "sourceSha256": "5e05c89fbe93819bfe29e85ead3a409a30060d02dc931c722dd6e8d91b402fe1"
+    },
+    {
+      "path": "game/native/town/prefeito.png",
+      "publishedSha256": "3904fc1d5788c94bb21435e797aa5464d8d8827d813c02cc4ef198b369397737",
+      "sourceSha256": "3904fc1d5788c94bb21435e797aa5464d8d8827d813c02cc4ef198b369397737"
+    },
+    {
+      "path": "game/native/town/psy-prefeito.png",
+      "publishedSha256": "4d4c9e803aac82795966228db753fabb6bd8709f33ad4c589c73b2876c463c70",
+      "sourceSha256": "4d4c9e803aac82795966228db753fabb6bd8709f33ad4c589c73b2876c463c70"
+    },
+    {
+      "path": "game/native/town/psy.png",
+      "publishedSha256": "a8b13a1c1e98fdcbaa833937d92cb78f5a4c02d471b44beaf84fbcbf2337913b",
+      "sourceSha256": "a8b13a1c1e98fdcbaa833937d92cb78f5a4c02d471b44beaf84fbcbf2337913b"
+    },
+    {
+      "path": "game/native/town/renan.png",
+      "publishedSha256": "2d40a9237e738a7b639a89743d30ef8f19dab2c6c42ce67d37661bcee1b1c91f",
+      "sourceSha256": "2d40a9237e738a7b639a89743d30ef8f19dab2c6c42ce67d37661bcee1b1c91f"
+    },
+    {
+      "path": "game/native/town/resident_a.png",
+      "publishedSha256": "2d1472b48578a36fb37f774bef9ff9b681e41480b9050af7e56880e438ba3f3c",
+      "sourceSha256": "2d1472b48578a36fb37f774bef9ff9b681e41480b9050af7e56880e438ba3f3c"
+    },
+    {
+      "path": "game/native/town/resident_b.png",
+      "publishedSha256": "91609473503827043c5db78f5b4a0925ff84334fbb5ee899b9fdebabb36020b2",
+      "sourceSha256": "91609473503827043c5db78f5b4a0925ff84334fbb5ee899b9fdebabb36020b2"
+    },
+    {
+      "path": "game/native/town/rest.png",
+      "publishedSha256": "5e56b39264396599c695f5c5ac57b806dd46165e2c5f8972a7d2b1546ef49499",
+      "sourceSha256": "5e56b39264396599c695f5c5ac57b806dd46165e2c5f8972a7d2b1546ef49499"
+    },
+    {
+      "path": "game/native/town/scar-rave-catalogo16-01.png",
+      "publishedSha256": "4e480ec8ee0ee380f20dd15b6d4ebd00146531e9b9fd0cdfd31696fd5c16b90f",
+      "sourceSha256": "4e480ec8ee0ee380f20dd15b6d4ebd00146531e9b9fd0cdfd31696fd5c16b90f"
+    },
+    {
+      "path": "game/native/town/scar-rave-catalogo16-02.png",
+      "publishedSha256": "c8f88bc9783c50c3c203f4fc0447d1a5a37b63daaefc0e7d96df1066594c9b7b",
+      "sourceSha256": "c8f88bc9783c50c3c203f4fc0447d1a5a37b63daaefc0e7d96df1066594c9b7b"
+    },
+    {
+      "path": "game/native/town/scar-rave-catalogo16-03.png",
+      "publishedSha256": "c586abfc623d28030190f4a6061adf2eb16bc9d3271983b491ccb872d49fb4c0",
+      "sourceSha256": "c586abfc623d28030190f4a6061adf2eb16bc9d3271983b491ccb872d49fb4c0"
+    },
+    {
+      "path": "game/native/town/scar-rave-catalogo16-04.png",
+      "publishedSha256": "d89b2248510a14441825ec1a43c9720520ea8b7536ff1404447481a57d8fa5b5",
+      "sourceSha256": "d89b2248510a14441825ec1a43c9720520ea8b7536ff1404447481a57d8fa5b5"
+    },
+    {
+      "path": "game/native/town/scar-rave-catalogo16-05.png",
+      "publishedSha256": "54a16bd889f9797bf345594fdea837481085c319255c4cf40ce2b43f3a544cfd",
+      "sourceSha256": "54a16bd889f9797bf345594fdea837481085c319255c4cf40ce2b43f3a544cfd"
+    },
+    {
+      "path": "game/native/town/scar-rave-catalogo16-06.png",
+      "publishedSha256": "9c8e4649e758e7159c2539db084a75be357bfcc2f43fba2835966ea9cb5bf1bb",
+      "sourceSha256": "9c8e4649e758e7159c2539db084a75be357bfcc2f43fba2835966ea9cb5bf1bb"
+    },
+    {
+      "path": "game/native/town/scar-staff-renan.png",
+      "publishedSha256": "330c0097bde30e271afc8f309f4a7872cbcec151f92f50ef0c50475745558ee3",
+      "sourceSha256": "330c0097bde30e271afc8f309f4a7872cbcec151f92f50ef0c50475745558ee3"
+    },
+    {
+      "path": "game/native/town/sell_f.png",
+      "publishedSha256": "0717a22b3a4f408397d51f960abf21506f5f97a18c322f7492ead77ae1762c5c",
+      "sourceSha256": "0717a22b3a4f408397d51f960abf21506f5f97a18c322f7492ead77ae1762c5c"
+    },
+    {
+      "path": "game/native/town/seller_f.png",
+      "publishedSha256": "cd1931066df1e2a3abb3198e7bd3757bd6bbe7a459cef0cbee3316d2a538564e",
+      "sourceSha256": "cd1931066df1e2a3abb3198e7bd3757bd6bbe7a459cef0cbee3316d2a538564e"
+    },
+    {
+      "path": "game/native/town/seller_m.png",
+      "publishedSha256": "38c8492a259eac7b1d01df3c90fac078fad7e8cd7bf4ab0964e18529000ec433",
+      "sourceSha256": "38c8492a259eac7b1d01df3c90fac078fad7e8cd7bf4ab0964e18529000ec433"
+    },
+    {
+      "path": "game/native/town/sol-r30-rave.png",
+      "publishedSha256": "2bd841a97fbefa942327917717193a4f2775575f41de656fd07da174293f0448",
+      "sourceSha256": "2bd841a97fbefa942327917717193a4f2775575f41de656fd07da174293f0448"
+    },
+    {
+      "path": "game/native/town/sol-r30-vila.png",
+      "publishedSha256": "3adf73323569ad4d3a76c62139b60cd56640167ddff2136f56fbc86d06aabf47",
+      "sourceSha256": "3adf73323569ad4d3a76c62139b60cd56640167ddff2136f56fbc86d06aabf47"
+    },
+    {
+      "path": "game/native/town/tereza_idle.png",
+      "publishedSha256": "b598a7f200f1a8be7cf28b183cd86e929304096cf05ffda3a78e648c2f5420bb",
+      "sourceSha256": "b598a7f200f1a8be7cf28b183cd86e929304096cf05ffda3a78e648c2f5420bb"
+    },
+    {
+      "path": "game/native/town/tereza.png",
+      "publishedSha256": "a4b72a9335e1b7f4825f980d6d988a3350c64e3f0a4d511cfaa0b48a58b90e19",
+      "sourceSha256": "a4b72a9335e1b7f4825f980d6d988a3350c64e3f0a4d511cfaa0b48a58b90e19"
+    },
+    {
+      "path": "game/native/town/tulio.png",
+      "publishedSha256": "72a44eb281681513cf7403d167f428eed087cf65996b41587b7abd2a6a7c4bbc",
+      "sourceSha256": "72a44eb281681513cf7403d167f428eed087cf65996b41587b7abd2a6a7c4bbc"
+    },
+    {
+      "path": "game/native/town/zefa.png",
+      "publishedSha256": "ee20916ba3e68e10f677ad6d758dfca2bf78f861a7cba316a621b069d2ea3c66",
+      "sourceSha256": "ee20916ba3e68e10f677ad6d758dfca2bf78f861a7cba316a621b069d2ea3c66"
+    },
+    {
+      "path": "game/tools/rave-lighting.cjs",
+      "publishedSha256": "ba35247c021a16f67145a4d710430f23684097f893a879f80afcb697b76b3f1f",
+      "sourceSha256": "ba35247c021a16f67145a4d710430f23684097f893a879f80afcb697b76b3f1f"
+    },
+    {
+      "path": "game/tools/rave-manifest.cjs",
+      "publishedSha256": "a8a228b431523a3b5b1e4e250402ebf8b970dc84aded023326b8016e974f3add",
+      "sourceSha256": "a8a228b431523a3b5b1e4e250402ebf8b970dc84aded023326b8016e974f3add"
+    },
+    {
+      "path": "game/tools/rave-optics.cjs",
+      "publishedSha256": "3deb4e3081548944f9ede550d3faf5c4136f7d0996aa18dbd14f1b8324568d40",
+      "sourceSha256": "3deb4e3081548944f9ede550d3faf5c4136f7d0996aa18dbd14f1b8324568d40"
+    },
+    {
+      "path": "game/tools/rave-particles.cjs",
+      "publishedSha256": "25f09ebd2fc1207d68a21b01902a250127b46c3f9dc1ca11d7b3051bfb8460f4",
+      "sourceSha256": "25f09ebd2fc1207d68a21b01902a250127b46c3f9dc1ca11d7b3051bfb8460f4"
+    },
+    {
+      "path": "game/tools/rave-server.cjs",
+      "publishedSha256": "8707ff2febc3f345397ac81d8afe5e620dd7fdea833bc63198b1e97bb0efff52",
+      "sourceSha256": "b22c0496a4b277625394f6bfa88bc79de64bdcbba132a1fbe8b59b5b335ae223"
+    },
+    {
+      "path": "game/tools/rave-surface.cjs",
+      "publishedSha256": "89c4440f5f235199590506b68166af9bebc269342635c66cbed823f4ee204a47",
+      "sourceSha256": "89c4440f5f235199590506b68166af9bebc269342635c66cbed823f4ee204a47"
+    },
+    {
+      "path": "game/tools/rave-terrain.cjs",
+      "publishedSha256": "591aa3c410340dd02bdc72b01fb7acb806ec8d93914ebaf938e5ca70de9ac764",
+      "sourceSha256": "591aa3c410340dd02bdc72b01fb7acb806ec8d93914ebaf938e5ca70de9ac764"
+    },
+    {
+      "path": "tools/mapping_assets.cjs",
+      "publishedSha256": "fe7758d8f02b9aaf75541fe4d08126e7fe34bde517c98f7a13917b98432def7c",
+      "sourceSha256": "fe7758d8f02b9aaf75541fe4d08126e7fe34bde517c98f7a13917b98432def7c"
+    },
+    {
+      "path": "tools/maps_store.cjs",
+      "publishedSha256": "44efcf177bf61ffa894254bc02631a29191e694d6fef947b1b9f497fd46b627f",
+      "sourceSha256": "44efcf177bf61ffa894254bc02631a29191e694d6fef947b1b9f497fd46b627f"
+    },
+    {
+      "path": "tools/mcp_bridge.cjs",
+      "publishedSha256": "4900907beab5ab72edc8de4064b97d686f224ba01034928e68a5f29d19722b83",
+      "sourceSha256": "4900907beab5ab72edc8de4064b97d686f224ba01034928e68a5f29d19722b83"
+    },
+    {
+      "path": "tools/mcp_contract.cjs",
+      "publishedSha256": "e972aafa9535781e81c47b22a3dbead2c701942e767b11de58f17740daf105e3",
+      "sourceSha256": "e972aafa9535781e81c47b22a3dbead2c701942e767b11de58f17740daf105e3"
+    },
+    {
+      "path": "tools/music_library.cjs",
+      "publishedSha256": "b2129130072100e6e27e64667ba35d1885dfd201dad280ca664e005ed06c6e38",
+      "sourceSha256": "b2129130072100e6e27e64667ba35d1885dfd201dad280ca664e005ed06c6e38"
+    },
+    {
+      "path": "tools/server.cjs",
+      "publishedSha256": "cbd387c5567562f683e5ab9fa732d93615e62ed34f54a69e1f50eee5251f6530",
+      "sourceSha256": "cbd387c5567562f683e5ab9fa732d93615e62ed34f54a69e1f50eee5251f6530"
+    },
+    {
+      "path": "game/tools/windows/runtime-bootstrap.cjs",
+      "publishedSha256": "740bc2b67b7538675959bfc65af691a7090d9967fc37c3eaccc47d1187f18ac1",
+      "sourceSha256": "740bc2b67b7538675959bfc65af691a7090d9967fc37c3eaccc47d1187f18ac1"
+    }
+  ]
+}

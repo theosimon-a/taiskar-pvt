@@ -1,0 +1,15 @@
+{
+  "original": true,
+  "sourceAssetsRead": [],
+  "model": "pvt_vehicle_jetski",
+  "bones": 3,
+  "vertices": 4179,
+  "triangles": 5820,
+  "sha256": "f4236388bf87a97e63fafdf833ecac9b3fc2b217b0d31551faee116e40fb47fe",
+  "inscription": "OACLEY",
+  "identity": "Name requested by the Mestre; original geometry and surface design.",
+  "license": "MIT",
+  "licenseScope": "pvt-jetski-v1",
+  "thirdPartyMeshesUsed": false,
+  "thirdPartyAnimationUsed": false
+}
